@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS app_releases (id TEXT PRIMARY KEY);

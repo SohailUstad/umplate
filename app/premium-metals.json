@@ -1,0 +1,696 @@
+[
+  {
+    "id": "UM-METAL-FOLD",
+    "name": "Floating Fold",
+    "category": "Premium Metal",
+    "description": "A sculptural layered metal concept with live personalised lettering. Review the final artwork, dimensions and fabrication details with our team before production.",
+    "price": 6499,
+    "temporary_price": true,
+    "stock": 10,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "original-premium-metal-concept",
+    "image": "/assets/premium-metal-fold-poster.webp",
+    "template": {
+      "layout_version": 2,
+      "image": "/assets/premium-metal-fold-template.webp",
+      "blank_confirmed": true,
+      "aspect_ratio": 0.6666666666666666,
+      "allowed_fonts": [
+        "script",
+        "serif",
+        "sans",
+        "rounded"
+      ],
+      "font": "script",
+      "number_font": "sans",
+      "name_size": 110,
+      "number_size": 35,
+      "text_color": "#e2c18a",
+      "number_color": "#202522",
+      "letter_finish": "metallic",
+      "text_layers": [
+        {
+          "key": "family",
+          "role": "name",
+          "label": "Family name",
+          "x": 0.575,
+          "y": 0.47,
+          "bounds": {
+            "x": 0.3,
+            "y": 0.35,
+            "width": 0.55,
+            "height": 0.24
+          },
+          "size": 110,
+          "min_size": 14,
+          "max_size": 140,
+          "max_lines": 1,
+          "max_chars": 36,
+          "font": "script",
+          "color": "#e2c18a",
+          "default": "",
+          "required": true,
+          "permissions": {
+            "font": true,
+            "color": true,
+            "size": true,
+            "position": false,
+            "spacing": false
+          },
+          "allowed_fonts": [
+            "script",
+            "serif",
+            "sans",
+            "rounded"
+          ],
+          "align": "center",
+          "letter_spacing": 0,
+          "line_spacing": 1.2
+        },
+        {
+          "key": "room",
+          "role": "house",
+          "label": "Flat / room number",
+          "x": 0.7699999999999999,
+          "y": 0.685,
+          "bounds": {
+            "x": 0.69,
+            "y": 0.65,
+            "width": 0.16,
+            "height": 0.07
+          },
+          "size": 35,
+          "min_size": 14,
+          "max_size": 140,
+          "max_lines": 1,
+          "max_chars": 10,
+          "font": "sans",
+          "color": "#202522",
+          "default": "",
+          "required": false,
+          "permissions": {
+            "font": true,
+            "color": true,
+            "size": true,
+            "position": false,
+            "spacing": false
+          },
+          "allowed_fonts": [
+            "script",
+            "serif",
+            "sans",
+            "rounded"
+          ],
+          "align": "center",
+          "letter_spacing": 0,
+          "line_spacing": 1.2
+        }
+      ],
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "empty_behavior": "fixed"
+    },
+    "presentation_wall": {
+      "image": "/assets/wall-entrance-01.webp",
+      "x": 0.52,
+      "y": 0.46,
+      "scale": 0.68
+    },
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "18 × 10 inches",
+        "width": 18,
+        "height": 10,
+        "extra": 0
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "Brushed metal",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Royal",
+      "Modern"
+    ],
+    "finder_colours": [
+      "Gold",
+      "Black"
+    ],
+    "finder_keywords": [
+      "premium",
+      "metal",
+      "sculptural",
+      "fold",
+      "layered"
+    ],
+    "low_stock_threshold": 3,
+    "care": "Use a clean, soft dry cloth. Avoid abrasive polish, solvents and harsh chemicals.",
+    "installation": "Use the supplied mounting template and suitable fixings for your wall. Confirm final weight, wall condition and mounting method with our team before installation."
+  },
+  {
+    "id": "UM-METAL-ORBIT",
+    "name": "Orbit Monogram",
+    "category": "Premium Metal",
+    "description": "A sculptural layered metal concept with live personalised lettering. Review the final artwork, dimensions and fabrication details with our team before production.",
+    "price": 7999,
+    "temporary_price": true,
+    "stock": 10,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "original-premium-metal-concept",
+    "image": "/assets/premium-metal-orbit-poster.webp",
+    "template": {
+      "layout_version": 2,
+      "image": "/assets/premium-metal-orbit-template.webp",
+      "blank_confirmed": true,
+      "aspect_ratio": 0.6666666666666666,
+      "allowed_fonts": [
+        "script",
+        "serif",
+        "sans",
+        "rounded"
+      ],
+      "font": "script",
+      "number_font": "serif",
+      "name_size": 100,
+      "number_size": 32,
+      "text_color": "#e2c18a",
+      "number_color": "#e2c18a",
+      "letter_finish": "metallic",
+      "text_layers": [
+        {
+          "key": "family",
+          "role": "name",
+          "label": "Family name",
+          "x": 0.5449999999999999,
+          "y": 0.53,
+          "bounds": {
+            "x": 0.18,
+            "y": 0.45,
+            "width": 0.73,
+            "height": 0.16
+          },
+          "size": 100,
+          "min_size": 14,
+          "max_size": 140,
+          "max_lines": 1,
+          "max_chars": 36,
+          "font": "script",
+          "color": "#e2c18a",
+          "default": "",
+          "required": true,
+          "permissions": {
+            "font": true,
+            "color": true,
+            "size": true,
+            "position": false,
+            "spacing": false
+          },
+          "allowed_fonts": [
+            "script",
+            "serif",
+            "sans",
+            "rounded"
+          ],
+          "align": "center",
+          "letter_spacing": 0,
+          "line_spacing": 1.2
+        },
+        {
+          "key": "room",
+          "role": "house",
+          "label": "Flat / room number",
+          "x": 0.745,
+          "y": 0.74,
+          "bounds": {
+            "x": 0.65,
+            "y": 0.7,
+            "width": 0.19,
+            "height": 0.08
+          },
+          "size": 32,
+          "min_size": 14,
+          "max_size": 140,
+          "max_lines": 1,
+          "max_chars": 10,
+          "font": "serif",
+          "color": "#e2c18a",
+          "default": "",
+          "required": false,
+          "permissions": {
+            "font": true,
+            "color": true,
+            "size": true,
+            "position": false,
+            "spacing": false
+          },
+          "allowed_fonts": [
+            "script",
+            "serif",
+            "sans",
+            "rounded"
+          ],
+          "align": "center",
+          "letter_spacing": 0,
+          "line_spacing": 1.2
+        },
+        {
+          "key": "initial",
+          "role": "extra",
+          "label": "Monogram initials",
+          "x": 0.17,
+          "y": 0.28500000000000003,
+          "bounds": {
+            "x": 0.1,
+            "y": 0.17,
+            "width": 0.14,
+            "height": 0.23
+          },
+          "size": 63,
+          "min_size": 14,
+          "max_size": 140,
+          "max_lines": 1,
+          "max_chars": 3,
+          "font": "serif",
+          "color": "#e2c18a",
+          "default": "UM",
+          "required": false,
+          "permissions": {
+            "font": true,
+            "color": true,
+            "size": true,
+            "position": false,
+            "spacing": false
+          },
+          "allowed_fonts": [
+            "script",
+            "serif",
+            "sans",
+            "rounded"
+          ],
+          "align": "center",
+          "letter_spacing": 0,
+          "line_spacing": 1.2
+        }
+      ],
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "empty_behavior": "fixed"
+    },
+    "presentation_wall": {
+      "image": "/assets/wall-entrance-07.webp",
+      "x": 0.52,
+      "y": 0.46,
+      "scale": 0.68
+    },
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "18 × 12 inches",
+        "width": 18,
+        "height": 12,
+        "extra": 0
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "Brushed metal",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Royal",
+      "Modern"
+    ],
+    "finder_colours": [
+      "Gold",
+      "Black"
+    ],
+    "finder_keywords": [
+      "premium",
+      "metal",
+      "sculptural",
+      "orbit",
+      "layered"
+    ],
+    "low_stock_threshold": 3,
+    "care": "Use a clean, soft dry cloth. Avoid abrasive polish, solvents and harsh chemicals.",
+    "installation": "Use the supplied mounting template and suitable fixings for your wall. Confirm final weight, wall condition and mounting method with our team before installation."
+  },
+  {
+    "id": "UM-METAL-RIBBON",
+    "name": "Architect’s Ribbon",
+    "category": "Premium Metal",
+    "description": "A sculptural layered metal concept with live personalised lettering. Review the final artwork, dimensions and fabrication details with our team before production.",
+    "price": 7499,
+    "temporary_price": true,
+    "stock": 10,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "original-premium-metal-concept",
+    "image": "/assets/premium-metal-ribbon-poster.webp",
+    "template": {
+      "layout_version": 2,
+      "image": "/assets/premium-metal-ribbon-template.webp",
+      "blank_confirmed": true,
+      "aspect_ratio": 0.6666666666666666,
+      "allowed_fonts": [
+        "script",
+        "serif",
+        "sans",
+        "rounded"
+      ],
+      "font": "serif",
+      "number_font": "sans",
+      "name_size": 100,
+      "number_size": 30,
+      "text_color": "#e2c18a",
+      "number_color": "#e2c18a",
+      "letter_finish": "metallic",
+      "text_layers": [
+        {
+          "key": "family",
+          "role": "name",
+          "label": "Family name",
+          "x": 0.535,
+          "y": 0.46,
+          "bounds": {
+            "x": 0.2,
+            "y": 0.32,
+            "width": 0.67,
+            "height": 0.28
+          },
+          "size": 100,
+          "min_size": 14,
+          "max_size": 140,
+          "max_lines": 1,
+          "max_chars": 36,
+          "font": "serif",
+          "color": "#e2c18a",
+          "default": "",
+          "required": true,
+          "permissions": {
+            "font": true,
+            "color": true,
+            "size": true,
+            "position": false,
+            "spacing": false
+          },
+          "allowed_fonts": [
+            "script",
+            "serif",
+            "sans",
+            "rounded"
+          ],
+          "align": "center",
+          "letter_spacing": 0,
+          "line_spacing": 1.2
+        },
+        {
+          "key": "room",
+          "role": "house",
+          "label": "Flat / room number",
+          "x": 0.475,
+          "y": 0.7575,
+          "bounds": {
+            "x": 0.35,
+            "y": 0.725,
+            "width": 0.25,
+            "height": 0.065
+          },
+          "size": 30,
+          "min_size": 14,
+          "max_size": 140,
+          "max_lines": 1,
+          "max_chars": 10,
+          "font": "sans",
+          "color": "#e2c18a",
+          "default": "",
+          "required": false,
+          "permissions": {
+            "font": true,
+            "color": true,
+            "size": true,
+            "position": false,
+            "spacing": false
+          },
+          "allowed_fonts": [
+            "script",
+            "serif",
+            "sans",
+            "rounded"
+          ],
+          "align": "center",
+          "letter_spacing": 0,
+          "line_spacing": 1.2
+        }
+      ],
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "empty_behavior": "fixed"
+    },
+    "presentation_wall": {
+      "image": "/assets/wall-entrance-03.webp",
+      "x": 0.52,
+      "y": 0.46,
+      "scale": 0.68
+    },
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "18 × 10 inches",
+        "width": 18,
+        "height": 10,
+        "extra": 0
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "Brushed metal",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Royal",
+      "Modern"
+    ],
+    "finder_colours": [
+      "Gold",
+      "Black"
+    ],
+    "finder_keywords": [
+      "premium",
+      "metal",
+      "sculptural",
+      "ribbon",
+      "layered"
+    ],
+    "low_stock_threshold": 3,
+    "care": "Use a clean, soft dry cloth. Avoid abrasive polish, solvents and harsh chemicals.",
+    "installation": "Use the supplied mounting template and suitable fixings for your wall. Confirm final weight, wall condition and mounting method with our team before installation."
+  },
+  {
+    "id": "UM-METAL-BOTANICAL",
+    "name": "Botanical Shadow",
+    "category": "Premium Metal",
+    "description": "A sculptural layered metal concept with live personalised lettering. Review the final artwork, dimensions and fabrication details with our team before production.",
+    "price": 6999,
+    "temporary_price": true,
+    "stock": 10,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "original-premium-metal-concept",
+    "image": "/assets/premium-metal-botanical-poster.webp",
+    "template": {
+      "layout_version": 2,
+      "image": "/assets/premium-metal-botanical-template.webp",
+      "blank_confirmed": true,
+      "aspect_ratio": 0.6666666666666666,
+      "allowed_fonts": [
+        "script",
+        "serif",
+        "sans",
+        "rounded"
+      ],
+      "font": "script",
+      "number_font": "sans",
+      "name_size": 110,
+      "number_size": 36,
+      "text_color": "#202522",
+      "number_color": "#202522",
+      "letter_finish": "metallic",
+      "text_layers": [
+        {
+          "key": "family",
+          "role": "name",
+          "label": "Family name",
+          "x": 0.5549999999999999,
+          "y": 0.51,
+          "bounds": {
+            "x": 0.32,
+            "y": 0.4,
+            "width": 0.47,
+            "height": 0.22
+          },
+          "size": 110,
+          "min_size": 14,
+          "max_size": 140,
+          "max_lines": 1,
+          "max_chars": 32,
+          "font": "script",
+          "color": "#202522",
+          "default": "",
+          "required": true,
+          "permissions": {
+            "font": true,
+            "color": true,
+            "size": true,
+            "position": false,
+            "spacing": false
+          },
+          "allowed_fonts": [
+            "script",
+            "serif",
+            "sans",
+            "rounded"
+          ],
+          "align": "center",
+          "letter_spacing": 0,
+          "line_spacing": 1.2
+        },
+        {
+          "key": "room",
+          "role": "house",
+          "label": "Flat / room number",
+          "x": 0.695,
+          "y": 0.79,
+          "bounds": {
+            "x": 0.61,
+            "y": 0.75,
+            "width": 0.17,
+            "height": 0.08
+          },
+          "size": 36,
+          "min_size": 14,
+          "max_size": 140,
+          "max_lines": 1,
+          "max_chars": 10,
+          "font": "sans",
+          "color": "#202522",
+          "default": "",
+          "required": false,
+          "permissions": {
+            "font": true,
+            "color": true,
+            "size": true,
+            "position": false,
+            "spacing": false
+          },
+          "allowed_fonts": [
+            "script",
+            "serif",
+            "sans",
+            "rounded"
+          ],
+          "align": "center",
+          "letter_spacing": 0,
+          "line_spacing": 1.2
+        }
+      ],
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "empty_behavior": "fixed"
+    },
+    "presentation_wall": {
+      "image": "/assets/wall-entrance-04.webp",
+      "x": 0.52,
+      "y": 0.46,
+      "scale": 0.68
+    },
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "18 × 12 inches",
+        "width": 18,
+        "height": 12,
+        "extra": 0
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "Brushed metal",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Royal",
+      "Modern",
+      "Botanical"
+    ],
+    "finder_colours": [
+      "Gold"
+    ],
+    "finder_keywords": [
+      "premium",
+      "metal",
+      "sculptural",
+      "botanical",
+      "layered"
+    ],
+    "low_stock_threshold": 3,
+    "care": "Use a clean, soft dry cloth. Avoid abrasive polish, solvents and harsh chemicals.",
+    "installation": "Use the supplied mounting template and suitable fixings for your wall. Confirm final weight, wall condition and mounting method with our team before installation."
+  }
+]

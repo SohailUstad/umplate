@@ -1,0 +1,417 @@
+{
+  "permission": "User stated they obtained permission to reuse the collection designs.",
+  "method": "Model-assisted removal of personal lettering and background, with separate live canvas text layers. Visual reconstructions are not original vector/CAD cutting files.",
+  "pricing": "Initial reference prices copied from the permitted public product data; editable by store admin.",
+  "stock": "25 per design is temporary test-store order capacity, not verified physical inventory.",
+  "products": [
+    {
+      "id": "UM-REFERENCE-01",
+      "source_url": "https://kalakrutinameplate.in/products/black-and-gold-geometric-laser-cut-nameplate-raghuwanshis",
+      "source_id": 9340977840284,
+      "source_images": [
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0062-01-hero.jpg?v=1792321958",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0062-02-front.jpg?v=1792321967",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0062-03-left-angle.jpg?v=1792321976",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0062-04-right-angle.jpg?v=1792321990"
+      ],
+      "private_blank": "01-blank.webp"
+    },
+    {
+      "id": "UM-REFERENCE-02",
+      "source_url": "https://kalakrutinameplate.in/products/brushed-copper-ganesha-nameplate-mhaske",
+      "source_id": 9361342169244,
+      "source_images": [
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/mhaske-copper-01-hero.jpg?v=1792991900",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/mhaske-copper-02-front.jpg?v=1792991910",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/mhaske-copper-03-left-angle.jpg?v=1792991962",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/mhaske-copper-04-right-angle.jpg?v=1792991974",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/mhaske-copper-05-extra-original-oblique.jpg?v=1792992032"
+      ],
+      "private_blank": "02-blank.webp"
+    },
+    {
+      "id": "UM-REFERENCE-03",
+      "source_url": "https://kalakrutinameplate.in/products/brushed-gold-nameplate-methwani-s",
+      "source_id": 9361328504988,
+      "source_images": [
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/methwanis-01-hero.jpg?v=1792990183",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/methwanis-02-front.jpg?v=1792990194",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/methwanis-03-left-angle.jpg?v=1792990235",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/methwanis-04-right-angle.jpg?v=1792990244",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/methwanis-05-extra-low-angle.jpg?v=1792990290"
+      ],
+      "private_blank": "03-blank.webp"
+    },
+    {
+      "id": "UM-REFERENCE-04",
+      "source_url": "https://kalakrutinameplate.in/products/black-oval-rajmudra-laser-cut-nameplate-sawant",
+      "source_id": 9340978856092,
+      "source_images": [
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/pid-9340978856092-01-hero.jpg?v=1792324089",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/pid-9340978856092-02-front.jpg?v=1792324100",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/pid-9340978856092-03-left-angle.jpg?v=1792324109",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/pid-9340978856092-04-right-angle.jpg?v=1792324119",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/pid-9340978856092-05-extra-original-oblique.jpg?v=1792324128"
+      ],
+      "private_blank": "04-blank.webp"
+    },
+    {
+      "id": "UM-REFERENCE-05",
+      "source_url": "https://kalakrutinameplate.in/products/silver-script-laser-cut-nameplate-anekant",
+      "source_id": 9340945367196,
+      "source_images": [
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0001-anekant-01-apartment-hero.jpg?v=1792261033",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0001-anekant-02-front.jpg?v=1792261066",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0001-anekant-03-left-angle.jpg?v=1792261074",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0001-anekant-04-right-angle.jpg?v=1792261082"
+      ],
+      "private_blank": "05-blank.webp"
+    },
+    {
+      "id": "UM-REFERENCE-06",
+      "source_url": "https://kalakrutinameplate.in/products/brushed-rose-gold-led-nameplate-masha",
+      "source_id": 9360289398940,
+      "source_images": [
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/masha-led-01-hero.jpg?v=1792949979",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/masha-led-02-front.jpg?v=1792949992",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/masha-led-03-left-angle.jpg?v=1792950023",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/masha-led-04-right-angle.jpg?v=1792950035",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/masha-led-05-extra-led-off.jpg?v=1792950065"
+      ],
+      "private_blank": "06-blank.webp"
+    },
+    {
+      "id": "UM-REFERENCE-07",
+      "source_url": "https://kalakrutinameplate.in/products/copper-tone-round-laser-cut-nameplate-aaranya",
+      "source_id": 9340951756956,
+      "source_images": [
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0029-01-hero.jpg?v=1792284177",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0029-02-front.jpg?v=1792284185",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0029-03-left-angle.jpg?v=1792284193",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0029-04-right-angle.jpg?v=1792284202",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0029-05-extra-raised-script-detail.jpg?v=1792284209"
+      ],
+      "private_blank": "07-blank.webp"
+    },
+    {
+      "id": "UM-REFERENCE-08",
+      "source_url": "https://kalakrutinameplate.in/products/stone-nameplate-basera",
+      "source_id": 9340910076060,
+      "source_images": [
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/pid-9340910076060-basera-01-hero.jpg?v=1792262264",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/pid-9340910076060-basera-02-front.jpg?v=1792262273",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/pid-9340910076060-basera-03-left-angle.jpg?v=1792262281",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/pid-9340910076060-basera-04-right-angle.jpg?v=1792262289",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/pid-9340910076060-basera-05-extra-low-angle.jpg?v=1792262298"
+      ],
+      "private_blank": "08-blank.webp"
+    },
+    {
+      "id": "UM-REFERENCE-09",
+      "source_url": "https://kalakrutinameplate.in/products/ornate-laser-cut-nameplate-on-woodgrain-panel-sankhalas",
+      "source_id": 9340950675612,
+      "source_images": [
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0025-01-hero.jpg?v=1792273237",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0025-02-front.jpg?v=1792273246",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0025-03-left-angle.jpg?v=1792273253",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0025-04-right-angle.jpg?v=1792273262",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0025-05-extra-panel-and-standoff-detail.jpg?v=1792273272"
+      ],
+      "private_blank": "09-blank.webp"
+    },
+    {
+      "id": "UM-REFERENCE-10",
+      "source_url": "https://kalakrutinameplate.in/products/gold-tone-framed-marathi-calligraphy-laser-cut-nameplate",
+      "source_id": 9340950347932,
+      "source_images": [
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0023-01-hero.jpg?v=1792265656",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0023-02-front.jpg?v=1792265664",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0023-03-left-angle.jpg?v=1792265673",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0023-04-right-angle.jpg?v=1792265681",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0023-05-extra-raised-calligraphy-detail.jpg?v=1792265688"
+      ],
+      "private_blank": "10-blank.webp"
+    },
+    {
+      "id": "UM-REFERENCE-11",
+      "source_url": "https://kalakrutinameplate.in/products/rose-gold-tone-marathi-calligraphy-laser-cut-nameplate",
+      "source_id": 9340950446236,
+      "source_images": [
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0024-01-hero.jpg?v=1792269231",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0024-02-front.jpg?v=1792269240",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0024-03-left-angle.jpg?v=1792269248",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0024-04-right-angle.jpg?v=1792269256",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0024-05-extra-calligraphy-detail.jpg?v=1792269264"
+      ],
+      "private_blank": "11-blank.webp"
+    },
+    {
+      "id": "UM-REFERENCE-12",
+      "source_url": "https://kalakrutinameplate.in/products/round-ganesha-wood-finish-nameplate-bhushan-priya-patil",
+      "source_id": 9358180483228,
+      "source_images": [
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/bhushan-priya-patil-01-hero.jpg?v=1792838224",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/bhushan-priya-patil-02-front.jpg?v=1792838233",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/bhushan-priya-patil-03-left-angle.jpg?v=1792838240",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/bhushan-priya-patil-04-right-angle.jpg?v=1792838248",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/bhushan-priya-patil-05-extra-oblique.jpg?v=1792838257"
+      ],
+      "private_blank": "12-blank.webp"
+    },
+    {
+      "id": "UM-REFERENCE-13",
+      "source_url": "https://kalakrutinameplate.in/products/vertical-gold-tone-marathi-family-laser-cut-nameplate",
+      "source_id": 9340962635932,
+      "source_images": [
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0040-01-hero.jpg?v=1792307514",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0040-02-front.jpg?v=1792307541",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0040-03-left-angle.jpg?v=1792307521",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0040-04-right-angle.jpg?v=1792307529"
+      ],
+      "private_blank": "13-blank.webp"
+    },
+    {
+      "id": "UM-REFERENCE-14",
+      "source_url": "https://kalakrutinameplate.in/products/gold-tone-floral-laser-cut-family-nameplate-mehtas",
+      "source_id": 9340970565788,
+      "source_images": [
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0044-01-hero.jpg?v=1792310740",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0044-02-front.jpg?v=1792310766",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0044-03-left-angle.jpg?v=1792310779",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0044-04-right-angle.jpg?v=1792310825",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0044-05-extra-original-diagonal-detail.jpg?v=1792310805"
+      ],
+      "private_blank": "14-blank.webp"
+    },
+    {
+      "id": "UM-REFERENCE-15",
+      "source_url": "https://kalakrutinameplate.in/products/gold-tone-ornamental-laser-cut-nameplate-dev-villa",
+      "source_id": 9340977643676,
+      "source_images": [
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0058-01-hero.jpg?v=1792319530",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0058-02-front.jpg?v=1792319547",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0058-03-left-angle.jpg?v=1792319561",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0058-04-right-angle.jpg?v=1792320706"
+      ],
+      "private_blank": "15-blank.webp"
+    },
+    {
+      "id": "UM-REFERENCE-16",
+      "source_url": "https://kalakrutinameplate.in/products/ornate-black-laser-cut-nameplate-with-house-number-rungtas",
+      "source_id": 9340949430428,
+      "source_images": [
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0022-01-hero.jpg?v=1792265064",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0022-02-front.jpg?v=1792265072",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0022-03-left-angle.jpg?v=1792265080",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0022-04-right-angle.jpg?v=1792265088",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0022-05-extra-hardware-detail.jpg?v=1792265097"
+      ],
+      "private_blank": "16-blank.webp"
+    },
+    {
+      "id": "UM-REFERENCE-17",
+      "source_url": "https://kalakrutinameplate.in/products/ornate-black-laser-cut-nameplate-with-house-number-mahajan",
+      "source_id": 9340976529564,
+      "source_images": [
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0045-01-hero.jpg?v=1792313287",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0045-02-front.jpg?v=1792313324",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0045-03-left-angle.jpg?v=1792313299",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0045-04-right-angle.jpg?v=1792313336",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0045-05-extra-original-low-angle.jpg?v=1792313343"
+      ],
+      "private_blank": "17-blank.webp"
+    },
+    {
+      "id": "UM-REFERENCE-18",
+      "source_url": "https://kalakrutinameplate.in/products/copper-tone-oval-laser-cut-nameplate-prakash-kataria",
+      "source_id": 9340960473244,
+      "source_images": [
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0039-01-hero.jpg?v=1792307000",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0039-02-front.jpg?v=1792307008",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0039-03-left-angle.jpg?v=1792307016",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0039-04-right-angle.jpg?v=1792307025",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0039-05-extra-original-diagonal-detail.jpg?v=1792307034"
+      ],
+      "private_blank": "18-blank.webp"
+    },
+    {
+      "id": "UM-REFERENCE-19",
+      "source_url": "https://kalakrutinameplate.in/products/copper-tone-ornamental-laser-cut-nameplate-bothra",
+      "source_id": 9340958572700,
+      "source_images": [
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0038-01-hero.jpg?v=1792305056",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0038-02-front.jpg?v=1792305070",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0038-03-left-angle.jpg?v=1792305084",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0038-04-right-angle.jpg?v=1792305103",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0038-05-extra-original-oblique-detail.jpg?v=1792305112"
+      ],
+      "private_blank": "19-blank.webp"
+    },
+    {
+      "id": "UM-REFERENCE-20",
+      "source_url": "https://kalakrutinameplate.in/products/ornate-silver-laser-cut-nameplate-with-house-number-shaikhs",
+      "source_id": 9340964176028,
+      "source_images": [
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0042-01-hero.jpg?v=1792309234",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0042-02-front.jpg?v=1792309242",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0042-03-left-angle.jpg?v=1792309250",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0042-04-right-angle.jpg?v=1792309260",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0042-05-extra-original-low-angle.jpg?v=1792309268"
+      ],
+      "private_blank": "20-blank.webp"
+    },
+    {
+      "id": "UM-REFERENCE-21",
+      "source_url": "https://kalakrutinameplate.in/products/dark-blue-and-silver-script-laser-cut-nameplate-sushils",
+      "source_id": 9340963946652,
+      "source_images": [
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0041-01-hero.jpg?v=1792308303",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0041-02-front.jpg?v=1792308323",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0041-03-left-angle.jpg?v=1792308331",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0041-04-right-angle.jpg?v=1792308342",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0041-05-extra-original-edge-detail.jpg?v=1792308355"
+      ],
+      "private_blank": "21-blank.webp"
+    },
+    {
+      "id": "UM-REFERENCE-22",
+      "source_url": "https://kalakrutinameplate.in/products/gold-tone-ornamental-laser-cut-nameplate-guruchandra",
+      "source_id": 9340977545372,
+      "source_images": [
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0050-01-hero.jpg?v=1792316458",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0050-02-front.jpg?v=1792316468",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0050-03-left-angle.jpg?v=1792316481",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0050-04-right-angle.jpg?v=1792316497",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0050-05-extra-original-low-angle.jpg?v=1792316509"
+      ],
+      "private_blank": "22-blank.webp"
+    },
+    {
+      "id": "UM-REFERENCE-23",
+      "source_url": "https://kalakrutinameplate.in/products/gold-tone-marathi-family-laser-cut-nameplate",
+      "source_id": 9340956901532,
+      "source_images": [
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0036-01-hero.jpg?v=1792302927",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0036-02-front.jpg?v=1792302947",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0036-03-left-angle.jpg?v=1792302968",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0036-04-right-angle.jpg?v=1792302960",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0036-05-extra-original-topdown-detail.jpg?v=1792302978"
+      ],
+      "private_blank": "23-blank.webp"
+    },
+    {
+      "id": "UM-REFERENCE-24",
+      "source_url": "https://kalakrutinameplate.in/products/copper-tone-oval-laser-cut-nameplate-kishor-patil",
+      "source_id": 9340954804380,
+      "source_images": [
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0034-01-hero.jpg?v=1792299050",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0034-02-front.jpg?v=1792299036",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0034-03-left-angle.jpg?v=1792299064",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0034-04-right-angle.jpg?v=1792299076",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0034-05-extra-raised-lettering-detail.jpg?v=1792299086"
+      ],
+      "private_blank": "24-blank.webp"
+    },
+    {
+      "id": "UM-REFERENCE-25",
+      "source_url": "https://kalakrutinameplate.in/products/woodgrain-laser-cut-family-nameplate-roshni-and-vikas-jain",
+      "source_id": 9340954017948,
+      "source_images": [
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0032-01-hero.jpg?v=1792294885",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0032-02-front.jpg?v=1792294893",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0032-03-left-angle.jpg?v=1792294903",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0032-04-right-angle.jpg?v=1792294912",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0032-05-extra-unfitted-panel-detail.jpg?v=1792294920"
+      ],
+      "private_blank": "25-blank.webp"
+    },
+    {
+      "id": "UM-REFERENCE-26",
+      "source_url": "https://kalakrutinameplate.in/products/black-floral-laser-cut-nameplate-yashwant-karli",
+      "source_id": 9340951593116,
+      "source_images": [
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0028-01-hero.jpg?v=1792282323",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0028-02-front.jpg?v=1792282334",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0028-03-left-angle.jpg?v=1792282371",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0028-04-right-angle.jpg?v=1792282404",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0028-05-extra-layer-and-hardware-detail.jpg?v=1792282440"
+      ],
+      "private_blank": "26-blank.webp"
+    },
+    {
+      "id": "UM-REFERENCE-27",
+      "source_url": "https://kalakrutinameplate.in/products/black-ornamental-laser-cut-nameplate-shankar-villa",
+      "source_id": 9340951494812,
+      "source_images": [
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0026-01-hero.jpg?v=1792275696",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0026-02-front.jpg?v=1792275704",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0026-03-left-angle.jpg?v=1792275715",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0026-04-right-angle.jpg?v=1792275723",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0026-05-extra-ornament-and-hardware-detail.jpg?v=1792275731"
+      ],
+      "private_blank": "27-blank.webp"
+    },
+    {
+      "id": "UM-REFERENCE-28",
+      "source_url": "https://kalakrutinameplate.in/products/ornate-silver-laser-cut-nameplate-sankhalas",
+      "source_id": 9340948512924,
+      "source_images": [
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0018-01-hero.jpg?v=1792263608",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0018-02-front.jpg?v=1792263617",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0018-03-left-angle.jpg?v=1792263637",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0018-04-right-angle.jpg?v=1792263673"
+      ],
+      "private_blank": "28-blank.webp"
+    },
+    {
+      "id": "UM-REFERENCE-29",
+      "source_url": "https://kalakrutinameplate.in/products/gold-and-green-ganesha-laser-cut-nameplate-pathare-mansion",
+      "source_id": 9340981510300,
+      "source_images": [
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/pid-9340981510300-01-hero_d48e3937-96c5-4989-89be-406f831f6159.jpg?v=1792328579",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/pid-9340981510300-02-front_5497df33-aa4e-4df2-bb30-fff933748bf7.jpg?v=1792327875",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/pid-9340981510300-03-left-angle_39d19dda-58f3-4110-aef4-db0a4c9c39e8.jpg?v=1792327884",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/pid-9340981510300-04-right-angle_f508750e-b868-48a5-a4b5-22b2d244a6a3.jpg?v=1792327895",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/pid-9340981510300-05-extra-original-reflection_8b6a54a4-47b9-4414-8f7b-f94d486ea824.jpg?v=1792327905"
+      ],
+      "private_blank": "29-blank.webp"
+    },
+    {
+      "id": "UM-REFERENCE-30",
+      "source_url": "https://kalakrutinameplate.in/products/silver-flower-vine-laser-cut-nameplate-raghuwanshi",
+      "source_id": 9340947267740,
+      "source_images": [
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0016-01-hero.jpg?v=1792263230",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0016-02-front.jpg?v=1792263239",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0016-03-left-angle.jpg?v=1792263247",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/KKLC0016-04-right-angle.jpg?v=1792263255"
+      ],
+      "private_blank": "30-blank.webp"
+    },
+    {
+      "id": "UM-REFERENCE-31",
+      "source_url": "https://kalakrutinameplate.in/products/brushed-gold-round-led-nameplate-madkar",
+      "source_id": 9360071819420,
+      "source_images": [
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/madkar-01-hero.jpg?v=1792940479",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/madkar-02-front.jpg?v=1792940493",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/madkar-03-left-angle.jpg?v=1792940589",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/madkar-04-right-angle.jpg?v=1792940602",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/madkar-05-extra-led-off.jpg?v=1792940615"
+      ],
+      "private_blank": "31-blank.webp"
+    },
+    {
+      "id": "UM-REFERENCE-32",
+      "source_url": "https://kalakrutinameplate.in/products/round-brown-stone-nameplate-with-mirror-gloss-pure-brass-letters-samruddhi-rakesh",
+      "source_id": 9349335482524,
+      "source_images": [
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/samruddhi-rakesh-brown-stone-brass-20x20-01-hero.jpg?v=1792500268",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/samruddhi-rakesh-brown-stone-brass-20x20-02-front.jpg?v=1792500278",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/samruddhi-rakesh-brown-stone-brass-20x20-03-left-angle.jpg?v=1792500718",
+        "https://cdn.shopify.com/s/files/1/0760/2189/1228/files/samruddhi-rakesh-brown-stone-brass-20x20-04-right-angle.jpg?v=1792500487"
+      ],
+      "private_blank": "32-blank.webp"
+    }
+  ]
+}

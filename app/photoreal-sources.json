@@ -1,0 +1,122 @@
+[
+  {
+    "number": 1,
+    "name": "Signature Roof",
+    "category": "Modern",
+    "file": "01.png"
+  },
+  {
+    "number": 2,
+    "name": "Royal Laurel",
+    "category": "Premium",
+    "file": "02.png"
+  },
+  {
+    "number": 3,
+    "name": "Warm Walnut",
+    "category": "Classic",
+    "file": "03.png"
+  },
+  {
+    "number": 4,
+    "name": "Frosted Edge",
+    "category": "Modern",
+    "file": "04.png"
+  },
+  {
+    "number": 5,
+    "name": "Crown Crest",
+    "category": "Premium",
+    "file": "05.png"
+  },
+  {
+    "number": 6,
+    "name": "Botanical Welcome",
+    "category": "Botanical",
+    "file": "06.png"
+  },
+  {
+    "number": 7,
+    "name": "Midnight Hex",
+    "category": "Modern",
+    "file": "07.png"
+  },
+  {
+    "number": 8,
+    "name": "Rose Gold Glass",
+    "category": "Premium",
+    "file": "08.png"
+  },
+  {
+    "number": 9,
+    "name": "Heritage Arch",
+    "category": "Classic",
+    "file": "09.png"
+  },
+  {
+    "number": 10,
+    "name": "Floating Silver",
+    "category": "Modern",
+    "file": "10.png"
+  },
+  {
+    "number": 11,
+    "name": "Peacock Brass",
+    "category": "Premium",
+    "file": "11.png"
+  },
+  {
+    "number": 12,
+    "name": "Copper Horizon",
+    "category": "Modern",
+    "file": "12.png"
+  },
+  {
+    "number": 13,
+    "name": "Emerald Estate",
+    "category": "Premium",
+    "file": "13.png"
+  },
+  {
+    "number": 14,
+    "name": "Scandinavian Oak",
+    "category": "Minimal",
+    "file": "14.png"
+  },
+  {
+    "number": 15,
+    "name": "Monogram Halo",
+    "category": "Premium",
+    "file": "15.png"
+  },
+  {
+    "number": 16,
+    "name": "Art Deco Avenue",
+    "category": "Premium",
+    "file": "16.png"
+  },
+  {
+    "number": 17,
+    "name": "Lotus Ivory",
+    "category": "Botanical",
+    "file": "17.png"
+  },
+  {
+    "number": 18,
+    "name": "Slate & Steel",
+    "category": "Modern",
+    "file": "18.png"
+  },
+  {
+    "number": 19,
+    "name": "Golden Leaf Script",
+    "category": "Botanical",
+    "file": "19.png"
+  },
+  {
+    "number": 20,
+    "name": "Pearl Capsule",
+    "category": "Minimal",
+    "file": "20.png"
+  }
+]

@@ -1,0 +1,12 @@
+/storage/*
+!/storage/.gitkeep
+.env
+node_modules/
+/hosting/runtime/
+/dist/
+/node_modules/
+/outputs/
+/.npm-cache/
+
+/app/photoreal-masters/
+/app/catalogue-wall.png

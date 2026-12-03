@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import worker from '../dist/server/index.js';
+let release,batches=0;const initialization=new Promise(resolve=>release=resolve);
+const env={DB:{prepare(){return {bind(){return this;},async first(){return null;}};},async batch(){batches++;await initialization;}}};
+const request=()=>new Request('https://example.test/api.php?action=image&id=invalid');
+const first=worker.fetch(request(),env);
+const concurrent=await Promise.race([worker.fetch(request(),env),new Promise((_,reject)=>setTimeout(()=>reject(Error('Concurrent request waited on another request-owned promise')),1000))]);
+assert.equal(concurrent.status,503);assert.match(concurrent.headers.get('Content-Type'),/application\/json/);assert.equal(concurrent.headers.get('Retry-After'),'1');
+release();assert.equal((await first).status,404);
+assert.equal((await worker.fetch(request(),env)).status,404);assert.equal(batches,1);
+console.log('PASS: concurrent requests return JSON without awaiting another invocation; later requests recover normally.');

@@ -1,0 +1,736 @@
+[
+  {
+    "id": "UM-CUSTOMER-CIRCLE",
+    "name": "Leaf Circle — Four Line",
+    "category": "Laser Cutting",
+    "description": "Personalise each available name and number line. Review your finished artwork before manufacture.",
+    "price": 4499,
+    "stock": 25,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "customer-permitted-reference-reconstruction",
+    "image": "/assets/customer-circle-poster.webp",
+    "template": {
+      "image": "/assets/customer-circle-template.webp",
+      "blank_confirmed": true,
+      "layout_version": 2,
+      "aspect_ratio": 1,
+      "allowed_fonts": [
+        "script",
+        "serif",
+        "sans",
+        "rounded"
+      ],
+      "text_layers": [
+        {
+          "key": "family",
+          "role": "name",
+          "label": "Names",
+          "bounds": {
+            "x": 0.1,
+            "y": 0.29,
+            "width": 0.79,
+            "height": 0.18
+          },
+          "x": 0.495,
+          "y": 0.38,
+          "size": 88,
+          "min_size": 14,
+          "max_size": 140,
+          "max_chars": 32,
+          "max_lines": 1,
+          "font": "script",
+          "color": "#171919",
+          "default": "",
+          "required": true,
+          "permissions": {
+            "font": true,
+            "color": true,
+            "size": true,
+            "position": false,
+            "spacing": false
+          },
+          "allowed_fonts": [
+            "script",
+            "serif",
+            "sans",
+            "rounded"
+          ],
+          "align": "center",
+          "letter_spacing": 0,
+          "line_spacing": 1.2
+        },
+        {
+          "key": "surname",
+          "role": "extra",
+          "label": "Surname",
+          "bounds": {
+            "x": 0.2,
+            "y": 0.5,
+            "width": 0.6,
+            "height": 0.15
+          },
+          "x": 0.5,
+          "y": 0.575,
+          "size": 82,
+          "min_size": 14,
+          "max_size": 140,
+          "max_chars": 24,
+          "max_lines": 1,
+          "font": "script",
+          "color": "#171919",
+          "default": "",
+          "required": false,
+          "permissions": {
+            "font": true,
+            "color": true,
+            "size": true,
+            "position": false,
+            "spacing": false
+          },
+          "allowed_fonts": [
+            "script",
+            "serif",
+            "sans",
+            "rounded"
+          ],
+          "align": "center",
+          "letter_spacing": 0,
+          "line_spacing": 1.2
+        },
+        {
+          "key": "room",
+          "role": "house",
+          "label": "Room / flat number",
+          "bounds": {
+            "x": 0.34,
+            "y": 0.175,
+            "width": 0.3,
+            "height": 0.1
+          },
+          "x": 0.49,
+          "y": 0.22499999999999998,
+          "size": 45,
+          "min_size": 14,
+          "max_size": 140,
+          "max_chars": 10,
+          "max_lines": 1,
+          "font": "script",
+          "color": "#eeeeea",
+          "default": "",
+          "required": false,
+          "permissions": {
+            "font": true,
+            "color": true,
+            "size": true,
+            "position": false,
+            "spacing": false
+          },
+          "allowed_fonts": [
+            "script",
+            "serif",
+            "sans",
+            "rounded"
+          ],
+          "align": "center",
+          "letter_spacing": 0,
+          "line_spacing": 1.2
+        },
+        {
+          "key": "home",
+          "role": "extra",
+          "label": "Home name",
+          "bounds": {
+            "x": 0.33,
+            "y": 0.74,
+            "width": 0.32,
+            "height": 0.08
+          },
+          "x": 0.49,
+          "y": 0.78,
+          "size": 38,
+          "min_size": 14,
+          "max_size": 140,
+          "max_chars": 20,
+          "max_lines": 1,
+          "font": "script",
+          "color": "#eeeeea",
+          "default": "",
+          "required": false,
+          "permissions": {
+            "font": true,
+            "color": true,
+            "size": true,
+            "position": false,
+            "spacing": false
+          },
+          "allowed_fonts": [
+            "script",
+            "serif",
+            "sans",
+            "rounded"
+          ],
+          "align": "center",
+          "letter_spacing": 0,
+          "line_spacing": 1.2
+        }
+      ],
+      "font": "script",
+      "number_font": "script",
+      "name_size": 88,
+      "number_size": 45,
+      "text_color": "#171919",
+      "number_color": "#eeeeea",
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "letter_finish": "raised",
+      "empty_behavior": "fixed"
+    },
+    "colors": [
+      "Black"
+    ],
+    "sizes": [
+      {
+        "label": "18 × 18 inches",
+        "width": 18,
+        "height": 18,
+        "extra": 0
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "Matte black",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Modern",
+      "Elegant"
+    ],
+    "finder_colours": [
+      "Black"
+    ],
+    "finder_keywords": [
+      "laser cut",
+      "calligraphy",
+      "metal",
+      "circle"
+    ],
+    "care": "Clean with a soft dry cloth.",
+    "installation": "Confirm the mounting surface and final artwork before manufacture.",
+    "design_status": "ready"
+  },
+  {
+    "id": "UM-CUSTOMER-LEAF",
+    "name": "Botanical Open Frame",
+    "category": "Laser Cutting",
+    "description": "Personalise each available name and number line. Review your finished artwork before manufacture.",
+    "price": 3999,
+    "stock": 25,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "customer-permitted-reference-reconstruction",
+    "image": "/assets/customer-leaf-poster.webp",
+    "template": {
+      "image": "/assets/customer-leaf-template.webp",
+      "blank_confirmed": true,
+      "layout_version": 2,
+      "aspect_ratio": 0.6666666666666666,
+      "allowed_fonts": [
+        "script",
+        "serif",
+        "sans",
+        "rounded"
+      ],
+      "text_layers": [
+        {
+          "key": "family",
+          "role": "name",
+          "label": "Family name",
+          "bounds": {
+            "x": 0.22,
+            "y": 0.24,
+            "width": 0.56,
+            "height": 0.22
+          },
+          "x": 0.5,
+          "y": 0.35,
+          "size": 85,
+          "min_size": 14,
+          "max_size": 140,
+          "max_chars": 30,
+          "max_lines": 1,
+          "font": "script",
+          "color": "#171919",
+          "default": "",
+          "required": true,
+          "permissions": {
+            "font": true,
+            "color": true,
+            "size": true,
+            "position": false,
+            "spacing": false
+          },
+          "allowed_fonts": [
+            "script",
+            "serif",
+            "sans",
+            "rounded"
+          ],
+          "align": "center",
+          "letter_spacing": 0,
+          "line_spacing": 1.2
+        },
+        {
+          "key": "names",
+          "role": "extra",
+          "label": "Individual names",
+          "bounds": {
+            "x": 0.2,
+            "y": 0.47,
+            "width": 0.6,
+            "height": 0.19
+          },
+          "x": 0.5,
+          "y": 0.565,
+          "size": 60,
+          "min_size": 14,
+          "max_size": 140,
+          "max_chars": 36,
+          "max_lines": 1,
+          "font": "script",
+          "color": "#171919",
+          "default": "",
+          "required": false,
+          "permissions": {
+            "font": true,
+            "color": true,
+            "size": true,
+            "position": false,
+            "spacing": false
+          },
+          "allowed_fonts": [
+            "script",
+            "serif",
+            "sans",
+            "rounded"
+          ],
+          "align": "center",
+          "letter_spacing": 0,
+          "line_spacing": 1.2
+        },
+        {
+          "key": "room",
+          "role": "house",
+          "label": "Room / flat number",
+          "bounds": {
+            "x": 0.36,
+            "y": 0.7,
+            "width": 0.28,
+            "height": 0.13
+          },
+          "x": 0.5,
+          "y": 0.7649999999999999,
+          "size": 48,
+          "min_size": 14,
+          "max_size": 140,
+          "max_chars": 10,
+          "max_lines": 1,
+          "font": "sans",
+          "color": "#171919",
+          "default": "",
+          "required": false,
+          "permissions": {
+            "font": true,
+            "color": true,
+            "size": true,
+            "position": false,
+            "spacing": false
+          },
+          "allowed_fonts": [
+            "script",
+            "serif",
+            "sans",
+            "rounded"
+          ],
+          "align": "center",
+          "letter_spacing": 0,
+          "line_spacing": 1.2
+        }
+      ],
+      "font": "script",
+      "number_font": "sans",
+      "name_size": 85,
+      "number_size": 48,
+      "text_color": "#171919",
+      "number_color": "#171919",
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "letter_finish": "raised",
+      "empty_behavior": "fixed"
+    },
+    "colors": [
+      "Black"
+    ],
+    "sizes": [
+      {
+        "label": "18 × 18 inches",
+        "width": 18,
+        "height": 18,
+        "extra": 0
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "Matte black",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Modern",
+      "Elegant"
+    ],
+    "finder_colours": [
+      "Black"
+    ],
+    "finder_keywords": [
+      "laser cut",
+      "calligraphy",
+      "metal",
+      "leaf"
+    ],
+    "care": "Clean with a soft dry cloth.",
+    "installation": "Confirm the mounting surface and final artwork before manufacture.",
+    "design_status": "ready"
+  },
+  {
+    "id": "UM-CUSTOMER-FLOURISH",
+    "name": "Calligraphy Flourish",
+    "category": "Laser Cutting",
+    "description": "Personalise each available name and number line. Review your finished artwork before manufacture.",
+    "price": 3499,
+    "stock": 25,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "customer-permitted-reference-reconstruction",
+    "image": "/assets/customer-flourish-poster.webp",
+    "template": {
+      "image": "/assets/customer-flourish-template.webp",
+      "blank_confirmed": true,
+      "layout_version": 2,
+      "aspect_ratio": 0.6666666666666666,
+      "allowed_fonts": [
+        "script",
+        "serif",
+        "sans",
+        "rounded"
+      ],
+      "text_layers": [
+        {
+          "key": "family",
+          "role": "name",
+          "label": "Family name",
+          "bounds": {
+            "x": 0.12,
+            "y": 0.28,
+            "width": 0.76,
+            "height": 0.25
+          },
+          "x": 0.5,
+          "y": 0.405,
+          "size": 115,
+          "min_size": 14,
+          "max_size": 140,
+          "max_chars": 26,
+          "max_lines": 1,
+          "font": "script",
+          "color": "#171919",
+          "default": "",
+          "required": true,
+          "permissions": {
+            "font": true,
+            "color": true,
+            "size": true,
+            "position": false,
+            "spacing": false
+          },
+          "allowed_fonts": [
+            "script",
+            "serif",
+            "sans",
+            "rounded"
+          ],
+          "align": "center",
+          "letter_spacing": 0,
+          "line_spacing": 1.2
+        },
+        {
+          "key": "room",
+          "role": "house",
+          "label": "Room / flat number",
+          "bounds": {
+            "x": 0.34,
+            "y": 0.855,
+            "width": 0.29,
+            "height": 0.075
+          },
+          "x": 0.485,
+          "y": 0.8925,
+          "size": 28,
+          "min_size": 14,
+          "max_size": 140,
+          "max_chars": 12,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#dedbd2",
+          "default": "",
+          "required": false,
+          "permissions": {
+            "font": true,
+            "color": true,
+            "size": true,
+            "position": false,
+            "spacing": false
+          },
+          "allowed_fonts": [
+            "script",
+            "serif",
+            "sans",
+            "rounded"
+          ],
+          "align": "center",
+          "letter_spacing": 0,
+          "line_spacing": 1.2
+        }
+      ],
+      "font": "script",
+      "number_font": "serif",
+      "name_size": 115,
+      "number_size": 28,
+      "text_color": "#171919",
+      "number_color": "#dedbd2",
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "letter_finish": "raised",
+      "empty_behavior": "fixed"
+    },
+    "colors": [
+      "Black"
+    ],
+    "sizes": [
+      {
+        "label": "18 × 6 inches",
+        "width": 18,
+        "height": 6,
+        "extra": 0
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "Matte black",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Modern",
+      "Elegant"
+    ],
+    "finder_colours": [
+      "Black"
+    ],
+    "finder_keywords": [
+      "laser cut",
+      "calligraphy",
+      "metal",
+      "flourish"
+    ],
+    "care": "Clean with a soft dry cloth.",
+    "installation": "Confirm the mounting surface and final artwork before manufacture.",
+    "design_status": "ready"
+  },
+  {
+    "id": "UM-CUSTOMER-RAIL",
+    "name": "Signature Rail",
+    "category": "Laser Cutting",
+    "description": "Personalise each available name and number line. Review your finished artwork before manufacture.",
+    "price": 2999,
+    "stock": 25,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "customer-permitted-reference-reconstruction",
+    "image": "/assets/customer-rail-poster.webp",
+    "template": {
+      "image": "/assets/customer-rail-template.webp",
+      "blank_confirmed": true,
+      "layout_version": 2,
+      "aspect_ratio": 0.6666666666666666,
+      "allowed_fonts": [
+        "script",
+        "serif",
+        "sans",
+        "rounded"
+      ],
+      "text_layers": [
+        {
+          "key": "family",
+          "role": "name",
+          "label": "Family / home name",
+          "bounds": {
+            "x": 0.06,
+            "y": 0.32,
+            "width": 0.88,
+            "height": 0.32
+          },
+          "x": 0.5,
+          "y": 0.48,
+          "size": 115,
+          "min_size": 14,
+          "max_size": 140,
+          "max_chars": 32,
+          "max_lines": 1,
+          "font": "script",
+          "color": "#171919",
+          "default": "",
+          "required": true,
+          "permissions": {
+            "font": true,
+            "color": true,
+            "size": true,
+            "position": false,
+            "spacing": false
+          },
+          "allowed_fonts": [
+            "script",
+            "serif",
+            "sans",
+            "rounded"
+          ],
+          "align": "center",
+          "letter_spacing": 0,
+          "line_spacing": 1.2
+        },
+        {
+          "key": "room",
+          "role": "house",
+          "label": "Room / flat number",
+          "bounds": {
+            "x": 0.61,
+            "y": 0.79,
+            "width": 0.29,
+            "height": 0.11
+          },
+          "x": 0.755,
+          "y": 0.8450000000000001,
+          "size": 34,
+          "min_size": 14,
+          "max_size": 140,
+          "max_chars": 12,
+          "max_lines": 1,
+          "font": "sans",
+          "color": "#dedbd2",
+          "default": "",
+          "required": false,
+          "permissions": {
+            "font": true,
+            "color": true,
+            "size": true,
+            "position": false,
+            "spacing": false
+          },
+          "allowed_fonts": [
+            "script",
+            "serif",
+            "sans",
+            "rounded"
+          ],
+          "align": "center",
+          "letter_spacing": 0,
+          "line_spacing": 1.2
+        }
+      ],
+      "font": "script",
+      "number_font": "sans",
+      "name_size": 115,
+      "number_size": 34,
+      "text_color": "#171919",
+      "number_color": "#dedbd2",
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "letter_finish": "raised",
+      "empty_behavior": "fixed"
+    },
+    "colors": [
+      "Black"
+    ],
+    "sizes": [
+      {
+        "label": "18 × 6 inches",
+        "width": 18,
+        "height": 6,
+        "extra": 0
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "Matte black",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Modern",
+      "Elegant"
+    ],
+    "finder_colours": [
+      "Black"
+    ],
+    "finder_keywords": [
+      "laser cut",
+      "calligraphy",
+      "metal",
+      "rail"
+    ],
+    "care": "Clean with a soft dry cloth.",
+    "installation": "Confirm the mounting surface and final artwork before manufacture.",
+    "design_status": "ready"
+  }
+]

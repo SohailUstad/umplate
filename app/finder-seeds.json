@@ -1,0 +1,278 @@
+{
+  "UM-ORIGINAL-01": {
+    "styles": [
+      "Royal",
+      "Modern"
+    ],
+    "colours": [
+      "Black",
+      "Gold"
+    ],
+    "keywords": [
+      "roof",
+      "house"
+    ]
+  },
+  "UM-ORIGINAL-02": {
+    "styles": [
+      "Royal",
+      "Classic",
+      "Botanical"
+    ],
+    "colours": [
+      "Black",
+      "Gold"
+    ],
+    "keywords": [
+      "laurel",
+      "round",
+      "leaves"
+    ]
+  },
+  "UM-ORIGINAL-03": {
+    "styles": [
+      "Rustic",
+      "Classic"
+    ],
+    "colours": [
+      "Brown"
+    ],
+    "keywords": [
+      "walnut",
+      "wood"
+    ]
+  },
+  "UM-ORIGINAL-04": {
+    "styles": [
+      "Modern",
+      "Minimal"
+    ],
+    "colours": [
+      "Silver"
+    ],
+    "keywords": [
+      "frosted",
+      "glass"
+    ]
+  },
+  "UM-ORIGINAL-05": {
+    "styles": [
+      "Royal",
+      "Classic"
+    ],
+    "colours": [
+      "Black",
+      "Gold"
+    ],
+    "keywords": [
+      "crown",
+      "oval"
+    ]
+  },
+  "UM-ORIGINAL-06": {
+    "styles": [
+      "Botanical",
+      "Classic"
+    ],
+    "colours": [
+      "White",
+      "Gold"
+    ],
+    "keywords": [
+      "leaf",
+      "floral"
+    ]
+  },
+  "UM-ORIGINAL-07": {
+    "styles": [
+      "Modern",
+      "Minimal"
+    ],
+    "colours": [
+      "Black",
+      "Gold"
+    ],
+    "keywords": [
+      "hexagon",
+      "slate"
+    ]
+  },
+  "UM-ORIGINAL-08": {
+    "styles": [
+      "Modern",
+      "Premium"
+    ],
+    "colours": [
+      "Rose Gold",
+      "Brown"
+    ],
+    "keywords": [
+      "smoked",
+      "glass"
+    ]
+  },
+  "UM-ORIGINAL-09": {
+    "styles": [
+      "Classic",
+      "Royal"
+    ],
+    "colours": [
+      "White",
+      "Gold"
+    ],
+    "keywords": [
+      "arch",
+      "heritage"
+    ]
+  },
+  "UM-ORIGINAL-10": {
+    "styles": [
+      "Modern",
+      "Minimal"
+    ],
+    "colours": [
+      "Silver"
+    ],
+    "keywords": [
+      "clear",
+      "glass"
+    ]
+  },
+  "UM-ORIGINAL-11": {
+    "styles": [
+      "Royal",
+      "Botanical"
+    ],
+    "colours": [
+      "Black",
+      "Gold"
+    ],
+    "keywords": [
+      "peacock",
+      "feather"
+    ]
+  },
+  "UM-ORIGINAL-12": {
+    "styles": [
+      "Modern",
+      "Classic"
+    ],
+    "colours": [
+      "Copper",
+      "Brown"
+    ],
+    "keywords": [
+      "copper",
+      "metal"
+    ]
+  },
+  "UM-ORIGINAL-13": {
+    "styles": [
+      "Royal",
+      "Classic"
+    ],
+    "colours": [
+      "Green",
+      "Gold"
+    ],
+    "keywords": [
+      "emerald"
+    ]
+  },
+  "UM-ORIGINAL-14": {
+    "styles": [
+      "Minimal",
+      "Rustic"
+    ],
+    "colours": [
+      "Brown"
+    ],
+    "keywords": [
+      "oak",
+      "scandinavian"
+    ]
+  },
+  "UM-ORIGINAL-15": {
+    "styles": [
+      "Royal",
+      "Modern"
+    ],
+    "colours": [
+      "Black",
+      "Gold"
+    ],
+    "keywords": [
+      "halo",
+      "round"
+    ]
+  },
+  "UM-ORIGINAL-16": {
+    "styles": [
+      "Royal",
+      "Modern"
+    ],
+    "colours": [
+      "Black",
+      "Gold"
+    ],
+    "keywords": [
+      "art deco"
+    ]
+  },
+  "UM-ORIGINAL-17": {
+    "styles": [
+      "Botanical",
+      "Classic"
+    ],
+    "colours": [
+      "White",
+      "Gold"
+    ],
+    "keywords": [
+      "lotus",
+      "floral"
+    ]
+  },
+  "UM-ORIGINAL-18": {
+    "styles": [
+      "Modern",
+      "Minimal"
+    ],
+    "colours": [
+      "Black",
+      "Silver"
+    ],
+    "keywords": [
+      "slate",
+      "steel"
+    ]
+  },
+  "UM-ORIGINAL-19": {
+    "styles": [
+      "Royal",
+      "Botanical"
+    ],
+    "colours": [
+      "Black",
+      "Gold"
+    ],
+    "keywords": [
+      "leaf",
+      "script"
+    ]
+  },
+  "UM-ORIGINAL-20": {
+    "styles": [
+      "Modern",
+      "Minimal"
+    ],
+    "colours": [
+      "White",
+      "Gold"
+    ],
+    "keywords": [
+      "pearl",
+      "capsule"
+    ]
+  }
+}

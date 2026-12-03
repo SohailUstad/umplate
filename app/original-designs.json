@@ -1,0 +1,1542 @@
+[
+  {
+    "id": "UM-ORIGINAL-01",
+    "name": "Signature Roof",
+    "category": "Modern",
+    "image": "/assets/original-01-poster.webp",
+    "template": {
+      "image": "/assets/original-01-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.53,
+      "house_x": 0.5,
+      "house_y": 0.84,
+      "name_size": 94,
+      "number_size": 31,
+      "text_color": "#d3ac58",
+      "number_color": "#d3ac58",
+      "font": "script",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.419
+    },
+    "description": "A photorealistic original nameplate design mockup. Personalise this same plate and see it on your wall. This is not a photograph of manufactured stock; final materials and dimensions are confirmed before production.",
+    "price": 3999,
+    "quote_only": false,
+    "concept_design": true,
+    "mockup": true,
+    "stock": 25,
+    "active": 1,
+    "publication": "published",
+    "source": "photoreal-original-mockup",
+    "colors": [
+      "As shown",
+      "Gold",
+      "Ivory",
+      "Black",
+      "White",
+      "Copper"
+    ],
+    "sizes": [
+      {
+        "label": "12 × 5 inches (suggested)",
+        "width": 12,
+        "height": 5,
+        "extra": 0
+      },
+      {
+        "label": "16 × 6.7 inches (suggested)",
+        "width": 16,
+        "height": 6.7,
+        "extra": 0
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated — confirm before manufacture",
+        "extra": 0
+      },
+      {
+        "label": "Warm LED — confirm with the team",
+        "extra": 0
+      }
+    ],
+    "seo_title": "Signature Roof | Unique Mirror",
+    "design_status": "ready",
+    "discovery_materials": [
+      "Metal"
+    ],
+    "temporary_price": true
+  },
+  {
+    "id": "UM-ORIGINAL-02",
+    "name": "Royal Laurel",
+    "category": "Premium",
+    "image": "/assets/original-02-poster.webp",
+    "template": {
+      "image": "/assets/original-02-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.55,
+      "name_y": 0.46,
+      "house_x": 0.55,
+      "house_y": 0.66,
+      "name_size": 74,
+      "number_size": 31,
+      "text_color": "#d7ba75",
+      "number_color": "#d7ba75",
+      "font": "script",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 1.0141987829614605
+    },
+    "description": "A photorealistic original nameplate design mockup. Personalise this same plate and see it on your wall. This is not a photograph of manufactured stock; final materials and dimensions are confirmed before production.",
+    "price": 4999,
+    "quote_only": false,
+    "concept_design": true,
+    "mockup": true,
+    "stock": 25,
+    "active": 1,
+    "publication": "published",
+    "source": "photoreal-original-mockup",
+    "colors": [
+      "As shown",
+      "Gold",
+      "Ivory",
+      "Black",
+      "White",
+      "Copper"
+    ],
+    "sizes": [
+      {
+        "label": "12 × 12.2 inches (suggested)",
+        "width": 12,
+        "height": 12.2,
+        "extra": 0
+      },
+      {
+        "label": "16 × 16.2 inches (suggested)",
+        "width": 16,
+        "height": 16.2,
+        "extra": 0
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated — confirm before manufacture",
+        "extra": 0
+      },
+      {
+        "label": "Warm LED — confirm with the team",
+        "extra": 0
+      }
+    ],
+    "seo_title": "Royal Laurel | Unique Mirror",
+    "design_status": "ready",
+    "discovery_materials": [
+      "Metal"
+    ],
+    "temporary_price": true
+  },
+  {
+    "id": "UM-ORIGINAL-03",
+    "name": "Warm Walnut",
+    "category": "Classic",
+    "image": "/assets/original-03-poster.webp",
+    "template": {
+      "image": "/assets/original-03-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.46,
+      "house_x": 0.5,
+      "house_y": 0.72,
+      "name_size": 66,
+      "number_size": 31,
+      "text_color": "#e6cc92",
+      "number_color": "#e6cc92",
+      "font": "serif",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.384
+    },
+    "description": "A photorealistic original nameplate design mockup. Personalise this same plate and see it on your wall. This is not a photograph of manufactured stock; final materials and dimensions are confirmed before production.",
+    "price": 2999,
+    "quote_only": false,
+    "concept_design": true,
+    "mockup": true,
+    "stock": 25,
+    "active": 1,
+    "publication": "published",
+    "source": "photoreal-original-mockup",
+    "colors": [
+      "As shown",
+      "Gold",
+      "Ivory",
+      "Black",
+      "White",
+      "Copper"
+    ],
+    "sizes": [
+      {
+        "label": "12 × 4.6 inches (suggested)",
+        "width": 12,
+        "height": 4.6,
+        "extra": 0
+      },
+      {
+        "label": "16 × 6.1 inches (suggested)",
+        "width": 16,
+        "height": 6.1,
+        "extra": 0
+      }
+    ],
+    "materials": [
+      {
+        "label": "Wood",
+        "extra": 0
+      }
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated — confirm before manufacture",
+        "extra": 0
+      },
+      {
+        "label": "Warm LED — confirm with the team",
+        "extra": 0
+      }
+    ],
+    "seo_title": "Warm Walnut | Unique Mirror",
+    "design_status": "ready",
+    "discovery_materials": [
+      "Wood"
+    ],
+    "temporary_price": true
+  },
+  {
+    "id": "UM-ORIGINAL-04",
+    "name": "Frosted Edge",
+    "category": "Modern",
+    "image": "/assets/original-04-poster.webp",
+    "template": {
+      "image": "/assets/original-04-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.45,
+      "house_x": 0.5,
+      "house_y": 0.7,
+      "name_size": 64,
+      "number_size": 31,
+      "text_color": "#263942",
+      "number_color": "#263942",
+      "font": "sans",
+      "number_font": "serif",
+      "letter_finish": "raised",
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.425
+    },
+    "description": "A photorealistic original nameplate design mockup. Personalise this same plate and see it on your wall. This is not a photograph of manufactured stock; final materials and dimensions are confirmed before production.",
+    "price": 3499,
+    "quote_only": false,
+    "concept_design": true,
+    "mockup": true,
+    "stock": 25,
+    "active": 1,
+    "publication": "published",
+    "source": "photoreal-original-mockup",
+    "colors": [
+      "As shown",
+      "Gold",
+      "Ivory",
+      "Black",
+      "White",
+      "Copper"
+    ],
+    "sizes": [
+      {
+        "label": "12 × 5.1 inches (suggested)",
+        "width": 12,
+        "height": 5.1,
+        "extra": 0
+      },
+      {
+        "label": "16 × 6.8 inches (suggested)",
+        "width": 16,
+        "height": 6.8,
+        "extra": 0
+      }
+    ],
+    "materials": [
+      {
+        "label": "Glass",
+        "extra": 0
+      }
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated — confirm before manufacture",
+        "extra": 0
+      },
+      {
+        "label": "Warm LED — confirm with the team",
+        "extra": 0
+      }
+    ],
+    "seo_title": "Frosted Edge | Unique Mirror",
+    "design_status": "ready",
+    "discovery_materials": [
+      "Glass"
+    ],
+    "temporary_price": true
+  },
+  {
+    "id": "UM-ORIGINAL-05",
+    "name": "Crown Crest",
+    "category": "Premium",
+    "image": "/assets/original-05-poster.webp",
+    "template": {
+      "image": "/assets/original-05-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.52,
+      "house_x": 0.5,
+      "house_y": 0.73,
+      "name_size": 84,
+      "number_size": 31,
+      "text_color": "#e1c37b",
+      "number_color": "#e1c37b",
+      "font": "script",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.518
+    },
+    "description": "A photorealistic original nameplate design mockup. Personalise this same plate and see it on your wall. This is not a photograph of manufactured stock; final materials and dimensions are confirmed before production.",
+    "price": 5499,
+    "quote_only": false,
+    "concept_design": true,
+    "mockup": true,
+    "stock": 25,
+    "active": 1,
+    "publication": "published",
+    "source": "photoreal-original-mockup",
+    "colors": [
+      "As shown",
+      "Gold",
+      "Ivory",
+      "Black",
+      "White",
+      "Copper"
+    ],
+    "sizes": [
+      {
+        "label": "12 × 6.2 inches (suggested)",
+        "width": 12,
+        "height": 6.2,
+        "extra": 0
+      },
+      {
+        "label": "16 × 8.3 inches (suggested)",
+        "width": 16,
+        "height": 8.3,
+        "extra": 0
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated — confirm before manufacture",
+        "extra": 0
+      },
+      {
+        "label": "Warm LED — confirm with the team",
+        "extra": 0
+      }
+    ],
+    "seo_title": "Crown Crest | Unique Mirror",
+    "design_status": "ready",
+    "discovery_materials": [
+      "Metal"
+    ],
+    "temporary_price": true
+  },
+  {
+    "id": "UM-ORIGINAL-06",
+    "name": "Botanical Welcome",
+    "category": "Botanical",
+    "image": "/assets/original-06-poster.webp",
+    "template": {
+      "image": "/assets/original-06-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.47,
+      "house_x": 0.5,
+      "house_y": 0.74,
+      "name_size": 88,
+      "number_size": 31,
+      "text_color": "#5a492e",
+      "number_color": "#5a492e",
+      "font": "script",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.4
+    },
+    "description": "A photorealistic original nameplate design mockup. Personalise this same plate and see it on your wall. This is not a photograph of manufactured stock; final materials and dimensions are confirmed before production.",
+    "price": 4499,
+    "quote_only": false,
+    "concept_design": true,
+    "mockup": true,
+    "stock": 25,
+    "active": 1,
+    "publication": "published",
+    "source": "photoreal-original-mockup",
+    "colors": [
+      "As shown",
+      "Gold",
+      "Ivory",
+      "Black",
+      "White",
+      "Copper"
+    ],
+    "sizes": [
+      {
+        "label": "12 × 4.8 inches (suggested)",
+        "width": 12,
+        "height": 4.8,
+        "extra": 0
+      },
+      {
+        "label": "16 × 6.4 inches (suggested)",
+        "width": 16,
+        "height": 6.4,
+        "extra": 0
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated — confirm before manufacture",
+        "extra": 0
+      },
+      {
+        "label": "Warm LED — confirm with the team",
+        "extra": 0
+      }
+    ],
+    "seo_title": "Botanical Welcome | Unique Mirror",
+    "design_status": "ready",
+    "discovery_materials": [
+      "Metal"
+    ],
+    "temporary_price": true
+  },
+  {
+    "id": "UM-ORIGINAL-07",
+    "name": "Midnight Hex",
+    "category": "Modern",
+    "image": "/assets/original-07-poster.webp",
+    "template": {
+      "image": "/assets/original-07-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.46,
+      "house_x": 0.5,
+      "house_y": 0.73,
+      "name_size": 85,
+      "number_size": 31,
+      "text_color": "#d4b467",
+      "number_color": "#d4b467",
+      "font": "script",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.369
+    },
+    "description": "A photorealistic original nameplate design mockup. Personalise this same plate and see it on your wall. This is not a photograph of manufactured stock; final materials and dimensions are confirmed before production.",
+    "price": 3999,
+    "quote_only": false,
+    "concept_design": true,
+    "mockup": true,
+    "stock": 25,
+    "active": 1,
+    "publication": "published",
+    "source": "photoreal-original-mockup",
+    "colors": [
+      "As shown",
+      "Gold",
+      "Ivory",
+      "Black",
+      "White",
+      "Copper"
+    ],
+    "sizes": [
+      {
+        "label": "12 × 4.4 inches (suggested)",
+        "width": 12,
+        "height": 4.4,
+        "extra": 0
+      },
+      {
+        "label": "16 × 5.9 inches (suggested)",
+        "width": 16,
+        "height": 5.9,
+        "extra": 0
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated — confirm before manufacture",
+        "extra": 0
+      },
+      {
+        "label": "Warm LED — confirm with the team",
+        "extra": 0
+      }
+    ],
+    "seo_title": "Midnight Hex | Unique Mirror",
+    "design_status": "ready",
+    "discovery_materials": [
+      "Metal"
+    ],
+    "temporary_price": true
+  },
+  {
+    "id": "UM-ORIGINAL-08",
+    "name": "Rose Gold Glass",
+    "category": "Premium",
+    "image": "/assets/original-08-poster.webp",
+    "template": {
+      "image": "/assets/original-08-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.45,
+      "house_x": 0.5,
+      "house_y": 0.72,
+      "name_size": 70,
+      "number_size": 31,
+      "text_color": "#2c2422",
+      "number_color": "#2c2422",
+      "font": "serif",
+      "number_font": "serif",
+      "letter_finish": "raised",
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.366
+    },
+    "description": "A photorealistic original nameplate design mockup. Personalise this same plate and see it on your wall. This is not a photograph of manufactured stock; final materials and dimensions are confirmed before production.",
+    "price": 3799,
+    "quote_only": false,
+    "concept_design": true,
+    "mockup": true,
+    "stock": 25,
+    "active": 1,
+    "publication": "published",
+    "source": "photoreal-original-mockup",
+    "colors": [
+      "As shown",
+      "Gold",
+      "Ivory",
+      "Black",
+      "White",
+      "Copper"
+    ],
+    "sizes": [
+      {
+        "label": "12 × 4.4 inches (suggested)",
+        "width": 12,
+        "height": 4.4,
+        "extra": 0
+      },
+      {
+        "label": "16 × 5.9 inches (suggested)",
+        "width": 16,
+        "height": 5.9,
+        "extra": 0
+      }
+    ],
+    "materials": [
+      {
+        "label": "Glass",
+        "extra": 0
+      }
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated — confirm before manufacture",
+        "extra": 0
+      },
+      {
+        "label": "Warm LED — confirm with the team",
+        "extra": 0
+      }
+    ],
+    "seo_title": "Rose Gold Glass | Unique Mirror",
+    "design_status": "ready",
+    "discovery_materials": [
+      "Glass"
+    ],
+    "temporary_price": true
+  },
+  {
+    "id": "UM-ORIGINAL-09",
+    "name": "Heritage Arch",
+    "category": "Classic",
+    "image": "/assets/original-09-poster.webp",
+    "template": {
+      "image": "/assets/original-09-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.57,
+      "house_x": 0.5,
+      "house_y": 0.78,
+      "name_size": 66,
+      "number_size": 31,
+      "text_color": "#65513a",
+      "number_color": "#65513a",
+      "font": "serif",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.636
+    },
+    "description": "A photorealistic original nameplate design mockup. Personalise this same plate and see it on your wall. This is not a photograph of manufactured stock; final materials and dimensions are confirmed before production.",
+    "price": 4999,
+    "quote_only": false,
+    "concept_design": true,
+    "mockup": true,
+    "stock": 25,
+    "active": 1,
+    "publication": "published",
+    "source": "photoreal-original-mockup",
+    "colors": [
+      "As shown",
+      "Gold",
+      "Ivory",
+      "Black",
+      "White",
+      "Copper"
+    ],
+    "sizes": [
+      {
+        "label": "12 × 7.6 inches (suggested)",
+        "width": 12,
+        "height": 7.6,
+        "extra": 0
+      },
+      {
+        "label": "16 × 10.2 inches (suggested)",
+        "width": 16,
+        "height": 10.2,
+        "extra": 0
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated — confirm before manufacture",
+        "extra": 0
+      },
+      {
+        "label": "Warm LED — confirm with the team",
+        "extra": 0
+      }
+    ],
+    "seo_title": "Heritage Arch | Unique Mirror",
+    "design_status": "ready",
+    "discovery_materials": [
+      "Metal"
+    ],
+    "temporary_price": true
+  },
+  {
+    "id": "UM-ORIGINAL-10",
+    "name": "Floating Silver",
+    "category": "Modern",
+    "image": "/assets/original-10-poster.webp",
+    "template": {
+      "image": "/assets/original-10-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.46,
+      "house_x": 0.5,
+      "house_y": 0.71,
+      "name_size": 62,
+      "number_size": 31,
+      "text_color": "#273a41",
+      "number_color": "#273a41",
+      "font": "sans",
+      "number_font": "serif",
+      "letter_finish": "raised",
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.42
+    },
+    "description": "A photorealistic original nameplate design mockup. Personalise this same plate and see it on your wall. This is not a photograph of manufactured stock; final materials and dimensions are confirmed before production.",
+    "price": 3499,
+    "quote_only": false,
+    "concept_design": true,
+    "mockup": true,
+    "stock": 25,
+    "active": 1,
+    "publication": "published",
+    "source": "photoreal-original-mockup",
+    "colors": [
+      "As shown",
+      "Gold",
+      "Ivory",
+      "Black",
+      "White",
+      "Copper"
+    ],
+    "sizes": [
+      {
+        "label": "12 × 5 inches (suggested)",
+        "width": 12,
+        "height": 5,
+        "extra": 0
+      },
+      {
+        "label": "16 × 6.7 inches (suggested)",
+        "width": 16,
+        "height": 6.7,
+        "extra": 0
+      }
+    ],
+    "materials": [
+      {
+        "label": "Glass",
+        "extra": 0
+      }
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated — confirm before manufacture",
+        "extra": 0
+      },
+      {
+        "label": "Warm LED — confirm with the team",
+        "extra": 0
+      }
+    ],
+    "seo_title": "Floating Silver | Unique Mirror",
+    "design_status": "ready",
+    "discovery_materials": [
+      "Glass"
+    ],
+    "temporary_price": true
+  },
+  {
+    "id": "UM-ORIGINAL-11",
+    "name": "Peacock Brass",
+    "category": "Premium",
+    "image": "/assets/original-11-poster.webp",
+    "template": {
+      "image": "/assets/original-11-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.47,
+      "name_y": 0.49,
+      "house_x": 0.47,
+      "house_y": 0.74,
+      "name_size": 82,
+      "number_size": 31,
+      "text_color": "#d7b875",
+      "number_color": "#d7b875",
+      "font": "script",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.473
+    },
+    "description": "A photorealistic original nameplate design mockup. Personalise this same plate and see it on your wall. This is not a photograph of manufactured stock; final materials and dimensions are confirmed before production.",
+    "price": 5499,
+    "quote_only": false,
+    "concept_design": true,
+    "mockup": true,
+    "stock": 25,
+    "active": 1,
+    "publication": "published",
+    "source": "photoreal-original-mockup",
+    "colors": [
+      "As shown",
+      "Gold",
+      "Ivory",
+      "Black",
+      "White",
+      "Copper"
+    ],
+    "sizes": [
+      {
+        "label": "12 × 5.7 inches (suggested)",
+        "width": 12,
+        "height": 5.7,
+        "extra": 0
+      },
+      {
+        "label": "16 × 7.6 inches (suggested)",
+        "width": 16,
+        "height": 7.6,
+        "extra": 0
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated — confirm before manufacture",
+        "extra": 0
+      },
+      {
+        "label": "Warm LED — confirm with the team",
+        "extra": 0
+      }
+    ],
+    "seo_title": "Peacock Brass | Unique Mirror",
+    "design_status": "ready",
+    "discovery_materials": [
+      "Metal"
+    ],
+    "temporary_price": true
+  },
+  {
+    "id": "UM-ORIGINAL-12",
+    "name": "Copper Horizon",
+    "category": "Modern",
+    "image": "/assets/original-12-poster.webp",
+    "template": {
+      "image": "/assets/original-12-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.45,
+      "house_x": 0.5,
+      "house_y": 0.72,
+      "name_size": 72,
+      "number_size": 31,
+      "text_color": "#3d291f",
+      "number_color": "#3d291f",
+      "font": "serif",
+      "number_font": "serif",
+      "letter_finish": "raised",
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.308
+    },
+    "description": "A photorealistic original nameplate design mockup. Personalise this same plate and see it on your wall. This is not a photograph of manufactured stock; final materials and dimensions are confirmed before production.",
+    "price": 3999,
+    "quote_only": false,
+    "concept_design": true,
+    "mockup": true,
+    "stock": 25,
+    "active": 1,
+    "publication": "published",
+    "source": "photoreal-original-mockup",
+    "colors": [
+      "As shown",
+      "Gold",
+      "Ivory",
+      "Black",
+      "White",
+      "Copper"
+    ],
+    "sizes": [
+      {
+        "label": "12 × 3.7 inches (suggested)",
+        "width": 12,
+        "height": 3.7,
+        "extra": 0
+      },
+      {
+        "label": "16 × 4.9 inches (suggested)",
+        "width": 16,
+        "height": 4.9,
+        "extra": 0
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated — confirm before manufacture",
+        "extra": 0
+      },
+      {
+        "label": "Warm LED — confirm with the team",
+        "extra": 0
+      }
+    ],
+    "seo_title": "Copper Horizon | Unique Mirror",
+    "design_status": "ready",
+    "discovery_materials": [
+      "Metal"
+    ],
+    "temporary_price": true
+  },
+  {
+    "id": "UM-ORIGINAL-13",
+    "name": "Emerald Estate",
+    "category": "Premium",
+    "image": "/assets/original-13-poster.webp",
+    "template": {
+      "image": "/assets/original-13-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.47,
+      "house_x": 0.5,
+      "house_y": 0.73,
+      "name_size": 84,
+      "number_size": 31,
+      "text_color": "#dbbf78",
+      "number_color": "#dbbf78",
+      "font": "script",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.368
+    },
+    "description": "A photorealistic original nameplate design mockup. Personalise this same plate and see it on your wall. This is not a photograph of manufactured stock; final materials and dimensions are confirmed before production.",
+    "price": 4499,
+    "quote_only": false,
+    "concept_design": true,
+    "mockup": true,
+    "stock": 25,
+    "active": 1,
+    "publication": "published",
+    "source": "photoreal-original-mockup",
+    "colors": [
+      "As shown",
+      "Gold",
+      "Ivory",
+      "Black",
+      "White",
+      "Copper"
+    ],
+    "sizes": [
+      {
+        "label": "12 × 4.4 inches (suggested)",
+        "width": 12,
+        "height": 4.4,
+        "extra": 0
+      },
+      {
+        "label": "16 × 5.9 inches (suggested)",
+        "width": 16,
+        "height": 5.9,
+        "extra": 0
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated — confirm before manufacture",
+        "extra": 0
+      },
+      {
+        "label": "Warm LED — confirm with the team",
+        "extra": 0
+      }
+    ],
+    "seo_title": "Emerald Estate | Unique Mirror",
+    "design_status": "ready",
+    "discovery_materials": [
+      "Metal"
+    ],
+    "temporary_price": true
+  },
+  {
+    "id": "UM-ORIGINAL-14",
+    "name": "Scandinavian Oak",
+    "category": "Minimal",
+    "image": "/assets/original-14-poster.webp",
+    "template": {
+      "image": "/assets/original-14-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.45,
+      "house_x": 0.5,
+      "house_y": 0.72,
+      "name_size": 66,
+      "number_size": 31,
+      "text_color": "#46382c",
+      "number_color": "#46382c",
+      "font": "serif",
+      "number_font": "serif",
+      "letter_finish": "raised",
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.378
+    },
+    "description": "A photorealistic original nameplate design mockup. Personalise this same plate and see it on your wall. This is not a photograph of manufactured stock; final materials and dimensions are confirmed before production.",
+    "price": 2799,
+    "quote_only": false,
+    "concept_design": true,
+    "mockup": true,
+    "stock": 25,
+    "active": 1,
+    "publication": "published",
+    "source": "photoreal-original-mockup",
+    "colors": [
+      "As shown",
+      "Gold",
+      "Ivory",
+      "Black",
+      "White",
+      "Copper"
+    ],
+    "sizes": [
+      {
+        "label": "12 × 4.5 inches (suggested)",
+        "width": 12,
+        "height": 4.5,
+        "extra": 0
+      },
+      {
+        "label": "16 × 6 inches (suggested)",
+        "width": 16,
+        "height": 6,
+        "extra": 0
+      }
+    ],
+    "materials": [
+      {
+        "label": "Wood",
+        "extra": 0
+      }
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated — confirm before manufacture",
+        "extra": 0
+      },
+      {
+        "label": "Warm LED — confirm with the team",
+        "extra": 0
+      }
+    ],
+    "seo_title": "Scandinavian Oak | Unique Mirror",
+    "design_status": "ready",
+    "discovery_materials": [
+      "Wood"
+    ],
+    "temporary_price": true
+  },
+  {
+    "id": "UM-ORIGINAL-15",
+    "name": "Monogram Halo",
+    "category": "Premium",
+    "image": "/assets/original-15-poster.webp",
+    "template": {
+      "image": "/assets/original-15-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.46,
+      "house_x": 0.5,
+      "house_y": 0.67,
+      "name_size": 76,
+      "number_size": 31,
+      "text_color": "#dfbf6a",
+      "number_color": "#dfbf6a",
+      "font": "script",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 1.0131712259371835
+    },
+    "description": "A photorealistic original nameplate design mockup. Personalise this same plate and see it on your wall. This is not a photograph of manufactured stock; final materials and dimensions are confirmed before production.",
+    "price": 5999,
+    "quote_only": false,
+    "concept_design": true,
+    "mockup": true,
+    "stock": 25,
+    "active": 1,
+    "publication": "published",
+    "source": "photoreal-original-mockup",
+    "colors": [
+      "As shown",
+      "Gold",
+      "Ivory",
+      "Black",
+      "White",
+      "Copper"
+    ],
+    "sizes": [
+      {
+        "label": "12 × 12.2 inches (suggested)",
+        "width": 12,
+        "height": 12.2,
+        "extra": 0
+      },
+      {
+        "label": "16 × 16.2 inches (suggested)",
+        "width": 16,
+        "height": 16.2,
+        "extra": 0
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated — confirm before manufacture",
+        "extra": 0
+      },
+      {
+        "label": "Warm LED — confirm with the team",
+        "extra": 0
+      }
+    ],
+    "seo_title": "Monogram Halo | Unique Mirror",
+    "design_status": "ready",
+    "discovery_materials": [
+      "Metal"
+    ],
+    "temporary_price": true
+  },
+  {
+    "id": "UM-ORIGINAL-16",
+    "name": "Art Deco Avenue",
+    "category": "Premium",
+    "image": "/assets/original-16-poster.webp",
+    "template": {
+      "image": "/assets/original-16-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.47,
+      "house_x": 0.5,
+      "house_y": 0.75,
+      "name_size": 86,
+      "number_size": 31,
+      "text_color": "#ddbd75",
+      "number_color": "#ddbd75",
+      "font": "script",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.44
+    },
+    "description": "A photorealistic original nameplate design mockup. Personalise this same plate and see it on your wall. This is not a photograph of manufactured stock; final materials and dimensions are confirmed before production.",
+    "price": 4999,
+    "quote_only": false,
+    "concept_design": true,
+    "mockup": true,
+    "stock": 25,
+    "active": 1,
+    "publication": "published",
+    "source": "photoreal-original-mockup",
+    "colors": [
+      "As shown",
+      "Gold",
+      "Ivory",
+      "Black",
+      "White",
+      "Copper"
+    ],
+    "sizes": [
+      {
+        "label": "12 × 5.3 inches (suggested)",
+        "width": 12,
+        "height": 5.3,
+        "extra": 0
+      },
+      {
+        "label": "16 × 7 inches (suggested)",
+        "width": 16,
+        "height": 7,
+        "extra": 0
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated — confirm before manufacture",
+        "extra": 0
+      },
+      {
+        "label": "Warm LED — confirm with the team",
+        "extra": 0
+      }
+    ],
+    "seo_title": "Art Deco Avenue | Unique Mirror",
+    "design_status": "ready",
+    "discovery_materials": [
+      "Metal"
+    ],
+    "temporary_price": true
+  },
+  {
+    "id": "UM-ORIGINAL-17",
+    "name": "Lotus Ivory",
+    "category": "Botanical",
+    "image": "/assets/original-17-poster.webp",
+    "template": {
+      "image": "/assets/original-17-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.58,
+      "house_x": 0.5,
+      "house_y": 0.82,
+      "name_size": 86,
+      "number_size": 31,
+      "text_color": "#685239",
+      "number_color": "#685239",
+      "font": "script",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.331
+    },
+    "description": "A photorealistic original nameplate design mockup. Personalise this same plate and see it on your wall. This is not a photograph of manufactured stock; final materials and dimensions are confirmed before production.",
+    "price": 4299,
+    "quote_only": false,
+    "concept_design": true,
+    "mockup": true,
+    "stock": 25,
+    "active": 1,
+    "publication": "published",
+    "source": "photoreal-original-mockup",
+    "colors": [
+      "As shown",
+      "Gold",
+      "Ivory",
+      "Black",
+      "White",
+      "Copper"
+    ],
+    "sizes": [
+      {
+        "label": "12 × 4 inches (suggested)",
+        "width": 12,
+        "height": 4,
+        "extra": 0
+      },
+      {
+        "label": "16 × 5.3 inches (suggested)",
+        "width": 16,
+        "height": 5.3,
+        "extra": 0
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated — confirm before manufacture",
+        "extra": 0
+      },
+      {
+        "label": "Warm LED — confirm with the team",
+        "extra": 0
+      }
+    ],
+    "seo_title": "Lotus Ivory | Unique Mirror",
+    "design_status": "ready",
+    "discovery_materials": [
+      "Metal"
+    ],
+    "temporary_price": true
+  },
+  {
+    "id": "UM-ORIGINAL-18",
+    "name": "Slate & Steel",
+    "category": "Modern",
+    "image": "/assets/original-18-poster.webp",
+    "template": {
+      "image": "/assets/original-18-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.46,
+      "house_x": 0.5,
+      "house_y": 0.72,
+      "name_size": 64,
+      "number_size": 31,
+      "text_color": "#d6dddd",
+      "number_color": "#d6dddd",
+      "font": "sans",
+      "number_font": "serif",
+      "letter_finish": "raised",
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.403
+    },
+    "description": "A photorealistic original nameplate design mockup. Personalise this same plate and see it on your wall. This is not a photograph of manufactured stock; final materials and dimensions are confirmed before production.",
+    "price": 3499,
+    "quote_only": false,
+    "concept_design": true,
+    "mockup": true,
+    "stock": 25,
+    "active": 1,
+    "publication": "published",
+    "source": "photoreal-original-mockup",
+    "colors": [
+      "As shown",
+      "Gold",
+      "Ivory",
+      "Black",
+      "White",
+      "Copper"
+    ],
+    "sizes": [
+      {
+        "label": "12 × 4.8 inches (suggested)",
+        "width": 12,
+        "height": 4.8,
+        "extra": 0
+      },
+      {
+        "label": "16 × 6.4 inches (suggested)",
+        "width": 16,
+        "height": 6.4,
+        "extra": 0
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated — confirm before manufacture",
+        "extra": 0
+      },
+      {
+        "label": "Warm LED — confirm with the team",
+        "extra": 0
+      }
+    ],
+    "seo_title": "Slate & Steel | Unique Mirror",
+    "design_status": "ready",
+    "discovery_materials": [
+      "Metal"
+    ],
+    "temporary_price": true
+  },
+  {
+    "id": "UM-ORIGINAL-19",
+    "name": "Golden Leaf Script",
+    "category": "Botanical",
+    "image": "/assets/original-19-poster.webp",
+    "template": {
+      "image": "/assets/original-19-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.54,
+      "name_y": 0.45,
+      "house_x": 0.54,
+      "house_y": 0.74,
+      "name_size": 87,
+      "number_size": 31,
+      "text_color": "#ddbd73",
+      "number_color": "#ddbd73",
+      "font": "script",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.326
+    },
+    "description": "A photorealistic original nameplate design mockup. Personalise this same plate and see it on your wall. This is not a photograph of manufactured stock; final materials and dimensions are confirmed before production.",
+    "price": 4499,
+    "quote_only": false,
+    "concept_design": true,
+    "mockup": true,
+    "stock": 25,
+    "active": 1,
+    "publication": "published",
+    "source": "photoreal-original-mockup",
+    "colors": [
+      "As shown",
+      "Gold",
+      "Ivory",
+      "Black",
+      "White",
+      "Copper"
+    ],
+    "sizes": [
+      {
+        "label": "12 × 3.9 inches (suggested)",
+        "width": 12,
+        "height": 3.9,
+        "extra": 0
+      },
+      {
+        "label": "16 × 5.2 inches (suggested)",
+        "width": 16,
+        "height": 5.2,
+        "extra": 0
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated — confirm before manufacture",
+        "extra": 0
+      },
+      {
+        "label": "Warm LED — confirm with the team",
+        "extra": 0
+      }
+    ],
+    "seo_title": "Golden Leaf Script | Unique Mirror",
+    "design_status": "ready",
+    "discovery_materials": [
+      "Metal"
+    ],
+    "temporary_price": true
+  },
+  {
+    "id": "UM-ORIGINAL-20",
+    "name": "Pearl Capsule",
+    "category": "Minimal",
+    "image": "/assets/original-20-poster.webp",
+    "template": {
+      "image": "/assets/original-20-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.46,
+      "house_x": 0.5,
+      "house_y": 0.72,
+      "name_size": 90,
+      "number_size": 31,
+      "text_color": "#6b5942",
+      "number_color": "#6b5942",
+      "font": "script",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.315
+    },
+    "description": "A photorealistic original nameplate design mockup. Personalise this same plate and see it on your wall. This is not a photograph of manufactured stock; final materials and dimensions are confirmed before production.",
+    "price": 3799,
+    "quote_only": false,
+    "concept_design": true,
+    "mockup": true,
+    "stock": 25,
+    "active": 1,
+    "publication": "published",
+    "source": "photoreal-original-mockup",
+    "colors": [
+      "As shown",
+      "Gold",
+      "Ivory",
+      "Black",
+      "White",
+      "Copper"
+    ],
+    "sizes": [
+      {
+        "label": "12 × 3.8 inches (suggested)",
+        "width": 12,
+        "height": 3.8,
+        "extra": 0
+      },
+      {
+        "label": "16 × 5 inches (suggested)",
+        "width": 16,
+        "height": 5,
+        "extra": 0
+      }
+    ],
+    "materials": [
+      {
+        "label": "Glass",
+        "extra": 0
+      }
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated — confirm before manufacture",
+        "extra": 0
+      },
+      {
+        "label": "Warm LED — confirm with the team",
+        "extra": 0
+      }
+    ],
+    "seo_title": "Pearl Capsule | Unique Mirror",
+    "design_status": "ready",
+    "discovery_materials": [
+      "Glass"
+    ],
+    "temporary_price": true
+  }
+]

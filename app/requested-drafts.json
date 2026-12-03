@@ -1,0 +1,178 @@
+[
+  {
+    "id": "UM-REQUEST-01",
+    "name": "Ornate Gold Frame",
+    "category": "Decorative",
+    "description": "User-requested design. Blank product artwork, specifications, price and availability need admin confirmation before publication.",
+    "reference_note": "Ornate floral gold frame with an open centre.",
+    "image": "",
+    "price": 0,
+    "stock": 0,
+    "active": 0,
+    "publication": "draft",
+    "sizes": [],
+    "materials": [],
+    "finishes": [],
+    "colors": [],
+    "source": "user-requested-reference",
+    "design_status": "original-file-required",
+    "template": {
+      "default_name": "Unique Mirror",
+      "default_house": "00"
+    }
+  },
+  {
+    "id": "UM-REQUEST-02",
+    "name": "Gold-Finish Rectangular Plate",
+    "category": "Metallic finish",
+    "description": "User-requested design. Blank product artwork, specifications, price and availability need admin confirmation before publication.",
+    "reference_note": "Rectangular gold-finish plate with four corner fasteners; reference contains a stock watermark.",
+    "image": "",
+    "price": 0,
+    "stock": 0,
+    "active": 0,
+    "publication": "draft",
+    "sizes": [],
+    "materials": [],
+    "finishes": [],
+    "colors": [],
+    "source": "user-requested-reference",
+    "design_status": "original-file-required",
+    "template": {
+      "default_name": "Unique Mirror",
+      "default_house": "00"
+    }
+  },
+  {
+    "id": "UM-REQUEST-03",
+    "name": "Clear Standoff Plate",
+    "category": "Transparent style",
+    "description": "User-requested design. Blank product artwork, specifications, price and availability need admin confirmation before publication.",
+    "reference_note": "Clear rectangular plate shown mounted on a dark wall.",
+    "image": "",
+    "price": 0,
+    "stock": 0,
+    "active": 0,
+    "publication": "draft",
+    "sizes": [],
+    "materials": [],
+    "finishes": [],
+    "colors": [],
+    "source": "user-requested-reference",
+    "design_status": "original-file-required",
+    "template": {
+      "default_name": "Unique Mirror",
+      "default_house": "00"
+    }
+  },
+  {
+    "id": "UM-REQUEST-04",
+    "name": "Bevelled Rectangular Plate",
+    "category": "Transparent style",
+    "description": "User-requested design. Blank product artwork, specifications, price and availability need admin confirmation before publication.",
+    "reference_note": "Wide bevelled rectangular plate with corner fittings; reference contains a stock watermark.",
+    "image": "",
+    "price": 0,
+    "stock": 0,
+    "active": 0,
+    "publication": "draft",
+    "sizes": [],
+    "materials": [],
+    "finishes": [],
+    "colors": [],
+    "source": "user-requested-reference",
+    "design_status": "original-file-required",
+    "template": {
+      "default_name": "Unique Mirror",
+      "default_house": "00"
+    }
+  },
+  {
+    "id": "UM-REQUEST-05",
+    "name": "Oval Clear Plate",
+    "category": "Transparent style",
+    "description": "User-requested design. Blank product artwork, specifications, price and availability need admin confirmation before publication.",
+    "reference_note": "Oval transparent-style plate with side fittings; reference contains a stock watermark.",
+    "image": "",
+    "price": 0,
+    "stock": 0,
+    "active": 0,
+    "publication": "draft",
+    "sizes": [],
+    "materials": [],
+    "finishes": [],
+    "colors": [],
+    "source": "user-requested-reference",
+    "design_status": "original-file-required",
+    "template": {
+      "default_name": "Unique Mirror",
+      "default_house": "00"
+    }
+  },
+  {
+    "id": "UM-REQUEST-06",
+    "name": "Slim Rectangular Plate",
+    "category": "Transparent style",
+    "description": "User-requested design. Blank product artwork, specifications, price and availability need admin confirmation before publication.",
+    "reference_note": "Thin rectangular glass-style border shown over a checkerboard background.",
+    "image": "",
+    "price": 0,
+    "stock": 0,
+    "active": 0,
+    "publication": "draft",
+    "sizes": [],
+    "materials": [],
+    "finishes": [],
+    "colors": [],
+    "source": "user-requested-reference",
+    "design_status": "original-file-required",
+    "template": {
+      "default_name": "Unique Mirror",
+      "default_house": "00"
+    }
+  },
+  {
+    "id": "UM-REQUEST-07",
+    "name": "Rounded Rectangular Plate",
+    "category": "Transparent style",
+    "description": "User-requested design. Blank product artwork, specifications, price and availability need admin confirmation before publication.",
+    "reference_note": "Rounded transparent-style plate shown on a dark background.",
+    "image": "",
+    "price": 0,
+    "stock": 0,
+    "active": 0,
+    "publication": "draft",
+    "sizes": [],
+    "materials": [],
+    "finishes": [],
+    "colors": [],
+    "source": "user-requested-reference",
+    "design_status": "original-file-required",
+    "template": {
+      "default_name": "Unique Mirror",
+      "default_house": "00"
+    }
+  },
+  {
+    "id": "UM-REQUEST-08",
+    "name": "Clear Plate with Square Mounts",
+    "category": "Transparent style",
+    "description": "User-requested design. Blank product artwork, specifications, price and availability need admin confirmation before publication.",
+    "reference_note": "Clear rectangular plate with square corner mounts and a visible checkerboard/background.",
+    "image": "",
+    "price": 0,
+    "stock": 0,
+    "active": 0,
+    "publication": "draft",
+    "sizes": [],
+    "materials": [],
+    "finishes": [],
+    "colors": [],
+    "source": "user-requested-reference",
+    "design_status": "original-file-required",
+    "template": {
+      "default_name": "Unique Mirror",
+      "default_house": "00"
+    }
+  }
+]

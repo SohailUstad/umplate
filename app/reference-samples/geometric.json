@@ -1,0 +1,72 @@
+{
+  "id": "UM-REFERENCE-SAMPLE-01",
+  "name": "Black & Gold Geometric — Editable Sample",
+  "category": "Laser-cut reference sample",
+  "description": "An editable visual reconstruction prepared from the permitted reference photograph. Family name and room number are separate live text layers. Review this sample before preparing the rest of the collection. This preview is not a production cutting file.",
+  "price": 0,
+  "stock": 0,
+  "quote_only": true,
+  "sample_only": true,
+  "mockup": true,
+  "template": {
+    "image": "/assets/reference-geometric-template.webp",
+    "blank_confirmed": true,
+    "name_x": 0.29,
+    "name_y": 0.47,
+    "house_x": 0.81,
+    "house_y": 0.69,
+    "name_size": 66,
+    "number_size": 56,
+    "text_color": "#d6b46b",
+    "number_color": "#191918",
+    "font": "script",
+    "number_font": "serif",
+    "letter_finish": "metallic",
+    "name_max_width": 0.39,
+    "number_max_width": 0.17,
+    "number_layout": "vertical",
+    "number_max_height": 0.3,
+    "default_name": "Unique Mirror",
+    "default_house": "00",
+    "aspect_ratio": 1.2234146341463414
+  },
+  "image": "/assets/reference-geometric-poster.webp",
+  "colors": [
+    "As shown",
+    "Gold",
+    "Ivory",
+    "Black",
+    "White"
+  ],
+  "sizes": [
+    {
+      "label": "18 × 22 inches (reference size)",
+      "width": 18,
+      "height": 22,
+      "extra": 0
+    },
+    {
+      "label": "22 × 26 inches (reference size)",
+      "width": 22,
+      "height": 26,
+      "extra": 0
+    }
+  ],
+  "materials": [
+    {
+      "label": "Metal — confirm before manufacture",
+      "extra": 0
+    }
+  ],
+  "finishes": [
+    {
+      "label": "Matte black & brushed gold",
+      "extra": 0
+    }
+  ],
+  "discovery_materials": [
+    "Metal"
+  ],
+  "source": "permitted-photo-reconstruction",
+  "care": "Visual sample only. Final finish and dimensions must be confirmed before manufacture."
+}

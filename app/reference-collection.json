@@ -1,0 +1,4112 @@
+[
+  {
+    "id": "UM-REFERENCE-01",
+    "name": "Black and Gold Geometric Laser-Cut Nameplate",
+    "category": "Laser Cutting",
+    "description": "Personalise this black and gold geometric laser-cut nameplate with your family name, room number and the additional name or address lines available for this design. Final artwork is approved before production.",
+    "image": "/assets/reference-01-poster.webp",
+    "template": {
+      "image": "/assets/reference-01-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.29,
+      "name_y": 0.34,
+      "house_x": 0.81,
+      "house_y": 0.69,
+      "name_size": 110,
+      "number_size": 76,
+      "text_color": "#d9b66b",
+      "number_color": "#171919",
+      "font": "script",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "name_max_width": 0.4,
+      "number_max_width": 0.17,
+      "number_layout": "vertical",
+      "number_max_height": 0.3,
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 1.2242899118511263,
+      "text_layers": [
+        {
+          "key": "family",
+          "label": "Family / primary name",
+          "role": "name",
+          "x": 0.29,
+          "y": 0.34,
+          "size": 110,
+          "max_width": 0.4,
+          "max_lines": 2,
+          "font": "script",
+          "color": "#d9b66b"
+        },
+        {
+          "key": "room",
+          "label": "Room / flat number",
+          "role": "house",
+          "x": 0.81,
+          "y": 0.69,
+          "size": 76,
+          "max_width": 0.17,
+          "max_height": 0.3,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#d9b66b"
+        },
+        {
+          "key": "line2",
+          "label": "Individual name 1",
+          "role": "extra",
+          "x": 0.29,
+          "y": 0.53,
+          "size": 70,
+          "max_width": 0.4,
+          "max_lines": 1,
+          "font": "script",
+          "color": "#d9b66b",
+          "default": ""
+        },
+        {
+          "key": "line3",
+          "label": "Individual name 2",
+          "role": "extra",
+          "x": 0.29,
+          "y": 0.66,
+          "size": 70,
+          "max_width": 0.4,
+          "max_lines": 1,
+          "font": "script",
+          "color": "#d9b66b",
+          "default": ""
+        },
+        {
+          "key": "line4",
+          "label": "Individual name 3",
+          "role": "extra",
+          "x": 0.29,
+          "y": 0.79,
+          "size": 70,
+          "max_width": 0.4,
+          "max_lines": 1,
+          "font": "script",
+          "color": "#d9b66b",
+          "default": ""
+        }
+      ]
+    },
+    "price": 8799,
+    "reference_price": true,
+    "stock": 25,
+    "test_capacity": true,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "permitted-photo-reconstruction",
+    "source_product_id": 9340977840284,
+    "source_handle": "black-and-gold-geometric-laser-cut-nameplate-raghuwanshis",
+    "source_collection": "https://kalakrutinameplate.in/collections/laser-cutting",
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "18 × 22 inches",
+        "width": 18,
+        "height": 22,
+        "extra": 0
+      },
+      {
+        "label": "22 × 26 inches",
+        "width": 22,
+        "height": 26,
+        "extra": 3000
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Royal"
+    ],
+    "finder_colours": [
+      "Black"
+    ],
+    "finder_keywords": [
+      "laser cutting",
+      "Black",
+      "Gold",
+      "Geometric",
+      "Laser-Cut",
+      "Nameplate"
+    ],
+    "care": "Clean gently with a soft dry cloth. Avoid abrasive chemicals.",
+    "installation": "Confirm wall fixings and final dimensions with our team before installation.",
+    "design_status": "ready"
+  },
+  {
+    "id": "UM-REFERENCE-02",
+    "name": "Brushed Copper Ganesha Nameplate",
+    "category": "Laser Cutting",
+    "description": "Personalise this brushed copper ganesha nameplate with your family name, room number and the additional name or address lines available for this design. Final artwork is approved before production.",
+    "image": "/assets/reference-02-poster.webp",
+    "template": {
+      "image": "/assets/reference-02-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.76,
+      "house_x": 0.5,
+      "house_y": 0.91,
+      "name_size": 100,
+      "number_size": 52,
+      "text_color": "#171919",
+      "number_color": "#171919",
+      "font": "serif",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "name_max_width": 0.82,
+      "number_max_width": 0.6,
+      "number_layout": "horizontal",
+      "number_max_height": 0.3,
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 1.3435722411831628,
+      "text_layers": [
+        {
+          "key": "family",
+          "label": "Family / primary name",
+          "role": "name",
+          "x": 0.5,
+          "y": 0.76,
+          "size": 100,
+          "max_width": 0.82,
+          "max_lines": 2,
+          "font": "serif",
+          "color": "#171919"
+        },
+        {
+          "key": "room",
+          "label": "Room / flat number",
+          "role": "house",
+          "x": 0.5,
+          "y": 0.91,
+          "size": 52,
+          "max_width": 0.6,
+          "max_height": 0.3,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#171919"
+        }
+      ]
+    },
+    "price": 4899,
+    "reference_price": true,
+    "stock": 25,
+    "test_capacity": true,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "permitted-photo-reconstruction",
+    "source_product_id": 9361342169244,
+    "source_handle": "brushed-copper-ganesha-nameplate-mhaske",
+    "source_collection": "https://kalakrutinameplate.in/collections/laser-cutting",
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "10 × 14 inches",
+        "width": 10,
+        "height": 14,
+        "extra": 0
+      },
+      {
+        "label": "12 × 18 inches",
+        "width": 12,
+        "height": 18,
+        "extra": 2700
+      },
+      {
+        "label": "12 × 20 inches",
+        "width": 12,
+        "height": 20,
+        "extra": 3500
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Royal"
+    ],
+    "finder_colours": [
+      "Copper"
+    ],
+    "finder_keywords": [
+      "laser cutting",
+      "Brushed",
+      "Copper",
+      "Ganesha",
+      "Nameplate"
+    ],
+    "care": "Clean gently with a soft dry cloth. Avoid abrasive chemicals.",
+    "installation": "Confirm wall fixings and final dimensions with our team before installation.",
+    "design_status": "ready"
+  },
+  {
+    "id": "UM-REFERENCE-03",
+    "name": "Brushed Gold Nameplate",
+    "category": "Laser Cutting",
+    "description": "Personalise this brushed gold nameplate with your family name, room number and the additional name or address lines available for this design. Final artwork is approved before production.",
+    "image": "/assets/reference-03-poster.webp",
+    "template": {
+      "image": "/assets/reference-03-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.38,
+      "house_x": 0.5,
+      "house_y": 0.57,
+      "name_size": 90,
+      "number_size": 38,
+      "text_color": "#171919",
+      "number_color": "#171919",
+      "font": "serif",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "name_max_width": 0.8,
+      "number_max_width": 0.42,
+      "number_layout": "horizontal",
+      "number_max_height": 0.3,
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.5964553510565781,
+      "text_layers": [
+        {
+          "key": "family",
+          "label": "Family / primary name",
+          "role": "name",
+          "x": 0.5,
+          "y": 0.38,
+          "size": 90,
+          "max_width": 0.8,
+          "max_lines": 2,
+          "font": "serif",
+          "color": "#171919"
+        },
+        {
+          "key": "room",
+          "label": "Room / flat number",
+          "role": "house",
+          "x": 0.5,
+          "y": 0.57,
+          "size": 38,
+          "max_width": 0.42,
+          "max_height": 0.3,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#171919"
+        },
+        {
+          "key": "line2",
+          "label": "Building / address",
+          "role": "extra",
+          "x": 0.5,
+          "y": 0.76,
+          "size": 48,
+          "max_width": 0.8,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#171919",
+          "default": ""
+        }
+      ]
+    },
+    "price": 5599,
+    "reference_price": true,
+    "stock": 25,
+    "test_capacity": true,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "permitted-photo-reconstruction",
+    "source_product_id": 9361328504988,
+    "source_handle": "brushed-gold-nameplate-methwani-s",
+    "source_collection": "https://kalakrutinameplate.in/collections/laser-cutting",
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "12 × 8 inches",
+        "width": 12,
+        "height": 8,
+        "extra": 0
+      },
+      {
+        "label": "15 × 10 inches",
+        "width": 15,
+        "height": 10,
+        "extra": 2700
+      },
+      {
+        "label": "18 × 12 inches",
+        "width": 18,
+        "height": 12,
+        "extra": 6200
+      },
+      {
+        "label": "20 × 12 inches",
+        "width": 20,
+        "height": 12,
+        "extra": 7900
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Royal"
+    ],
+    "finder_colours": [
+      "Gold"
+    ],
+    "finder_keywords": [
+      "laser cutting",
+      "Brushed",
+      "Gold",
+      "Nameplate"
+    ],
+    "care": "Clean gently with a soft dry cloth. Avoid abrasive chemicals.",
+    "installation": "Confirm wall fixings and final dimensions with our team before installation.",
+    "design_status": "ready"
+  },
+  {
+    "id": "UM-REFERENCE-04",
+    "name": "Black Oval Rajmudra Laser-Cut Nameplate",
+    "category": "Laser Cutting",
+    "description": "Personalise this black oval rajmudra laser-cut nameplate with your family name, room number and the additional name or address lines available for this design. Final artwork is approved before production.",
+    "image": "/assets/reference-04-poster.webp",
+    "template": {
+      "image": "/assets/reference-04-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.48,
+      "house_x": 0.5,
+      "house_y": 0.87,
+      "name_size": 136,
+      "number_size": 42,
+      "text_color": "#d9b66b",
+      "number_color": "#d9b66b",
+      "font": "script",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "name_max_width": 0.85,
+      "number_max_width": 0.6,
+      "number_layout": "horizontal",
+      "number_max_height": 0.3,
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 1.4754098360655739,
+      "text_layers": [
+        {
+          "key": "family",
+          "label": "Family / primary name",
+          "role": "name",
+          "x": 0.5,
+          "y": 0.48,
+          "size": 136,
+          "max_width": 0.85,
+          "max_lines": 2,
+          "font": "script",
+          "color": "#d9b66b"
+        },
+        {
+          "key": "room",
+          "label": "Room / flat number",
+          "role": "house",
+          "x": 0.5,
+          "y": 0.87,
+          "size": 42,
+          "max_width": 0.6,
+          "max_height": 0.3,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#d9b66b"
+        },
+        {
+          "key": "line2",
+          "label": "Individual names",
+          "role": "extra",
+          "x": 0.5,
+          "y": 0.7,
+          "size": 48,
+          "max_width": 0.85,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#d9b66b",
+          "default": ""
+        }
+      ]
+    },
+    "price": 13799,
+    "reference_price": true,
+    "stock": 25,
+    "test_capacity": true,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "permitted-photo-reconstruction",
+    "source_product_id": 9340978856092,
+    "source_handle": "black-oval-rajmudra-laser-cut-nameplate-sawant",
+    "source_collection": "https://kalakrutinameplate.in/collections/laser-cutting",
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "14 × 20 inches",
+        "width": 14,
+        "height": 20,
+        "extra": 0
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Modern"
+    ],
+    "finder_colours": [
+      "Black"
+    ],
+    "finder_keywords": [
+      "laser cutting",
+      "Black",
+      "Oval",
+      "Rajmudra",
+      "Laser-Cut",
+      "Nameplate"
+    ],
+    "care": "Clean gently with a soft dry cloth. Avoid abrasive chemicals.",
+    "installation": "Confirm wall fixings and final dimensions with our team before installation.",
+    "design_status": "ready"
+  },
+  {
+    "id": "UM-REFERENCE-05",
+    "name": "Silver-Tone Script Laser-Cut Nameplate",
+    "category": "Laser Cutting",
+    "description": "Personalise this silver-tone script laser-cut nameplate with your family name, room number and the additional name or address lines available for this design. Final artwork is approved before production.",
+    "image": "/assets/reference-05-poster.webp",
+    "template": {
+      "image": "/assets/reference-05-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.45,
+      "house_x": 0.5,
+      "house_y": 0.85,
+      "name_size": 110,
+      "number_size": 30,
+      "text_color": "#c9d0d5",
+      "number_color": "#c9d0d5",
+      "font": "script",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "name_max_width": 0.85,
+      "number_max_width": 0.45,
+      "number_layout": "horizontal",
+      "number_max_height": 0.3,
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.4200196270853778,
+      "text_layers": [
+        {
+          "key": "family",
+          "label": "Family / primary name",
+          "role": "name",
+          "x": 0.5,
+          "y": 0.45,
+          "size": 110,
+          "max_width": 0.85,
+          "max_lines": 2,
+          "font": "script",
+          "color": "#c9d0d5"
+        },
+        {
+          "key": "room",
+          "label": "Room / flat number",
+          "role": "house",
+          "x": 0.5,
+          "y": 0.85,
+          "size": 30,
+          "max_width": 0.45,
+          "max_height": 0.3,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#c9d0d5"
+        }
+      ]
+    },
+    "price": 4999,
+    "reference_price": true,
+    "stock": 25,
+    "test_capacity": true,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "permitted-photo-reconstruction",
+    "source_product_id": 9340945367196,
+    "source_handle": "silver-script-laser-cut-nameplate-anekant",
+    "source_collection": "https://kalakrutinameplate.in/collections/laser-cutting",
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "14 × 5 inches",
+        "width": 14,
+        "height": 5,
+        "extra": 0
+      },
+      {
+        "label": "18 × 7 inches",
+        "width": 18,
+        "height": 7,
+        "extra": 3800
+      },
+      {
+        "label": "24 × 10 inches",
+        "width": 24,
+        "height": 10,
+        "extra": 10500
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Modern"
+    ],
+    "finder_colours": [
+      "Silver"
+    ],
+    "finder_keywords": [
+      "laser cutting",
+      "Silver-Tone",
+      "Script",
+      "Laser-Cut",
+      "Nameplate"
+    ],
+    "care": "Clean gently with a soft dry cloth. Avoid abrasive chemicals.",
+    "installation": "Confirm wall fixings and final dimensions with our team before installation.",
+    "design_status": "ready"
+  },
+  {
+    "id": "UM-REFERENCE-06",
+    "name": "Brushed Rose Gold LED Nameplate",
+    "category": "Laser Cutting",
+    "description": "Personalise this brushed rose gold led nameplate with your family name, room number and the additional name or address lines available for this design. Final artwork is approved before production.",
+    "image": "/assets/reference-06-poster.webp",
+    "template": {
+      "image": "/assets/reference-06-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.7,
+      "house_x": 0.67,
+      "house_y": 0.93,
+      "name_size": 100,
+      "number_size": 45,
+      "text_color": "#171919",
+      "number_color": "#171919",
+      "font": "script",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "name_max_width": 0.8,
+      "number_max_width": 0.5,
+      "number_layout": "horizontal",
+      "number_max_height": 0.3,
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 1.4605263157894737,
+      "text_layers": [
+        {
+          "key": "family",
+          "label": "Family / primary name",
+          "role": "name",
+          "x": 0.5,
+          "y": 0.7,
+          "size": 100,
+          "max_width": 0.8,
+          "max_lines": 2,
+          "font": "script",
+          "color": "#171919"
+        },
+        {
+          "key": "room",
+          "label": "Room / flat number",
+          "role": "house",
+          "x": 0.67,
+          "y": 0.93,
+          "size": 45,
+          "max_width": 0.5,
+          "max_height": 0.3,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#171919"
+        },
+        {
+          "key": "line2",
+          "label": "Individual names",
+          "role": "extra",
+          "x": 0.5,
+          "y": 0.83,
+          "size": 48,
+          "max_width": 0.8,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#171919",
+          "default": ""
+        }
+      ]
+    },
+    "price": 9499,
+    "reference_price": true,
+    "stock": 25,
+    "test_capacity": true,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "permitted-photo-reconstruction",
+    "source_product_id": 9360289398940,
+    "source_handle": "brushed-rose-gold-led-nameplate-masha",
+    "source_collection": "https://kalakrutinameplate.in/collections/laser-cutting",
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "12 × 18 inches",
+        "width": 12,
+        "height": 18,
+        "extra": 0
+      },
+      {
+        "label": "18 × 24 inches",
+        "width": 18,
+        "height": 24,
+        "extra": 7500
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "LED finish",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Royal"
+    ],
+    "finder_colours": [
+      "Copper"
+    ],
+    "finder_keywords": [
+      "laser cutting",
+      "Brushed",
+      "Rose",
+      "Gold",
+      "Nameplate"
+    ],
+    "care": "Clean gently with a soft dry cloth. Avoid abrasive chemicals.",
+    "installation": "Confirm wall fixings and final dimensions with our team before installation.",
+    "design_status": "ready"
+  },
+  {
+    "id": "UM-REFERENCE-07",
+    "name": "Copper-Tone Round Script Laser-Cut Nameplate",
+    "category": "Laser Cutting",
+    "description": "Personalise this copper-tone round script laser-cut nameplate with your family name, room number and the additional name or address lines available for this design. Final artwork is approved before production.",
+    "image": "/assets/reference-07-poster.webp",
+    "template": {
+      "image": "/assets/reference-07-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.42,
+      "name_y": 0.43,
+      "house_x": 0.83,
+      "house_y": 0.87,
+      "name_size": 110,
+      "number_size": 38,
+      "text_color": "#171919",
+      "number_color": "#171919",
+      "font": "script",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "name_max_width": 0.7,
+      "number_max_width": 0.27,
+      "number_layout": "horizontal",
+      "number_max_height": 0.3,
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 1.0069444444444444,
+      "text_layers": [
+        {
+          "key": "family",
+          "label": "Family / primary name",
+          "role": "name",
+          "x": 0.42,
+          "y": 0.43,
+          "size": 110,
+          "max_width": 0.7,
+          "max_lines": 2,
+          "font": "script",
+          "color": "#171919"
+        },
+        {
+          "key": "room",
+          "label": "Room / flat number",
+          "role": "house",
+          "x": 0.83,
+          "y": 0.87,
+          "size": 38,
+          "max_width": 0.27,
+          "max_height": 0.3,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#171919"
+        },
+        {
+          "key": "line2",
+          "label": "Family / address line",
+          "role": "extra",
+          "x": 0.44,
+          "y": 0.67,
+          "size": 48,
+          "max_width": 0.7,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#171919",
+          "default": ""
+        }
+      ]
+    },
+    "price": 15499,
+    "reference_price": true,
+    "stock": 25,
+    "test_capacity": true,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "permitted-photo-reconstruction",
+    "source_product_id": 9340951756956,
+    "source_handle": "copper-tone-round-laser-cut-nameplate-aaranya",
+    "source_collection": "https://kalakrutinameplate.in/collections/laser-cutting",
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "18 × 10 inches",
+        "width": 18,
+        "height": 10,
+        "extra": 0
+      },
+      {
+        "label": "24 × 13 inches",
+        "width": 24,
+        "height": 13,
+        "extra": 5000
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Modern"
+    ],
+    "finder_colours": [
+      "Copper"
+    ],
+    "finder_keywords": [
+      "laser cutting",
+      "Copper-Tone",
+      "Round",
+      "Script",
+      "Laser-Cut",
+      "Nameplate"
+    ],
+    "care": "Clean gently with a soft dry cloth. Avoid abrasive chemicals.",
+    "installation": "Confirm wall fixings and final dimensions with our team before installation.",
+    "design_status": "ready"
+  },
+  {
+    "id": "UM-REFERENCE-08",
+    "name": "Maroon Marble-Effect Acrylic & Brass Nameplate",
+    "category": "Laser Cutting",
+    "description": "Personalise this maroon marble-effect acrylic & brass nameplate with your family name, room number and the additional name or address lines available for this design. Final artwork is approved before production.",
+    "image": "/assets/reference-08-poster.webp",
+    "template": {
+      "image": "/assets/reference-08-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.53,
+      "house_x": 0.5,
+      "house_y": 0.77,
+      "name_size": 110,
+      "number_size": 45,
+      "text_color": "#d9b66b",
+      "number_color": "#d9b66b",
+      "font": "serif",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "name_max_width": 0.8,
+      "number_max_width": 0.5,
+      "number_layout": "horizontal",
+      "number_max_height": 0.3,
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 1.3596491228070176,
+      "text_layers": [
+        {
+          "key": "family",
+          "label": "Family / primary name",
+          "role": "name",
+          "x": 0.5,
+          "y": 0.53,
+          "size": 110,
+          "max_width": 0.8,
+          "max_lines": 2,
+          "font": "serif",
+          "color": "#d9b66b"
+        },
+        {
+          "key": "room",
+          "label": "Room / flat number",
+          "role": "house",
+          "x": 0.5,
+          "y": 0.77,
+          "size": 45,
+          "max_width": 0.5,
+          "max_height": 0.3,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#d9b66b"
+        },
+        {
+          "key": "line2",
+          "label": "Address",
+          "role": "extra",
+          "x": 0.5,
+          "y": 0.89,
+          "size": 48,
+          "max_width": 0.8,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#d9b66b",
+          "default": ""
+        }
+      ]
+    },
+    "price": 15999,
+    "reference_price": true,
+    "stock": 25,
+    "test_capacity": true,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "permitted-photo-reconstruction",
+    "source_product_id": 9340910076060,
+    "source_handle": "stone-nameplate-basera",
+    "source_collection": "https://kalakrutinameplate.in/collections/laser-cutting",
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "14 × 18 inches",
+        "width": 14,
+        "height": 18,
+        "extra": 0
+      },
+      {
+        "label": "16 × 20 inches",
+        "width": 16,
+        "height": 20,
+        "extra": 1500
+      },
+      {
+        "label": "18 × 25 inches",
+        "width": 18,
+        "height": 25,
+        "extra": 5000
+      }
+    ],
+    "materials": [
+      {
+        "label": "Glass",
+        "extra": 0
+      },
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Glass",
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Modern"
+    ],
+    "finder_colours": [
+      "Gold"
+    ],
+    "finder_keywords": [
+      "laser cutting",
+      "Maroon",
+      "Marble-Effect",
+      "Acrylic",
+      "Brass",
+      "Nameplate"
+    ],
+    "care": "Clean gently with a soft dry cloth. Avoid abrasive chemicals.",
+    "installation": "Confirm wall fixings and final dimensions with our team before installation.",
+    "design_status": "ready"
+  },
+  {
+    "id": "UM-REFERENCE-09",
+    "name": "Copper-Tone Ornate Laser-Cut Nameplate on Woodgrain Panel",
+    "category": "Laser Cutting",
+    "description": "Personalise this copper-tone ornate laser-cut nameplate on woodgrain panel with your family name, room number and the additional name or address lines available for this design. Final artwork is approved before production.",
+    "image": "/assets/reference-09-poster.webp",
+    "template": {
+      "image": "/assets/reference-09-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.51,
+      "house_x": 0.5,
+      "house_y": 0.88,
+      "name_size": 80,
+      "number_size": 32,
+      "text_color": "#d9b66b",
+      "number_color": "#d9b66b",
+      "font": "serif",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "name_max_width": 0.72,
+      "number_max_width": 0.55,
+      "number_layout": "horizontal",
+      "number_max_height": 0.3,
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.6724019270474879,
+      "text_layers": [
+        {
+          "key": "family",
+          "label": "Family / primary name",
+          "role": "name",
+          "x": 0.5,
+          "y": 0.51,
+          "size": 80,
+          "max_width": 0.72,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#d9b66b"
+        },
+        {
+          "key": "room",
+          "label": "Room / flat number",
+          "role": "house",
+          "x": 0.5,
+          "y": 0.88,
+          "size": 32,
+          "max_width": 0.55,
+          "max_height": 0.3,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#d9b66b"
+        }
+      ]
+    },
+    "price": 15799,
+    "reference_price": true,
+    "stock": 25,
+    "test_capacity": true,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "permitted-photo-reconstruction",
+    "source_product_id": 9340950675612,
+    "source_handle": "ornate-laser-cut-nameplate-on-woodgrain-panel-sankhalas",
+    "source_collection": "https://kalakrutinameplate.in/collections/laser-cutting",
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "23 × 16 inches",
+        "width": 23,
+        "height": 16,
+        "extra": 0
+      },
+      {
+        "label": "30 × 20 inches",
+        "width": 30,
+        "height": 20,
+        "extra": 4200
+      }
+    ],
+    "materials": [
+      {
+        "label": "Wood",
+        "extra": 0
+      },
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Wood",
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Royal"
+    ],
+    "finder_colours": [
+      "Copper"
+    ],
+    "finder_keywords": [
+      "laser cutting",
+      "Copper-Tone",
+      "Ornate",
+      "Laser-Cut",
+      "Nameplate",
+      "Woodgrain",
+      "Panel"
+    ],
+    "care": "Clean gently with a soft dry cloth. Avoid abrasive chemicals.",
+    "installation": "Confirm wall fixings and final dimensions with our team before installation.",
+    "design_status": "ready"
+  },
+  {
+    "id": "UM-REFERENCE-10",
+    "name": "Gold-Tone Framed Marathi Laser-Cut Nameplate",
+    "category": "Laser Cutting",
+    "description": "Personalise this gold-tone framed marathi laser-cut nameplate with your family name, room number and the additional name or address lines available for this design. Final artwork is approved before production.",
+    "image": "/assets/reference-10-poster.webp",
+    "template": {
+      "image": "/assets/reference-10-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.48,
+      "house_x": 0.5,
+      "house_y": 0.85,
+      "name_size": 110,
+      "number_size": 35,
+      "text_color": "#171919",
+      "number_color": "#171919",
+      "font": "script",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "name_max_width": 0.8,
+      "number_max_width": 0.55,
+      "number_layout": "horizontal",
+      "number_max_height": 0.3,
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.6480055983205039,
+      "text_layers": [
+        {
+          "key": "family",
+          "label": "Family / primary name",
+          "role": "name",
+          "x": 0.5,
+          "y": 0.48,
+          "size": 110,
+          "max_width": 0.8,
+          "max_lines": 2,
+          "font": "script",
+          "color": "#171919"
+        },
+        {
+          "key": "room",
+          "label": "Room / flat number",
+          "role": "house",
+          "x": 0.5,
+          "y": 0.85,
+          "size": 35,
+          "max_width": 0.55,
+          "max_height": 0.3,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#171919"
+        }
+      ]
+    },
+    "price": 11499,
+    "reference_price": true,
+    "stock": 25,
+    "test_capacity": true,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "permitted-photo-reconstruction",
+    "source_product_id": 9340950347932,
+    "source_handle": "gold-tone-framed-marathi-calligraphy-laser-cut-nameplate",
+    "source_collection": "https://kalakrutinameplate.in/collections/laser-cutting",
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "18 × 12 inches",
+        "width": 18,
+        "height": 12,
+        "extra": 0
+      },
+      {
+        "label": "20 × 14 inches",
+        "width": 20,
+        "height": 14,
+        "extra": 1300
+      },
+      {
+        "label": "24 × 18 inches",
+        "width": 24,
+        "height": 18,
+        "extra": 7300
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Royal"
+    ],
+    "finder_colours": [
+      "Gold"
+    ],
+    "finder_keywords": [
+      "laser cutting",
+      "Gold-Tone",
+      "Framed",
+      "Marathi",
+      "Laser-Cut",
+      "Nameplate"
+    ],
+    "care": "Clean gently with a soft dry cloth. Avoid abrasive chemicals.",
+    "installation": "Confirm wall fixings and final dimensions with our team before installation.",
+    "design_status": "ready"
+  },
+  {
+    "id": "UM-REFERENCE-11",
+    "name": "Rose Gold-Tone Marathi Laser-Cut Nameplate",
+    "category": "Laser Cutting",
+    "description": "Personalise this rose gold-tone marathi laser-cut nameplate with your family name, room number and the additional name or address lines available for this design. Final artwork is approved before production.",
+    "image": "/assets/reference-11-poster.webp",
+    "template": {
+      "image": "/assets/reference-11-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.48,
+      "house_x": 0.5,
+      "house_y": 0.85,
+      "name_size": 110,
+      "number_size": 35,
+      "text_color": "#171919",
+      "number_color": "#171919",
+      "font": "script",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "name_max_width": 0.8,
+      "number_max_width": 0.55,
+      "number_layout": "horizontal",
+      "number_max_height": 0.3,
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.674547983310153,
+      "text_layers": [
+        {
+          "key": "family",
+          "label": "Family / primary name",
+          "role": "name",
+          "x": 0.5,
+          "y": 0.48,
+          "size": 110,
+          "max_width": 0.8,
+          "max_lines": 2,
+          "font": "script",
+          "color": "#171919"
+        },
+        {
+          "key": "room",
+          "label": "Room / flat number",
+          "role": "house",
+          "x": 0.5,
+          "y": 0.85,
+          "size": 35,
+          "max_width": 0.55,
+          "max_height": 0.3,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#171919"
+        }
+      ]
+    },
+    "price": 11499,
+    "reference_price": true,
+    "stock": 25,
+    "test_capacity": true,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "permitted-photo-reconstruction",
+    "source_product_id": 9340950446236,
+    "source_handle": "rose-gold-tone-marathi-calligraphy-laser-cut-nameplate",
+    "source_collection": "https://kalakrutinameplate.in/collections/laser-cutting",
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "18 × 12 inches",
+        "width": 18,
+        "height": 12,
+        "extra": 0
+      },
+      {
+        "label": "20 × 14 inches",
+        "width": 20,
+        "height": 14,
+        "extra": 1300
+      },
+      {
+        "label": "24 × 18 inches",
+        "width": 24,
+        "height": 18,
+        "extra": 7300
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Royal"
+    ],
+    "finder_colours": [
+      "Copper"
+    ],
+    "finder_keywords": [
+      "laser cutting",
+      "Rose",
+      "Gold-Tone",
+      "Marathi",
+      "Laser-Cut",
+      "Nameplate"
+    ],
+    "care": "Clean gently with a soft dry cloth. Avoid abrasive chemicals.",
+    "installation": "Confirm wall fixings and final dimensions with our team before installation.",
+    "design_status": "ready"
+  },
+  {
+    "id": "UM-REFERENCE-12",
+    "name": "Round Ganesha Wood-Finish Nameplate",
+    "category": "Laser Cutting",
+    "description": "Personalise this round ganesha wood-finish nameplate with your family name, room number and the additional name or address lines available for this design. Final artwork is approved before production.",
+    "image": "/assets/reference-12-poster.webp",
+    "template": {
+      "image": "/assets/reference-12-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.4,
+      "house_x": 0.5,
+      "house_y": 0.84,
+      "name_size": 90,
+      "number_size": 46,
+      "text_color": "#d9b66b",
+      "number_color": "#d9b66b",
+      "font": "serif",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "name_max_width": 0.65,
+      "number_max_width": 0.55,
+      "number_layout": "horizontal",
+      "number_max_height": 0.3,
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 1.0016181229773462,
+      "text_layers": [
+        {
+          "key": "family",
+          "label": "Family / primary name",
+          "role": "name",
+          "x": 0.5,
+          "y": 0.4,
+          "size": 90,
+          "max_width": 0.65,
+          "max_lines": 2,
+          "font": "serif",
+          "color": "#d9b66b"
+        },
+        {
+          "key": "room",
+          "label": "Room / flat number",
+          "role": "house",
+          "x": 0.5,
+          "y": 0.84,
+          "size": 46,
+          "max_width": 0.55,
+          "max_height": 0.3,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#d9b66b"
+        },
+        {
+          "key": "line2",
+          "label": "Individual names",
+          "role": "extra",
+          "x": 0.5,
+          "y": 0.65,
+          "size": 48,
+          "max_width": 0.65,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#d9b66b",
+          "default": ""
+        }
+      ]
+    },
+    "price": 13799,
+    "reference_price": true,
+    "stock": 25,
+    "test_capacity": true,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "permitted-photo-reconstruction",
+    "source_product_id": 9358180483228,
+    "source_handle": "round-ganesha-wood-finish-nameplate-bhushan-priya-patil",
+    "source_collection": "https://kalakrutinameplate.in/collections/laser-cutting",
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "15 × 15 inches",
+        "width": 15,
+        "height": 15,
+        "extra": 0
+      },
+      {
+        "label": "18 × 18 inches",
+        "width": 18,
+        "height": 18,
+        "extra": 5100
+      }
+    ],
+    "materials": [
+      {
+        "label": "Wood",
+        "extra": 0
+      },
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Wood",
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Royal"
+    ],
+    "finder_colours": [
+      "Gold"
+    ],
+    "finder_keywords": [
+      "laser cutting",
+      "Round",
+      "Ganesha",
+      "Wood-Finish",
+      "Nameplate"
+    ],
+    "care": "Clean gently with a soft dry cloth. Avoid abrasive chemicals.",
+    "installation": "Confirm wall fixings and final dimensions with our team before installation.",
+    "design_status": "ready"
+  },
+  {
+    "id": "UM-REFERENCE-13",
+    "name": "Vertical Gold-Tone Marathi Family Laser-Cut Nameplate",
+    "category": "Laser Cutting",
+    "description": "Personalise this vertical gold-tone marathi family laser-cut nameplate with your family name, room number and the additional name or address lines available for this design. Final artwork is approved before production.",
+    "image": "/assets/reference-13-poster.webp",
+    "template": {
+      "image": "/assets/reference-13-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.45,
+      "house_x": 0.5,
+      "house_y": 0.24,
+      "name_size": 100,
+      "number_size": 45,
+      "text_color": "#171919",
+      "number_color": "#171919",
+      "font": "serif",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "name_max_width": 0.8,
+      "number_max_width": 0.6,
+      "number_layout": "horizontal",
+      "number_max_height": 0.3,
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 1.4861612515042117,
+      "text_layers": [
+        {
+          "key": "family",
+          "label": "Family / primary name",
+          "role": "name",
+          "x": 0.5,
+          "y": 0.45,
+          "size": 100,
+          "max_width": 0.8,
+          "max_lines": 2,
+          "font": "serif",
+          "color": "#171919"
+        },
+        {
+          "key": "room",
+          "label": "Room / flat number",
+          "role": "house",
+          "x": 0.5,
+          "y": 0.24,
+          "size": 45,
+          "max_width": 0.6,
+          "max_height": 0.3,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#171919"
+        },
+        {
+          "key": "line2",
+          "label": "Second name",
+          "role": "extra",
+          "x": 0.5,
+          "y": 0.65,
+          "size": 48,
+          "max_width": 0.8,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#171919",
+          "default": ""
+        }
+      ]
+    },
+    "price": 15499,
+    "reference_price": true,
+    "stock": 25,
+    "test_capacity": true,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "permitted-photo-reconstruction",
+    "source_product_id": 9340962635932,
+    "source_handle": "vertical-gold-tone-marathi-family-laser-cut-nameplate",
+    "source_collection": "https://kalakrutinameplate.in/collections/laser-cutting",
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "12 × 18 inches",
+        "width": 12,
+        "height": 18,
+        "extra": 0
+      },
+      {
+        "label": "14 × 20 inches",
+        "width": 14,
+        "height": 20,
+        "extra": 3400
+      },
+      {
+        "label": "16 × 24 inches",
+        "width": 16,
+        "height": 24,
+        "extra": 10500
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Royal"
+    ],
+    "finder_colours": [
+      "Gold"
+    ],
+    "finder_keywords": [
+      "laser cutting",
+      "Vertical",
+      "Gold-Tone",
+      "Marathi",
+      "Family",
+      "Laser-Cut",
+      "Nameplate"
+    ],
+    "care": "Clean gently with a soft dry cloth. Avoid abrasive chemicals.",
+    "installation": "Confirm wall fixings and final dimensions with our team before installation.",
+    "design_status": "ready"
+  },
+  {
+    "id": "UM-REFERENCE-14",
+    "name": "Gold-Tone Floral Family Laser-Cut Nameplate",
+    "category": "Laser Cutting",
+    "description": "Personalise this gold-tone floral family laser-cut nameplate with your family name, room number and the additional name or address lines available for this design. Final artwork is approved before production.",
+    "image": "/assets/reference-14-poster.webp",
+    "template": {
+      "image": "/assets/reference-14-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.35,
+      "house_x": 0.5,
+      "house_y": 0.93,
+      "name_size": 96,
+      "number_size": 44,
+      "text_color": "#f5e7c2",
+      "number_color": "#f5e7c2",
+      "font": "script",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "name_max_width": 0.5,
+      "number_max_width": 0.6,
+      "number_layout": "horizontal",
+      "number_max_height": 0.3,
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.6914089347079038,
+      "text_layers": [
+        {
+          "key": "family",
+          "label": "Family / primary name",
+          "role": "name",
+          "x": 0.5,
+          "y": 0.35,
+          "size": 96,
+          "max_width": 0.5,
+          "max_lines": 2,
+          "font": "script",
+          "color": "#f5e7c2"
+        },
+        {
+          "key": "room",
+          "label": "Room / flat number",
+          "role": "house",
+          "x": 0.5,
+          "y": 0.93,
+          "size": 44,
+          "max_width": 0.6,
+          "max_height": 0.3,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#f5e7c2"
+        },
+        {
+          "key": "line2",
+          "label": "Name line 2",
+          "role": "extra",
+          "x": 0.5,
+          "y": 0.57,
+          "size": 48,
+          "max_width": 0.5,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#f5e7c2",
+          "default": ""
+        },
+        {
+          "key": "line3",
+          "label": "Name line 3",
+          "role": "extra",
+          "x": 0.5,
+          "y": 0.7,
+          "size": 48,
+          "max_width": 0.5,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#f5e7c2",
+          "default": ""
+        },
+        {
+          "key": "line4",
+          "label": "Name line 4",
+          "role": "extra",
+          "x": 0.5,
+          "y": 0.81,
+          "size": 48,
+          "max_width": 0.5,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#f5e7c2",
+          "default": ""
+        }
+      ]
+    },
+    "price": 15499,
+    "reference_price": true,
+    "stock": 25,
+    "test_capacity": true,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "permitted-photo-reconstruction",
+    "source_product_id": 9340970565788,
+    "source_handle": "gold-tone-floral-laser-cut-family-nameplate-mehtas",
+    "source_collection": "https://kalakrutinameplate.in/collections/laser-cutting",
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "18 × 12 inches",
+        "width": 18,
+        "height": 12,
+        "extra": 0
+      },
+      {
+        "label": "20 × 14 inches",
+        "width": 20,
+        "height": 14,
+        "extra": 3400
+      },
+      {
+        "label": "24 × 16 inches",
+        "width": 24,
+        "height": 16,
+        "extra": 10500
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Royal"
+    ],
+    "finder_colours": [
+      "Gold"
+    ],
+    "finder_keywords": [
+      "laser cutting",
+      "Gold-Tone",
+      "Floral",
+      "Family",
+      "Laser-Cut",
+      "Nameplate"
+    ],
+    "care": "Clean gently with a soft dry cloth. Avoid abrasive chemicals.",
+    "installation": "Confirm wall fixings and final dimensions with our team before installation.",
+    "design_status": "ready"
+  },
+  {
+    "id": "UM-REFERENCE-15",
+    "name": "Gold-Tone Ornamental Laser-Cut Nameplate with House Number",
+    "category": "Laser Cutting",
+    "description": "Personalise this gold-tone ornamental laser-cut nameplate with house number with your family name, room number and the additional name or address lines available for this design. Final artwork is approved before production.",
+    "image": "/assets/reference-15-poster.webp",
+    "template": {
+      "image": "/assets/reference-15-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.2,
+      "house_x": 0.5,
+      "house_y": 0.78,
+      "name_size": 100,
+      "number_size": 65,
+      "text_color": "#d9b66b",
+      "number_color": "#d9b66b",
+      "font": "serif",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "name_max_width": 0.86,
+      "number_max_width": 0.6,
+      "number_layout": "horizontal",
+      "number_max_height": 0.3,
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.9954904171364148,
+      "text_layers": [
+        {
+          "key": "family",
+          "label": "Family / primary name",
+          "role": "name",
+          "x": 0.5,
+          "y": 0.2,
+          "size": 100,
+          "max_width": 0.86,
+          "max_lines": 2,
+          "font": "serif",
+          "color": "#d9b66b"
+        },
+        {
+          "key": "room",
+          "label": "Room / flat number",
+          "role": "house",
+          "x": 0.5,
+          "y": 0.78,
+          "size": 65,
+          "max_width": 0.6,
+          "max_height": 0.3,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#d9b66b"
+        }
+      ]
+    },
+    "price": 14499,
+    "reference_price": true,
+    "stock": 25,
+    "test_capacity": true,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "permitted-photo-reconstruction",
+    "source_product_id": 9340977643676,
+    "source_handle": "gold-tone-ornamental-laser-cut-nameplate-dev-villa",
+    "source_collection": "https://kalakrutinameplate.in/collections/laser-cutting",
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "16 × 13 inches",
+        "width": 16,
+        "height": 13,
+        "extra": 0
+      },
+      {
+        "label": "20 × 16 inches",
+        "width": 20,
+        "height": 16,
+        "extra": 4300
+      },
+      {
+        "label": "24 × 20 inches",
+        "width": 24,
+        "height": 20,
+        "extra": 8000
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Royal"
+    ],
+    "finder_colours": [
+      "Gold"
+    ],
+    "finder_keywords": [
+      "laser cutting",
+      "Gold-Tone",
+      "Ornamental",
+      "Laser-Cut",
+      "Nameplate",
+      "with",
+      "House",
+      "Number"
+    ],
+    "care": "Clean gently with a soft dry cloth. Avoid abrasive chemicals.",
+    "installation": "Confirm wall fixings and final dimensions with our team before installation.",
+    "design_status": "ready"
+  },
+  {
+    "id": "UM-REFERENCE-16",
+    "name": "Ornate Black Laser-Cut Nameplate with House Number",
+    "category": "Laser Cutting",
+    "description": "Personalise this ornate black laser-cut nameplate with house number with your family name, room number and the additional name or address lines available for this design. Final artwork is approved before production.",
+    "image": "/assets/reference-16-poster.webp",
+    "template": {
+      "image": "/assets/reference-16-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.42,
+      "house_x": 0.5,
+      "house_y": 0.75,
+      "name_size": 80,
+      "number_size": 62,
+      "text_color": "#171919",
+      "number_color": "#171919",
+      "font": "serif",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "name_max_width": 0.84,
+      "number_max_width": 0.42,
+      "number_layout": "horizontal",
+      "number_max_height": 0.3,
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.5797385620915033,
+      "text_layers": [
+        {
+          "key": "family",
+          "label": "Family / primary name",
+          "role": "name",
+          "x": 0.5,
+          "y": 0.42,
+          "size": 80,
+          "max_width": 0.84,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#171919"
+        },
+        {
+          "key": "room",
+          "label": "Room / flat number",
+          "role": "house",
+          "x": 0.5,
+          "y": 0.75,
+          "size": 62,
+          "max_width": 0.42,
+          "max_height": 0.3,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#171919"
+        }
+      ]
+    },
+    "price": 11499,
+    "reference_price": true,
+    "stock": 25,
+    "test_capacity": true,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "permitted-photo-reconstruction",
+    "source_product_id": 9340949430428,
+    "source_handle": "ornate-black-laser-cut-nameplate-with-house-number-rungtas",
+    "source_collection": "https://kalakrutinameplate.in/collections/laser-cutting",
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "18 × 11 inches",
+        "width": 18,
+        "height": 11,
+        "extra": 0
+      },
+      {
+        "label": "24 × 15 inches",
+        "width": 24,
+        "height": 15,
+        "extra": 5300
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Royal"
+    ],
+    "finder_colours": [
+      "Black"
+    ],
+    "finder_keywords": [
+      "laser cutting",
+      "Ornate",
+      "Black",
+      "Laser-Cut",
+      "Nameplate",
+      "with",
+      "House",
+      "Number"
+    ],
+    "care": "Clean gently with a soft dry cloth. Avoid abrasive chemicals.",
+    "installation": "Confirm wall fixings and final dimensions with our team before installation.",
+    "design_status": "ready"
+  },
+  {
+    "id": "UM-REFERENCE-17",
+    "name": "Ornate Black Laser-Cut Nameplate with House Number",
+    "category": "Laser Cutting",
+    "description": "Personalise this ornate black laser-cut nameplate with house number with your family name, room number and the additional name or address lines available for this design. Final artwork is approved before production.",
+    "image": "/assets/reference-17-poster.webp",
+    "template": {
+      "image": "/assets/reference-17-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.42,
+      "house_x": 0.5,
+      "house_y": 0.77,
+      "name_size": 80,
+      "number_size": 62,
+      "text_color": "#171919",
+      "number_color": "#171919",
+      "font": "serif",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "name_max_width": 0.84,
+      "number_max_width": 0.42,
+      "number_layout": "horizontal",
+      "number_max_height": 0.3,
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.5649432534678437,
+      "text_layers": [
+        {
+          "key": "family",
+          "label": "Family / primary name",
+          "role": "name",
+          "x": 0.5,
+          "y": 0.42,
+          "size": 80,
+          "max_width": 0.84,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#171919"
+        },
+        {
+          "key": "room",
+          "label": "Room / flat number",
+          "role": "house",
+          "x": 0.5,
+          "y": 0.77,
+          "size": 62,
+          "max_width": 0.42,
+          "max_height": 0.3,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#171919"
+        }
+      ]
+    },
+    "price": 11499,
+    "reference_price": true,
+    "stock": 25,
+    "test_capacity": true,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "permitted-photo-reconstruction",
+    "source_product_id": 9340976529564,
+    "source_handle": "ornate-black-laser-cut-nameplate-with-house-number-mahajan",
+    "source_collection": "https://kalakrutinameplate.in/collections/laser-cutting",
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "18 × 11 inches",
+        "width": 18,
+        "height": 11,
+        "extra": 0
+      },
+      {
+        "label": "24 × 15 inches",
+        "width": 24,
+        "height": 15,
+        "extra": 5300
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Royal"
+    ],
+    "finder_colours": [
+      "Black"
+    ],
+    "finder_keywords": [
+      "laser cutting",
+      "Ornate",
+      "Black",
+      "Laser-Cut",
+      "Nameplate",
+      "with",
+      "House",
+      "Number"
+    ],
+    "care": "Clean gently with a soft dry cloth. Avoid abrasive chemicals.",
+    "installation": "Confirm wall fixings and final dimensions with our team before installation.",
+    "design_status": "ready"
+  },
+  {
+    "id": "UM-REFERENCE-18",
+    "name": "Copper-Tone Oval Script Laser-Cut Nameplate",
+    "category": "Laser Cutting",
+    "description": "Personalise this copper-tone oval script laser-cut nameplate with your family name, room number and the additional name or address lines available for this design. Final artwork is approved before production.",
+    "image": "/assets/reference-18-poster.webp",
+    "template": {
+      "image": "/assets/reference-18-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.42,
+      "name_y": 0.39,
+      "house_x": 0.84,
+      "house_y": 0.86,
+      "name_size": 110,
+      "number_size": 40,
+      "text_color": "#171919",
+      "number_color": "#171919",
+      "font": "script",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "name_max_width": 0.76,
+      "number_max_width": 0.3,
+      "number_layout": "horizontal",
+      "number_max_height": 0.3,
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.572972972972973,
+      "text_layers": [
+        {
+          "key": "family",
+          "label": "Family / primary name",
+          "role": "name",
+          "x": 0.42,
+          "y": 0.39,
+          "size": 110,
+          "max_width": 0.76,
+          "max_lines": 2,
+          "font": "script",
+          "color": "#171919"
+        },
+        {
+          "key": "room",
+          "label": "Room / flat number",
+          "role": "house",
+          "x": 0.84,
+          "y": 0.86,
+          "size": 40,
+          "max_width": 0.3,
+          "max_height": 0.3,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#171919"
+        },
+        {
+          "key": "line2",
+          "label": "Individual names",
+          "role": "extra",
+          "x": 0.43,
+          "y": 0.67,
+          "size": 48,
+          "max_width": 0.76,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#171919",
+          "default": ""
+        }
+      ]
+    },
+    "price": 15499,
+    "reference_price": true,
+    "stock": 25,
+    "test_capacity": true,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "permitted-photo-reconstruction",
+    "source_product_id": 9340960473244,
+    "source_handle": "copper-tone-oval-laser-cut-nameplate-prakash-kataria",
+    "source_collection": "https://kalakrutinameplate.in/collections/laser-cutting",
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "18 × 10 inches",
+        "width": 18,
+        "height": 10,
+        "extra": 0
+      },
+      {
+        "label": "24 × 13 inches",
+        "width": 24,
+        "height": 13,
+        "extra": 5000
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Modern"
+    ],
+    "finder_colours": [
+      "Copper"
+    ],
+    "finder_keywords": [
+      "laser cutting",
+      "Copper-Tone",
+      "Oval",
+      "Script",
+      "Laser-Cut",
+      "Nameplate"
+    ],
+    "care": "Clean gently with a soft dry cloth. Avoid abrasive chemicals.",
+    "installation": "Confirm wall fixings and final dimensions with our team before installation.",
+    "design_status": "ready"
+  },
+  {
+    "id": "UM-REFERENCE-19",
+    "name": "Copper-Tone Ornamental Laser-Cut Nameplate",
+    "category": "Laser Cutting",
+    "description": "Personalise this copper-tone ornamental laser-cut nameplate with your family name, room number and the additional name or address lines available for this design. Final artwork is approved before production.",
+    "image": "/assets/reference-19-poster.webp",
+    "template": {
+      "image": "/assets/reference-19-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.23,
+      "house_x": 0.5,
+      "house_y": 0.96,
+      "name_size": 100,
+      "number_size": 35,
+      "text_color": "#9c5b35",
+      "number_color": "#9c5b35",
+      "font": "serif",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "name_max_width": 0.87,
+      "number_max_width": 0.5,
+      "number_layout": "horizontal",
+      "number_max_height": 0.3,
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.7362689393939394,
+      "text_layers": [
+        {
+          "key": "family",
+          "label": "Family / primary name",
+          "role": "name",
+          "x": 0.5,
+          "y": 0.23,
+          "size": 100,
+          "max_width": 0.87,
+          "max_lines": 2,
+          "font": "serif",
+          "color": "#9c5b35"
+        },
+        {
+          "key": "room",
+          "label": "Room / flat number",
+          "role": "house",
+          "x": 0.5,
+          "y": 0.96,
+          "size": 35,
+          "max_width": 0.5,
+          "max_height": 0.3,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#9c5b35"
+        }
+      ]
+    },
+    "price": 8499,
+    "reference_price": true,
+    "stock": 25,
+    "test_capacity": true,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "permitted-photo-reconstruction",
+    "source_product_id": 9340958572700,
+    "source_handle": "copper-tone-ornamental-laser-cut-nameplate-bothra",
+    "source_collection": "https://kalakrutinameplate.in/collections/laser-cutting",
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "16 × 6 inches",
+        "width": 16,
+        "height": 6,
+        "extra": 0
+      },
+      {
+        "label": "20 × 8 inches",
+        "width": 20,
+        "height": 8,
+        "extra": 5500
+      },
+      {
+        "label": "24 × 10 inches",
+        "width": 24,
+        "height": 10,
+        "extra": 12000
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Royal"
+    ],
+    "finder_colours": [
+      "Copper"
+    ],
+    "finder_keywords": [
+      "laser cutting",
+      "Copper-Tone",
+      "Ornamental",
+      "Laser-Cut",
+      "Nameplate"
+    ],
+    "care": "Clean gently with a soft dry cloth. Avoid abrasive chemicals.",
+    "installation": "Confirm wall fixings and final dimensions with our team before installation.",
+    "design_status": "ready"
+  },
+  {
+    "id": "UM-REFERENCE-20",
+    "name": "Ornate Silver-Tone Laser-Cut Nameplate with House Number",
+    "category": "Laser Cutting",
+    "description": "Personalise this ornate silver-tone laser-cut nameplate with house number with your family name, room number and the additional name or address lines available for this design. Final artwork is approved before production.",
+    "image": "/assets/reference-20-poster.webp",
+    "template": {
+      "image": "/assets/reference-20-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.42,
+      "house_x": 0.5,
+      "house_y": 0.76,
+      "name_size": 80,
+      "number_size": 60,
+      "text_color": "#c9d0d5",
+      "number_color": "#c9d0d5",
+      "font": "serif",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "name_max_width": 0.82,
+      "number_max_width": 0.42,
+      "number_layout": "horizontal",
+      "number_max_height": 0.3,
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.5441717791411043,
+      "text_layers": [
+        {
+          "key": "family",
+          "label": "Family / primary name",
+          "role": "name",
+          "x": 0.5,
+          "y": 0.42,
+          "size": 80,
+          "max_width": 0.82,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#c9d0d5"
+        },
+        {
+          "key": "room",
+          "label": "Room / flat number",
+          "role": "house",
+          "x": 0.5,
+          "y": 0.76,
+          "size": 60,
+          "max_width": 0.42,
+          "max_height": 0.3,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#c9d0d5"
+        }
+      ]
+    },
+    "price": 9499,
+    "reference_price": true,
+    "stock": 25,
+    "test_capacity": true,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "permitted-photo-reconstruction",
+    "source_product_id": 9340964176028,
+    "source_handle": "ornate-silver-laser-cut-nameplate-with-house-number-shaikhs",
+    "source_collection": "https://kalakrutinameplate.in/collections/laser-cutting",
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "18 × 11 inches",
+        "width": 18,
+        "height": 11,
+        "extra": 0
+      },
+      {
+        "label": "24 × 15 inches",
+        "width": 24,
+        "height": 15,
+        "extra": 6000
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Royal"
+    ],
+    "finder_colours": [
+      "Silver"
+    ],
+    "finder_keywords": [
+      "laser cutting",
+      "Ornate",
+      "Silver-Tone",
+      "Laser-Cut",
+      "Nameplate",
+      "with",
+      "House",
+      "Number"
+    ],
+    "care": "Clean gently with a soft dry cloth. Avoid abrasive chemicals.",
+    "installation": "Confirm wall fixings and final dimensions with our team before installation.",
+    "design_status": "ready"
+  },
+  {
+    "id": "UM-REFERENCE-21",
+    "name": "Silver-Tone Script Laser-Cut Nameplate",
+    "category": "Laser Cutting",
+    "description": "Personalise this silver-tone script laser-cut nameplate with your family name, room number and the additional name or address lines available for this design. Final artwork is approved before production.",
+    "image": "/assets/reference-21-poster.webp",
+    "template": {
+      "image": "/assets/reference-21-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.48,
+      "house_x": 0.5,
+      "house_y": 0.85,
+      "name_size": 136,
+      "number_size": 36,
+      "text_color": "#c9d0d5",
+      "number_color": "#c9d0d5",
+      "font": "script",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "name_max_width": 0.83,
+      "number_max_width": 0.5,
+      "number_layout": "horizontal",
+      "number_max_height": 0.3,
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.5153521974714028,
+      "text_layers": [
+        {
+          "key": "family",
+          "label": "Family / primary name",
+          "role": "name",
+          "x": 0.5,
+          "y": 0.48,
+          "size": 136,
+          "max_width": 0.83,
+          "max_lines": 2,
+          "font": "script",
+          "color": "#c9d0d5"
+        },
+        {
+          "key": "room",
+          "label": "Room / flat number",
+          "role": "house",
+          "x": 0.5,
+          "y": 0.85,
+          "size": 36,
+          "max_width": 0.5,
+          "max_height": 0.3,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#c9d0d5"
+        }
+      ]
+    },
+    "price": 8499,
+    "reference_price": true,
+    "stock": 25,
+    "test_capacity": true,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "permitted-photo-reconstruction",
+    "source_product_id": 9340963946652,
+    "source_handle": "dark-blue-and-silver-script-laser-cut-nameplate-sushils",
+    "source_collection": "https://kalakrutinameplate.in/collections/laser-cutting",
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "18 × 12 inches",
+        "width": 18,
+        "height": 12,
+        "extra": 0
+      },
+      {
+        "label": "20 × 16 inches",
+        "width": 20,
+        "height": 16,
+        "extra": 1000
+      },
+      {
+        "label": "24 × 18 inches",
+        "width": 24,
+        "height": 18,
+        "extra": 5000
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Modern"
+    ],
+    "finder_colours": [
+      "Silver"
+    ],
+    "finder_keywords": [
+      "laser cutting",
+      "Silver-Tone",
+      "Script",
+      "Laser-Cut",
+      "Nameplate"
+    ],
+    "care": "Clean gently with a soft dry cloth. Avoid abrasive chemicals.",
+    "installation": "Confirm wall fixings and final dimensions with our team before installation.",
+    "design_status": "ready"
+  },
+  {
+    "id": "UM-REFERENCE-22",
+    "name": "Gold-Tone Ornamental Laser-Cut Nameplate",
+    "category": "Laser Cutting",
+    "description": "Personalise this gold-tone ornamental laser-cut nameplate with your family name, room number and the additional name or address lines available for this design. Final artwork is approved before production.",
+    "image": "/assets/reference-22-poster.webp",
+    "template": {
+      "image": "/assets/reference-22-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.21,
+      "house_x": 0.5,
+      "house_y": 0.96,
+      "name_size": 100,
+      "number_size": 32,
+      "text_color": "#d9b66b",
+      "number_color": "#d9b66b",
+      "font": "serif",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "name_max_width": 0.88,
+      "number_max_width": 0.45,
+      "number_layout": "horizontal",
+      "number_max_height": 0.3,
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.9014161220043573,
+      "text_layers": [
+        {
+          "key": "family",
+          "label": "Family / primary name",
+          "role": "name",
+          "x": 0.5,
+          "y": 0.21,
+          "size": 100,
+          "max_width": 0.88,
+          "max_lines": 2,
+          "font": "serif",
+          "color": "#d9b66b"
+        },
+        {
+          "key": "room",
+          "label": "Room / flat number",
+          "role": "house",
+          "x": 0.5,
+          "y": 0.96,
+          "size": 32,
+          "max_width": 0.45,
+          "max_height": 0.3,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#d9b66b"
+        }
+      ]
+    },
+    "price": 8799,
+    "reference_price": true,
+    "stock": 25,
+    "test_capacity": true,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "permitted-photo-reconstruction",
+    "source_product_id": 9340977545372,
+    "source_handle": "gold-tone-ornamental-laser-cut-nameplate-guruchandra",
+    "source_collection": "https://kalakrutinameplate.in/collections/laser-cutting",
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "16 × 8 inches",
+        "width": 16,
+        "height": 8,
+        "extra": 0
+      },
+      {
+        "label": "20 × 10 inches",
+        "width": 20,
+        "height": 10,
+        "extra": 1200
+      },
+      {
+        "label": "24 × 12 inches",
+        "width": 24,
+        "height": 12,
+        "extra": 4700
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Royal"
+    ],
+    "finder_colours": [
+      "Gold"
+    ],
+    "finder_keywords": [
+      "laser cutting",
+      "Gold-Tone",
+      "Ornamental",
+      "Laser-Cut",
+      "Nameplate"
+    ],
+    "care": "Clean gently with a soft dry cloth. Avoid abrasive chemicals.",
+    "installation": "Confirm wall fixings and final dimensions with our team before installation.",
+    "design_status": "ready"
+  },
+  {
+    "id": "UM-REFERENCE-23",
+    "name": "Gold-Tone Marathi Family Laser-Cut Nameplate",
+    "category": "Laser Cutting",
+    "description": "Personalise this gold-tone marathi family laser-cut nameplate with your family name, room number and the additional name or address lines available for this design. Final artwork is approved before production.",
+    "image": "/assets/reference-23-poster.webp",
+    "template": {
+      "image": "/assets/reference-23-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.26,
+      "house_x": 0.5,
+      "house_y": 0.85,
+      "name_size": 82,
+      "number_size": 40,
+      "text_color": "#171919",
+      "number_color": "#171919",
+      "font": "serif",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "name_max_width": 0.66,
+      "number_max_width": 0.6,
+      "number_layout": "horizontal",
+      "number_max_height": 0.3,
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.5040462427745664,
+      "text_layers": [
+        {
+          "key": "family",
+          "label": "Family / primary name",
+          "role": "name",
+          "x": 0.5,
+          "y": 0.26,
+          "size": 82,
+          "max_width": 0.66,
+          "max_lines": 2,
+          "font": "serif",
+          "color": "#171919"
+        },
+        {
+          "key": "room",
+          "label": "Room / flat number",
+          "role": "house",
+          "x": 0.5,
+          "y": 0.85,
+          "size": 40,
+          "max_width": 0.6,
+          "max_height": 0.3,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#171919"
+        },
+        {
+          "key": "line2",
+          "label": "Name line 2",
+          "role": "extra",
+          "x": 0.5,
+          "y": 0.46,
+          "size": 48,
+          "max_width": 0.66,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#171919",
+          "default": ""
+        },
+        {
+          "key": "line3",
+          "label": "Name line 3",
+          "role": "extra",
+          "x": 0.5,
+          "y": 0.65,
+          "size": 48,
+          "max_width": 0.66,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#171919",
+          "default": ""
+        }
+      ]
+    },
+    "price": 15499,
+    "reference_price": true,
+    "stock": 25,
+    "test_capacity": true,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "permitted-photo-reconstruction",
+    "source_product_id": 9340956901532,
+    "source_handle": "gold-tone-marathi-family-laser-cut-nameplate",
+    "source_collection": "https://kalakrutinameplate.in/collections/laser-cutting",
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "18 × 12 inches",
+        "width": 18,
+        "height": 12,
+        "extra": 0
+      },
+      {
+        "label": "20 × 14 inches",
+        "width": 20,
+        "height": 14,
+        "extra": 3400
+      },
+      {
+        "label": "24 × 16 inches",
+        "width": 24,
+        "height": 16,
+        "extra": 10500
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Royal"
+    ],
+    "finder_colours": [
+      "Gold"
+    ],
+    "finder_keywords": [
+      "laser cutting",
+      "Gold-Tone",
+      "Marathi",
+      "Family",
+      "Laser-Cut",
+      "Nameplate"
+    ],
+    "care": "Clean gently with a soft dry cloth. Avoid abrasive chemicals.",
+    "installation": "Confirm wall fixings and final dimensions with our team before installation.",
+    "design_status": "ready"
+  },
+  {
+    "id": "UM-REFERENCE-24",
+    "name": "Copper-Tone Oval Script Laser-Cut Nameplate",
+    "category": "Laser Cutting",
+    "description": "Personalise this copper-tone oval script laser-cut nameplate with your family name, room number and the additional name or address lines available for this design. Final artwork is approved before production.",
+    "image": "/assets/reference-24-poster.webp",
+    "template": {
+      "image": "/assets/reference-24-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.43,
+      "name_y": 0.37,
+      "house_x": 0.84,
+      "house_y": 0.85,
+      "name_size": 110,
+      "number_size": 45,
+      "text_color": "#171919",
+      "number_color": "#171919",
+      "font": "script",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "name_max_width": 0.72,
+      "number_max_width": 0.27,
+      "number_layout": "horizontal",
+      "number_max_height": 0.3,
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.9638263665594855,
+      "text_layers": [
+        {
+          "key": "family",
+          "label": "Family / primary name",
+          "role": "name",
+          "x": 0.43,
+          "y": 0.37,
+          "size": 110,
+          "max_width": 0.72,
+          "max_lines": 2,
+          "font": "script",
+          "color": "#171919"
+        },
+        {
+          "key": "room",
+          "label": "Room / flat number",
+          "role": "house",
+          "x": 0.84,
+          "y": 0.85,
+          "size": 45,
+          "max_width": 0.27,
+          "max_height": 0.3,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#171919"
+        },
+        {
+          "key": "line2",
+          "label": "Title / address",
+          "role": "extra",
+          "x": 0.43,
+          "y": 0.65,
+          "size": 48,
+          "max_width": 0.72,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#171919",
+          "default": ""
+        }
+      ]
+    },
+    "price": 15499,
+    "reference_price": true,
+    "stock": 25,
+    "test_capacity": true,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "permitted-photo-reconstruction",
+    "source_product_id": 9340954804380,
+    "source_handle": "copper-tone-oval-laser-cut-nameplate-kishor-patil",
+    "source_collection": "https://kalakrutinameplate.in/collections/laser-cutting",
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "13 × 10 inches",
+        "width": 13,
+        "height": 10,
+        "extra": 0
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Modern"
+    ],
+    "finder_colours": [
+      "Copper"
+    ],
+    "finder_keywords": [
+      "laser cutting",
+      "Copper-Tone",
+      "Oval",
+      "Script",
+      "Laser-Cut",
+      "Nameplate"
+    ],
+    "care": "Clean gently with a soft dry cloth. Avoid abrasive chemicals.",
+    "installation": "Confirm wall fixings and final dimensions with our team before installation.",
+    "design_status": "ready"
+  },
+  {
+    "id": "UM-REFERENCE-25",
+    "name": "Gold-Tone Script Woodgrain Nameplate",
+    "category": "Laser Cutting",
+    "description": "Personalise this gold-tone script woodgrain nameplate with your family name, room number and the additional name or address lines available for this design. Final artwork is approved before production.",
+    "image": "/assets/reference-25-poster.webp",
+    "template": {
+      "image": "/assets/reference-25-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.72,
+      "house_x": 0.83,
+      "house_y": 0.18,
+      "name_size": 100,
+      "number_size": 40,
+      "text_color": "#d9b66b",
+      "number_color": "#d9b66b",
+      "font": "script",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "name_max_width": 0.87,
+      "number_max_width": 0.25,
+      "number_layout": "horizontal",
+      "number_max_height": 0.3,
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.44220509780675754,
+      "text_layers": [
+        {
+          "key": "family",
+          "label": "Family / primary name",
+          "role": "name",
+          "x": 0.5,
+          "y": 0.72,
+          "size": 100,
+          "max_width": 0.87,
+          "max_lines": 1,
+          "font": "script",
+          "color": "#d9b66b"
+        },
+        {
+          "key": "room",
+          "label": "Room / flat number",
+          "role": "house",
+          "x": 0.83,
+          "y": 0.18,
+          "size": 40,
+          "max_width": 0.25,
+          "max_height": 0.3,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#d9b66b"
+        },
+        {
+          "key": "line2",
+          "label": "Second name",
+          "role": "extra",
+          "x": 0.5,
+          "y": 0.89,
+          "size": 48,
+          "max_width": 0.87,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#d9b66b",
+          "default": ""
+        }
+      ]
+    },
+    "price": 37999,
+    "reference_price": true,
+    "stock": 25,
+    "test_capacity": true,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "permitted-photo-reconstruction",
+    "source_product_id": 9340954017948,
+    "source_handle": "woodgrain-laser-cut-family-nameplate-roshni-and-vikas-jain",
+    "source_collection": "https://kalakrutinameplate.in/collections/laser-cutting",
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "40 × 16 inches",
+        "width": 40,
+        "height": 16,
+        "extra": 0
+      }
+    ],
+    "materials": [
+      {
+        "label": "Wood",
+        "extra": 0
+      },
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Wood",
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Royal"
+    ],
+    "finder_colours": [
+      "Gold"
+    ],
+    "finder_keywords": [
+      "laser cutting",
+      "Gold-Tone",
+      "Script",
+      "Woodgrain",
+      "Nameplate"
+    ],
+    "care": "Clean gently with a soft dry cloth. Avoid abrasive chemicals.",
+    "installation": "Confirm wall fixings and final dimensions with our team before installation.",
+    "design_status": "ready"
+  },
+  {
+    "id": "UM-REFERENCE-26",
+    "name": "Black Floral Laser-Cut Nameplate with House Number",
+    "category": "Laser Cutting",
+    "description": "Personalise this black floral laser-cut nameplate with house number with your family name, room number and the additional name or address lines available for this design. Final artwork is approved before production.",
+    "image": "/assets/reference-26-poster.webp",
+    "template": {
+      "image": "/assets/reference-26-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.48,
+      "name_y": 0.34,
+      "house_x": 0.69,
+      "house_y": 0.8,
+      "name_size": 100,
+      "number_size": 74,
+      "text_color": "#f5e7c2",
+      "number_color": "#f5e7c2",
+      "font": "serif",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "name_max_width": 0.72,
+      "number_max_width": 0.4,
+      "number_layout": "horizontal",
+      "number_max_height": 0.3,
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.9807692307692307,
+      "text_layers": [
+        {
+          "key": "family",
+          "label": "Family / primary name",
+          "role": "name",
+          "x": 0.48,
+          "y": 0.34,
+          "size": 100,
+          "max_width": 0.72,
+          "max_lines": 2,
+          "font": "serif",
+          "color": "#f5e7c2"
+        },
+        {
+          "key": "room",
+          "label": "Room / flat number",
+          "role": "house",
+          "x": 0.69,
+          "y": 0.8,
+          "size": 74,
+          "max_width": 0.4,
+          "max_height": 0.3,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#f5e7c2"
+        },
+        {
+          "key": "line2",
+          "label": "Second name",
+          "role": "extra",
+          "x": 0.48,
+          "y": 0.54,
+          "size": 48,
+          "max_width": 0.72,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#f5e7c2",
+          "default": ""
+        }
+      ]
+    },
+    "price": 6799,
+    "reference_price": true,
+    "stock": 25,
+    "test_capacity": true,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "permitted-photo-reconstruction",
+    "source_product_id": 9340951593116,
+    "source_handle": "black-floral-laser-cut-nameplate-yashwant-karli",
+    "source_collection": "https://kalakrutinameplate.in/collections/laser-cutting",
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "12 × 12 inches",
+        "width": 12,
+        "height": 12,
+        "extra": 0
+      },
+      {
+        "label": "15 × 15 inches",
+        "width": 15,
+        "height": 15,
+        "extra": 3400
+      },
+      {
+        "label": "18 × 18 inches",
+        "width": 18,
+        "height": 18,
+        "extra": 8000
+      },
+      {
+        "label": "24 × 24 inches",
+        "width": 24,
+        "height": 24,
+        "extra": 14200
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Modern"
+    ],
+    "finder_colours": [
+      "Black"
+    ],
+    "finder_keywords": [
+      "laser cutting",
+      "Black",
+      "Floral",
+      "Laser-Cut",
+      "Nameplate",
+      "with",
+      "House",
+      "Number"
+    ],
+    "care": "Clean gently with a soft dry cloth. Avoid abrasive chemicals.",
+    "installation": "Confirm wall fixings and final dimensions with our team before installation.",
+    "design_status": "ready"
+  },
+  {
+    "id": "UM-REFERENCE-27",
+    "name": "Black Ornamental Laser-Cut Nameplate",
+    "category": "Laser Cutting",
+    "description": "Personalise this black ornamental laser-cut nameplate with your family name, room number and the additional name or address lines available for this design. Final artwork is approved before production.",
+    "image": "/assets/reference-27-poster.webp",
+    "template": {
+      "image": "/assets/reference-27-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.23,
+      "house_x": 0.5,
+      "house_y": 0.96,
+      "name_size": 96,
+      "number_size": 32,
+      "text_color": "#171919",
+      "number_color": "#171919",
+      "font": "serif",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "name_max_width": 0.87,
+      "number_max_width": 0.5,
+      "number_layout": "horizontal",
+      "number_max_height": 0.3,
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.8314917127071824,
+      "text_layers": [
+        {
+          "key": "family",
+          "label": "Family / primary name",
+          "role": "name",
+          "x": 0.5,
+          "y": 0.23,
+          "size": 96,
+          "max_width": 0.87,
+          "max_lines": 2,
+          "font": "serif",
+          "color": "#171919"
+        },
+        {
+          "key": "room",
+          "label": "Room / flat number",
+          "role": "house",
+          "x": 0.5,
+          "y": 0.96,
+          "size": 32,
+          "max_width": 0.5,
+          "max_height": 0.3,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#171919"
+        }
+      ]
+    },
+    "price": 8799,
+    "reference_price": true,
+    "stock": 25,
+    "test_capacity": true,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "permitted-photo-reconstruction",
+    "source_product_id": 9340951494812,
+    "source_handle": "black-ornamental-laser-cut-nameplate-shankar-villa",
+    "source_collection": "https://kalakrutinameplate.in/collections/laser-cutting",
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "16 × 8 inches",
+        "width": 16,
+        "height": 8,
+        "extra": 0
+      },
+      {
+        "label": "20 × 10 inches",
+        "width": 20,
+        "height": 10,
+        "extra": 1200
+      },
+      {
+        "label": "24 × 12 inches",
+        "width": 24,
+        "height": 12,
+        "extra": 4700
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Royal"
+    ],
+    "finder_colours": [
+      "Black"
+    ],
+    "finder_keywords": [
+      "laser cutting",
+      "Black",
+      "Ornamental",
+      "Laser-Cut",
+      "Nameplate"
+    ],
+    "care": "Clean gently with a soft dry cloth. Avoid abrasive chemicals.",
+    "installation": "Confirm wall fixings and final dimensions with our team before installation.",
+    "design_status": "ready"
+  },
+  {
+    "id": "UM-REFERENCE-28",
+    "name": "Ornate Silver-Tone Laser-Cut Nameplate",
+    "category": "Laser Cutting",
+    "description": "Personalise this ornate silver-tone laser-cut nameplate with your family name, room number and the additional name or address lines available for this design. Final artwork is approved before production.",
+    "image": "/assets/reference-28-poster.webp",
+    "template": {
+      "image": "/assets/reference-28-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.49,
+      "house_x": 0.5,
+      "house_y": 0.89,
+      "name_size": 86,
+      "number_size": 30,
+      "text_color": "#c9d0d5",
+      "number_color": "#c9d0d5",
+      "font": "serif",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "name_max_width": 0.72,
+      "number_max_width": 0.55,
+      "number_layout": "horizontal",
+      "number_max_height": 0.3,
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.5353047676523838,
+      "text_layers": [
+        {
+          "key": "family",
+          "label": "Family / primary name",
+          "role": "name",
+          "x": 0.5,
+          "y": 0.49,
+          "size": 86,
+          "max_width": 0.72,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#c9d0d5"
+        },
+        {
+          "key": "room",
+          "label": "Room / flat number",
+          "role": "house",
+          "x": 0.5,
+          "y": 0.89,
+          "size": 30,
+          "max_width": 0.55,
+          "max_height": 0.3,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#c9d0d5"
+        }
+      ]
+    },
+    "price": 12499,
+    "reference_price": true,
+    "stock": 25,
+    "test_capacity": true,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "permitted-photo-reconstruction",
+    "source_product_id": 9340948512924,
+    "source_handle": "ornate-silver-laser-cut-nameplate-sankhalas",
+    "source_collection": "https://kalakrutinameplate.in/collections/laser-cutting",
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "18 × 10 inches",
+        "width": 18,
+        "height": 10,
+        "extra": 0
+      },
+      {
+        "label": "24 × 12 inches",
+        "width": 24,
+        "height": 12,
+        "extra": 7000
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Royal"
+    ],
+    "finder_colours": [
+      "Silver"
+    ],
+    "finder_keywords": [
+      "laser cutting",
+      "Ornate",
+      "Silver-Tone",
+      "Laser-Cut",
+      "Nameplate"
+    ],
+    "care": "Clean gently with a soft dry cloth. Avoid abrasive chemicals.",
+    "installation": "Confirm wall fixings and final dimensions with our team before installation.",
+    "design_status": "ready"
+  },
+  {
+    "id": "UM-REFERENCE-29",
+    "name": "Gold-Tone and Green Ganesha Laser-Cut Nameplate",
+    "category": "Laser Cutting",
+    "description": "Personalise this gold-tone and green ganesha laser-cut nameplate with your family name, room number and the additional name or address lines available for this design. Final artwork is approved before production.",
+    "image": "/assets/reference-29-poster.webp",
+    "template": {
+      "image": "/assets/reference-29-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.51,
+      "house_x": 0.5,
+      "house_y": 0.85,
+      "name_size": 85,
+      "number_size": 36,
+      "text_color": "#171919",
+      "number_color": "#171919",
+      "font": "serif",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "name_max_width": 0.74,
+      "number_max_width": 0.45,
+      "number_layout": "horizontal",
+      "number_max_height": 0.3,
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.9513556618819776,
+      "text_layers": [
+        {
+          "key": "family",
+          "label": "Family / primary name",
+          "role": "name",
+          "x": 0.5,
+          "y": 0.51,
+          "size": 85,
+          "max_width": 0.74,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#171919"
+        },
+        {
+          "key": "room",
+          "label": "Room / flat number",
+          "role": "house",
+          "x": 0.5,
+          "y": 0.85,
+          "size": 36,
+          "max_width": 0.45,
+          "max_height": 0.3,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#171919"
+        },
+        {
+          "key": "line2",
+          "label": "Individual names",
+          "role": "extra",
+          "x": 0.5,
+          "y": 0.69,
+          "size": 48,
+          "max_width": 0.74,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#171919",
+          "default": ""
+        }
+      ]
+    },
+    "price": 9499,
+    "reference_price": true,
+    "stock": 25,
+    "test_capacity": true,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "permitted-photo-reconstruction",
+    "source_product_id": 9340981510300,
+    "source_handle": "gold-and-green-ganesha-laser-cut-nameplate-pathare-mansion",
+    "source_collection": "https://kalakrutinameplate.in/collections/laser-cutting",
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "18 × 16 inches",
+        "width": 18,
+        "height": 16,
+        "extra": 0
+      },
+      {
+        "label": "21 × 19 inches",
+        "width": 21,
+        "height": 19,
+        "extra": 3000
+      },
+      {
+        "label": "24 × 21 inches",
+        "width": 24,
+        "height": 21,
+        "extra": 6000
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Royal"
+    ],
+    "finder_colours": [
+      "Gold"
+    ],
+    "finder_keywords": [
+      "laser cutting",
+      "Gold-Tone",
+      "Green",
+      "Ganesha",
+      "Laser-Cut",
+      "Nameplate"
+    ],
+    "care": "Clean gently with a soft dry cloth. Avoid abrasive chemicals.",
+    "installation": "Confirm wall fixings and final dimensions with our team before installation.",
+    "design_status": "ready"
+  },
+  {
+    "id": "UM-REFERENCE-30",
+    "name": "Silver-Tone Flower-Vine Laser-Cut Nameplate",
+    "category": "Laser Cutting",
+    "description": "Personalise this silver-tone flower-vine laser-cut nameplate with your family name, room number and the additional name or address lines available for this design. Final artwork is approved before production.",
+    "image": "/assets/reference-30-poster.webp",
+    "template": {
+      "image": "/assets/reference-30-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.22,
+      "house_x": 0.5,
+      "house_y": 0.96,
+      "name_size": 110,
+      "number_size": 30,
+      "text_color": "#c9d0d5",
+      "number_color": "#c9d0d5",
+      "font": "script",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "name_max_width": 0.85,
+      "number_max_width": 0.5,
+      "number_layout": "horizontal",
+      "number_max_height": 0.3,
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 0.7509225092250923,
+      "text_layers": [
+        {
+          "key": "family",
+          "label": "Family / primary name",
+          "role": "name",
+          "x": 0.5,
+          "y": 0.22,
+          "size": 110,
+          "max_width": 0.85,
+          "max_lines": 2,
+          "font": "script",
+          "color": "#c9d0d5"
+        },
+        {
+          "key": "room",
+          "label": "Room / flat number",
+          "role": "house",
+          "x": 0.5,
+          "y": 0.96,
+          "size": 30,
+          "max_width": 0.5,
+          "max_height": 0.3,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#c9d0d5"
+        }
+      ]
+    },
+    "price": 4999,
+    "reference_price": true,
+    "stock": 25,
+    "test_capacity": true,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "permitted-photo-reconstruction",
+    "source_product_id": 9340947267740,
+    "source_handle": "silver-flower-vine-laser-cut-nameplate-raghuwanshi",
+    "source_collection": "https://kalakrutinameplate.in/collections/laser-cutting",
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "14 × 5 inches",
+        "width": 14,
+        "height": 5,
+        "extra": 0
+      },
+      {
+        "label": "18 × 7 inches",
+        "width": 18,
+        "height": 7,
+        "extra": 3800
+      },
+      {
+        "label": "24 × 10 inches",
+        "width": 24,
+        "height": 10,
+        "extra": 10500
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Modern"
+    ],
+    "finder_colours": [
+      "Silver"
+    ],
+    "finder_keywords": [
+      "laser cutting",
+      "Silver-Tone",
+      "Flower-Vine",
+      "Laser-Cut",
+      "Nameplate"
+    ],
+    "care": "Clean gently with a soft dry cloth. Avoid abrasive chemicals.",
+    "installation": "Confirm wall fixings and final dimensions with our team before installation.",
+    "design_status": "ready"
+  },
+  {
+    "id": "UM-REFERENCE-31",
+    "name": "Brushed Gold Round LED Nameplate",
+    "category": "Laser Cutting",
+    "description": "Personalise this brushed gold round led nameplate with your family name, room number and the additional name or address lines available for this design. Final artwork is approved before production.",
+    "image": "/assets/reference-31-poster.webp",
+    "template": {
+      "image": "/assets/reference-31-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.26,
+      "house_x": 0.5,
+      "house_y": 0.83,
+      "name_size": 86,
+      "number_size": 55,
+      "text_color": "#f5e7c2",
+      "number_color": "#f5e7c2",
+      "font": "serif",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "name_max_width": 0.78,
+      "number_max_width": 0.55,
+      "number_layout": "horizontal",
+      "number_max_height": 0.3,
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 1.0008123476848092,
+      "text_layers": [
+        {
+          "key": "family",
+          "label": "Family / primary name",
+          "role": "name",
+          "x": 0.5,
+          "y": 0.26,
+          "size": 86,
+          "max_width": 0.78,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#f5e7c2"
+        },
+        {
+          "key": "room",
+          "label": "Room / flat number",
+          "role": "house",
+          "x": 0.5,
+          "y": 0.83,
+          "size": 55,
+          "max_width": 0.55,
+          "max_height": 0.3,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#f5e7c2"
+        },
+        {
+          "key": "line2",
+          "label": "Second name",
+          "role": "extra",
+          "x": 0.5,
+          "y": 0.57,
+          "size": 48,
+          "max_width": 0.78,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#f5e7c2",
+          "default": ""
+        }
+      ]
+    },
+    "price": 9499,
+    "reference_price": true,
+    "stock": 25,
+    "test_capacity": true,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "permitted-photo-reconstruction",
+    "source_product_id": 9360071819420,
+    "source_handle": "brushed-gold-round-led-nameplate-madkar",
+    "source_collection": "https://kalakrutinameplate.in/collections/laser-cutting",
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "16 × 16 inches",
+        "width": 16,
+        "height": 16,
+        "extra": 0
+      },
+      {
+        "label": "18 × 18 inches",
+        "width": 18,
+        "height": 18,
+        "extra": 2000
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "LED finish",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Royal"
+    ],
+    "finder_colours": [
+      "Gold"
+    ],
+    "finder_keywords": [
+      "laser cutting",
+      "Brushed",
+      "Gold",
+      "Round",
+      "Nameplate"
+    ],
+    "care": "Clean gently with a soft dry cloth. Avoid abrasive chemicals.",
+    "installation": "Confirm wall fixings and final dimensions with our team before installation.",
+    "design_status": "ready"
+  },
+  {
+    "id": "UM-REFERENCE-32",
+    "name": "Round Brown Stone Nameplate with Mirror-Gloss Pure Brass Letters",
+    "category": "Laser Cutting",
+    "description": "Personalise this round brown stone nameplate with mirror-gloss pure brass letters with your family name, room number and the additional name or address lines available for this design. Final artwork is approved before production.",
+    "image": "/assets/reference-32-poster.webp",
+    "template": {
+      "image": "/assets/reference-32-template.webp",
+      "blank_confirmed": true,
+      "name_x": 0.5,
+      "name_y": 0.45,
+      "house_x": 0.6,
+      "house_y": 0.18,
+      "name_size": 105,
+      "number_size": 42,
+      "text_color": "#d9b66b",
+      "number_color": "#d9b66b",
+      "font": "serif",
+      "number_font": "serif",
+      "letter_finish": "metallic",
+      "name_max_width": 0.8,
+      "number_max_width": 0.5,
+      "number_layout": "horizontal",
+      "number_max_height": 0.3,
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "aspect_ratio": 1.0016260162601627,
+      "text_layers": [
+        {
+          "key": "family",
+          "label": "Family / primary name",
+          "role": "name",
+          "x": 0.5,
+          "y": 0.45,
+          "size": 105,
+          "max_width": 0.8,
+          "max_lines": 2,
+          "font": "serif",
+          "color": "#d9b66b"
+        },
+        {
+          "key": "room",
+          "label": "Room / flat number",
+          "role": "house",
+          "x": 0.6,
+          "y": 0.18,
+          "size": 42,
+          "max_width": 0.5,
+          "max_height": 0.3,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#d9b66b"
+        },
+        {
+          "key": "line2",
+          "label": "Second name",
+          "role": "extra",
+          "x": 0.5,
+          "y": 0.69,
+          "size": 48,
+          "max_width": 0.8,
+          "max_lines": 1,
+          "font": "serif",
+          "color": "#d9b66b",
+          "default": ""
+        }
+      ]
+    },
+    "price": 18499,
+    "reference_price": true,
+    "stock": 25,
+    "test_capacity": true,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "permitted-photo-reconstruction",
+    "source_product_id": 9349335482524,
+    "source_handle": "round-brown-stone-nameplate-with-mirror-gloss-pure-brass-letters-samruddhi-rakesh",
+    "source_collection": "https://kalakrutinameplate.in/collections/laser-cutting",
+    "colors": [
+      "As shown"
+    ],
+    "sizes": [
+      {
+        "label": "18 × 18 inches",
+        "width": 18,
+        "height": 18,
+        "extra": 0
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "As illustrated",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Modern"
+    ],
+    "finder_colours": [
+      "Gold"
+    ],
+    "finder_keywords": [
+      "laser cutting",
+      "Round",
+      "Brown",
+      "Stone",
+      "Nameplate",
+      "with",
+      "Mirror-Gloss",
+      "Pure",
+      "Brass",
+      "Letters"
+    ],
+    "care": "Clean gently with a soft dry cloth. Avoid abrasive chemicals.",
+    "installation": "Confirm wall fixings and final dimensions with our team before installation.",
+    "design_status": "ready"
+  }
+]
