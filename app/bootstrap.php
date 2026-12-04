@@ -11,7 +11,7 @@ session_start();
 header('X-Content-Type-Options: nosniff');
 header('Referrer-Policy: same-origin');
 header('X-Frame-Options: SAMEORIGIN');
-header("Content-Security-Policy: default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; font-src 'self' data: blob:; frame-ancestors 'self'; base-uri 'self'");
+header("Content-Security-Policy: default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; font-src 'self' data: blob:; media-src 'self' blob:; frame-ancestors 'self'; base-uri 'self'");
 function db(): PDO {
  static $db;
  if ($db) return $db;
@@ -38,6 +38,10 @@ function db(): PDO {
  CREATE TABLE IF NOT EXISTS requests (id TEXT PRIMARY KEY, user_id INTEGER NOT NULL, order_id TEXT, type TEXT, status TEXT, data TEXT, created TEXT DEFAULT CURRENT_TIMESTAMP);
  CREATE TABLE IF NOT EXISTS media (id TEXT PRIMARY KEY, original_id TEXT NOT NULL, owner INTEGER NOT NULL, data TEXT NOT NULL);
  CREATE TABLE IF NOT EXISTS checkout_keys (key TEXT PRIMARY KEY, user_id INTEGER, hash TEXT, data TEXT);
+ CREATE TABLE IF NOT EXISTS studio_media (id TEXT PRIMARY KEY,kind TEXT NOT NULL,mime TEXT NOT NULL,data BLOB,size INTEGER NOT NULL);
+ CREATE TABLE IF NOT EXISTS music_tracks (id TEXT PRIMARY KEY,data TEXT NOT NULL,active INTEGER DEFAULT 1);
+ CREATE TABLE IF NOT EXISTS reel_config (product_id TEXT PRIMARY KEY,data TEXT NOT NULL);
+ CREATE TABLE IF NOT EXISTS admin_work_actions (id TEXT PRIMARY KEY,actor INTEGER NOT NULL,kind TEXT NOT NULL,data TEXT NOT NULL,created INTEGER NOT NULL,applied INTEGER DEFAULT 0,undone INTEGER DEFAULT 0);
  CREATE TABLE IF NOT EXISTS shared_designs (id TEXT PRIMARY KEY,product_id TEXT NOT NULL,data TEXT NOT NULL,expires INTEGER NOT NULL);
  CREATE TABLE IF NOT EXISTS font_library (id TEXT PRIMARY KEY,data TEXT NOT NULL,active INTEGER DEFAULT 1);
  CREATE TABLE IF NOT EXISTS font_files (id TEXT PRIMARY KEY,mime TEXT NOT NULL,data BLOB NOT NULL);

@@ -1,0 +1,24 @@
+Unique Mirror original starter music
+
+Tracks: Warm Arrival, Golden Light, Quiet Orbit, Soft Bloom, Evening Welcome
+Files: music-01.wav through music-05.wav
+Generator: scripts/generate-starter-music.py
+
+These five original procedural instrumental compositions and their generated
+recordings are dedicated to the public domain under CC0 1.0 Universal:
+https://creativecommons.org/publicdomain/zero/1.0/
+
+You may use, copy, modify, distribute and play these five starter tracks,
+including commercially, without attribution or royalty payments.
+
+The tracks were created using mathematical synthesis and deterministic random
+seeds. No existing recordings, audio samples, sample packs or third-party
+melodies were used.
+
+This dedication applies only to the five named starter tracks and their
+recordings. It does not grant rights to music uploaded by administrators or to
+any other third-party music. Uploaders must independently hold the required
+rights for every uploaded recording and composition.
+
+The material is supplied without warranty. Full CC0 legal text is available at
+the URL above.

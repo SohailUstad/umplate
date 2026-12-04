@@ -4,6 +4,8 @@ require_once __DIR__.'/finder.php';
 require __DIR__.'/design-system.php';
 require __DIR__.'/presentation.php';
 require __DIR__.'/experience.php';
+require __DIR__.'/studio-tools.php';
+require __DIR__.'/admin-work.php';
 if($action==='finder'){if(empty(settings()['chat_finder_enabled']))fail('The product finder is currently switched off.',403);if($method!=='POST')fail('Use a search request.',405);limit('finder',120);respond(finder_search(body()));}
 if($action==='verify'){
  $d=body();$q=db()->prepare('SELECT user_id FROM verification WHERE token=? AND expires>?');$q->execute([hash('sha256',required($d,'token')),time()]);$id=$q->fetchColumn();if(!$id)fail('Verification link is invalid or expired.');$p=profile((int)$id);$p['verified']=true;save_profile((int)$id,$p);db()->prepare('DELETE FROM verification WHERE user_id=?')->execute([$id]);respond(['ok'=>true]);

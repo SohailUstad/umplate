@@ -1,0 +1,57 @@
+[
+  {
+    "id": "music_starter_01",
+    "name": "Warm Arrival",
+    "url": "/assets/music-01.wav",
+    "duration": 13.333,
+    "builtin": true,
+    "active": true,
+    "licensed": true,
+    "license": "CC0-1.0",
+    "origin": "original-procedural-composition"
+  },
+  {
+    "id": "music_starter_02",
+    "name": "Golden Light",
+    "url": "/assets/music-02.wav",
+    "duration": 12.632,
+    "builtin": true,
+    "active": true,
+    "licensed": true,
+    "license": "CC0-1.0",
+    "origin": "original-procedural-composition"
+  },
+  {
+    "id": "music_starter_03",
+    "name": "Quiet Orbit",
+    "url": "/assets/music-03.wav",
+    "duration": 15.0,
+    "builtin": true,
+    "active": true,
+    "licensed": true,
+    "license": "CC0-1.0",
+    "origin": "original-procedural-composition"
+  },
+  {
+    "id": "music_starter_04",
+    "name": "Soft Bloom",
+    "url": "/assets/music-04.wav",
+    "duration": 12.0,
+    "builtin": true,
+    "active": true,
+    "licensed": true,
+    "license": "CC0-1.0",
+    "origin": "original-procedural-composition"
+  },
+  {
+    "id": "music_starter_05",
+    "name": "Evening Welcome",
+    "url": "/assets/music-05.wav",
+    "duration": 16.0,
+    "builtin": true,
+    "active": true,
+    "licensed": true,
+    "license": "CC0-1.0",
+    "origin": "original-procedural-composition"
+  }
+]
