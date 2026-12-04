@@ -1,0 +1,386 @@
+[
+  {
+    "id": "UM-METAL-KHURANA",
+    "name": "Signature Cutout Steel",
+    "category": "Laser Cutting",
+    "description": "A flowing personalised name on a slim metal rail, with your flat number below the right edge. Choose Black or Gold and preview your own details.",
+    "price": 3099,
+    "stock": 25,
+    "temporary_price": true,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "source": "user-linked-reference-reconstruction",
+    "image": "/assets/khurana-black-poster.webp",
+    "template": {
+      "layout_version": 2,
+      "image": "/assets/khurana-black-template.webp",
+      "blank_confirmed": true,
+      "aspect_ratio": 0.3333333333333333,
+      "allowed_fonts": [
+        "script",
+        "serif",
+        "sans",
+        "rounded"
+      ],
+      "font": "script",
+      "number_font": "sans",
+      "name_size": 160,
+      "number_size": 70,
+      "text_color": "#171919",
+      "number_color": "#171919",
+      "letter_finish": "raised",
+      "text_layers": [
+        {
+          "key": "family",
+          "role": "name",
+          "label": "Family / home name",
+          "bounds": {
+            "x": 0.025,
+            "y": 0.205,
+            "width": 0.8,
+            "height": 0.64
+          },
+          "x": 0.425,
+          "y": 0.525,
+          "size": 160,
+          "min_size": 16,
+          "max_size": 180,
+          "max_chars": 28,
+          "max_lines": 1,
+          "font": "script",
+          "color": "#171919",
+          "default": "",
+          "required": true,
+          "permissions": {
+            "font": true,
+            "color": true,
+            "size": true,
+            "position": false,
+            "spacing": false
+          },
+          "allowed_fonts": [
+            "script",
+            "serif",
+            "sans",
+            "rounded"
+          ],
+          "align": "center",
+          "letter_spacing": 0,
+          "line_spacing": 1.2
+        },
+        {
+          "key": "room",
+          "role": "house",
+          "label": "Flat / room number",
+          "bounds": {
+            "x": 0.745,
+            "y": 0.605,
+            "width": 0.235,
+            "height": 0.3
+          },
+          "x": 0.8625,
+          "y": 0.755,
+          "size": 70,
+          "min_size": 16,
+          "max_size": 100,
+          "max_chars": 8,
+          "max_lines": 1,
+          "font": "sans",
+          "color": "#171919",
+          "default": "",
+          "required": false,
+          "permissions": {
+            "font": true,
+            "color": true,
+            "size": true,
+            "position": false,
+            "spacing": false
+          },
+          "allowed_fonts": [
+            "script",
+            "serif",
+            "sans",
+            "rounded"
+          ],
+          "align": "center",
+          "letter_spacing": 0,
+          "line_spacing": 1.2
+        }
+      ],
+      "default_name": "Unique Mirror",
+      "default_house": "00",
+      "empty_behavior": "fixed"
+    },
+    "presentation_wall": {
+      "image": "/assets/wall-entrance-03.webp",
+      "x": 0.5,
+      "y": 0.46,
+      "scale": 0.78
+    },
+    "colors": [
+      "Black",
+      "Gold"
+    ],
+    "image_variants": [
+      {
+        "id": "black",
+        "label": "Black",
+        "color": "#171919",
+        "extra": 0,
+        "image": "/assets/khurana-black-poster.webp",
+        "template": {
+          "layout_version": 2,
+          "image": "/assets/khurana-black-template.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 0.3333333333333333,
+          "allowed_fonts": [
+            "script",
+            "serif",
+            "sans",
+            "rounded"
+          ],
+          "font": "script",
+          "number_font": "sans",
+          "name_size": 160,
+          "number_size": 70,
+          "text_color": "#171919",
+          "number_color": "#171919",
+          "letter_finish": "raised",
+          "text_layers": [
+            {
+              "key": "family",
+              "role": "name",
+              "label": "Family / home name",
+              "bounds": {
+                "x": 0.025,
+                "y": 0.205,
+                "width": 0.8,
+                "height": 0.64
+              },
+              "x": 0.425,
+              "y": 0.525,
+              "size": 160,
+              "min_size": 16,
+              "max_size": 180,
+              "max_chars": 28,
+              "max_lines": 1,
+              "font": "script",
+              "color": "#171919",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "script",
+                "serif",
+                "sans",
+                "rounded"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            },
+            {
+              "key": "room",
+              "role": "house",
+              "label": "Flat / room number",
+              "bounds": {
+                "x": 0.745,
+                "y": 0.605,
+                "width": 0.235,
+                "height": 0.3
+              },
+              "x": 0.8625,
+              "y": 0.755,
+              "size": 70,
+              "min_size": 16,
+              "max_size": 100,
+              "max_chars": 8,
+              "max_lines": 1,
+              "font": "sans",
+              "color": "#171919",
+              "default": "",
+              "required": false,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "script",
+                "serif",
+                "sans",
+                "rounded"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "Unique Mirror",
+          "default_house": "00",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "gold",
+        "label": "Gold",
+        "color": "#c9a354",
+        "extra": 500,
+        "image": "/assets/khurana-gold-poster.webp",
+        "template": {
+          "layout_version": 2,
+          "image": "/assets/khurana-gold-template.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 0.3333333333333333,
+          "allowed_fonts": [
+            "script",
+            "serif",
+            "sans",
+            "rounded"
+          ],
+          "font": "script",
+          "number_font": "sans",
+          "name_size": 160,
+          "number_size": 70,
+          "text_color": "#c9a354",
+          "number_color": "#c9a354",
+          "letter_finish": "raised",
+          "text_layers": [
+            {
+              "key": "family",
+              "role": "name",
+              "label": "Family / home name",
+              "bounds": {
+                "x": 0.025,
+                "y": 0.205,
+                "width": 0.8,
+                "height": 0.64
+              },
+              "x": 0.425,
+              "y": 0.525,
+              "size": 160,
+              "min_size": 16,
+              "max_size": 180,
+              "max_chars": 28,
+              "max_lines": 1,
+              "font": "script",
+              "color": "#c9a354",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "script",
+                "serif",
+                "sans",
+                "rounded"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            },
+            {
+              "key": "room",
+              "role": "house",
+              "label": "Flat / room number",
+              "bounds": {
+                "x": 0.745,
+                "y": 0.605,
+                "width": 0.235,
+                "height": 0.3
+              },
+              "x": 0.8625,
+              "y": 0.755,
+              "size": 70,
+              "min_size": 16,
+              "max_size": 100,
+              "max_chars": 8,
+              "max_lines": 1,
+              "font": "sans",
+              "color": "#c9a354",
+              "default": "",
+              "required": false,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "script",
+                "serif",
+                "sans",
+                "rounded"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "Unique Mirror",
+          "default_house": "00",
+          "empty_behavior": "fixed"
+        }
+      }
+    ],
+    "sizes": [
+      {
+        "label": "18 × 5 inches",
+        "width": 18,
+        "height": 5,
+        "extra": 0
+      }
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "Powder coated",
+        "extra": 0
+      }
+    ],
+    "finder_styles": [
+      "Modern",
+      "Elegant",
+      "Minimal"
+    ],
+    "finder_colours": [
+      "Black",
+      "Gold"
+    ],
+    "finder_keywords": [
+      "khurana",
+      "cutout",
+      "steel",
+      "signature",
+      "rail",
+      "script"
+    ],
+    "low_stock_threshold": 3,
+    "care": "Wipe gently with a soft dry cloth. Avoid abrasives.",
+    "installation": "Confirm the final dimensions and suitable mounting hardware with our team before manufacture.",
+    "design_status": "ready"
+  }
+]
