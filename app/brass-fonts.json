@@ -1,0 +1,26 @@
+[
+  {
+    "id": "font_7e6a1000000000000001",
+    "name": "Regal Decorative",
+    "url": "/assets/regal-decorative.ttf",
+    "format": "ttf",
+    "licensed": true,
+    "active": true
+  },
+  {
+    "id": "font_7e6a1000000000000002",
+    "name": "Komoda Condensed",
+    "url": "/assets/komoda-condensed.ttf",
+    "format": "ttf",
+    "licensed": true,
+    "active": true
+  },
+  {
+    "id": "font_7e6a1000000000000003",
+    "name": "French Decorative",
+    "url": "/assets/french-decorative.ttf",
+    "format": "ttf",
+    "licensed": true,
+    "active": true
+  }
+]

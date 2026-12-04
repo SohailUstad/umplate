@@ -1,0 +1,3435 @@
+[
+  {
+    "id": "UM-BRASS-REGAL",
+    "name": "Regal Golden Monogram",
+    "price": 999,
+    "stock": 25,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "temporary_price": true,
+    "category": "Brass & Monograms",
+    "source": "user-linked-reference-reconstruction",
+    "colors": [
+      "Gold"
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "Brass gold",
+        "extra": 0
+      }
+    ],
+    "finder_colours": [
+      "Gold"
+    ],
+    "finder_styles": [
+      "Classic",
+      "Elegant",
+      "Royal"
+    ],
+    "finder_keywords": [
+      "brass",
+      "gold",
+      "monogram",
+      "regal",
+      "initial",
+      "ornate"
+    ],
+    "low_stock_threshold": 3,
+    "care": "Clean with a soft dry cloth. Avoid harsh cleaning products.",
+    "installation": "Confirm final artwork, dimensions and mounting method with our team before manufacture.",
+    "presentation_wall": {
+      "image": "/assets/wall-entrance-07.webp",
+      "x": 0.5,
+      "y": 0.46,
+      "scale": 0.65
+    },
+    "monogram_alphabet": true,
+    "description": "Choose an A–Z decorative gold initial and personalise the central name ribbon. Font and lettering size remain editable.",
+    "sizes": [
+      {
+        "label": "12 × 12 inches",
+        "width": 12,
+        "height": 12,
+        "extra": 0
+      }
+    ],
+    "image_variants": [
+      {
+        "id": "A",
+        "label": "A",
+        "color": "#cda956",
+        "extra": 0,
+        "template": {
+          "layout_version": 2,
+          "image": "/assets/regal-initial-a.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 1,
+          "allowed_fonts": [
+            "font_7e6a1000000000000001",
+            "serif",
+            "script",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000001",
+          "name_size": 80,
+          "text_color": "#202019",
+          "letter_finish": "flat",
+          "text_layers": [
+            {
+              "key": "family",
+              "role": "name",
+              "label": "Name on ribbon",
+              "bounds": {
+                "x": 0.085,
+                "y": 0.47,
+                "width": 0.83,
+                "height": 0.14
+              },
+              "x": 0.5,
+              "y": 0.54,
+              "size": 80,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 25,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000001",
+              "color": "#202019",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000001",
+                "serif",
+                "script",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "Unique Mirror",
+          "default_house": "",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "B",
+        "label": "B",
+        "color": "#cda956",
+        "extra": 0,
+        "template": {
+          "layout_version": 2,
+          "image": "/assets/regal-initial-b.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 1,
+          "allowed_fonts": [
+            "font_7e6a1000000000000001",
+            "serif",
+            "script",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000001",
+          "name_size": 80,
+          "text_color": "#202019",
+          "letter_finish": "flat",
+          "text_layers": [
+            {
+              "key": "family",
+              "role": "name",
+              "label": "Name on ribbon",
+              "bounds": {
+                "x": 0.085,
+                "y": 0.47,
+                "width": 0.83,
+                "height": 0.14
+              },
+              "x": 0.5,
+              "y": 0.54,
+              "size": 80,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 25,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000001",
+              "color": "#202019",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000001",
+                "serif",
+                "script",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "Unique Mirror",
+          "default_house": "",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "C",
+        "label": "C",
+        "color": "#cda956",
+        "extra": 0,
+        "template": {
+          "layout_version": 2,
+          "image": "/assets/regal-initial-c.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 1,
+          "allowed_fonts": [
+            "font_7e6a1000000000000001",
+            "serif",
+            "script",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000001",
+          "name_size": 80,
+          "text_color": "#202019",
+          "letter_finish": "flat",
+          "text_layers": [
+            {
+              "key": "family",
+              "role": "name",
+              "label": "Name on ribbon",
+              "bounds": {
+                "x": 0.085,
+                "y": 0.47,
+                "width": 0.83,
+                "height": 0.14
+              },
+              "x": 0.5,
+              "y": 0.54,
+              "size": 80,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 25,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000001",
+              "color": "#202019",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000001",
+                "serif",
+                "script",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "Unique Mirror",
+          "default_house": "",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "D",
+        "label": "D",
+        "color": "#cda956",
+        "extra": 0,
+        "template": {
+          "layout_version": 2,
+          "image": "/assets/regal-initial-d.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 1,
+          "allowed_fonts": [
+            "font_7e6a1000000000000001",
+            "serif",
+            "script",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000001",
+          "name_size": 80,
+          "text_color": "#202019",
+          "letter_finish": "flat",
+          "text_layers": [
+            {
+              "key": "family",
+              "role": "name",
+              "label": "Name on ribbon",
+              "bounds": {
+                "x": 0.085,
+                "y": 0.47,
+                "width": 0.83,
+                "height": 0.14
+              },
+              "x": 0.5,
+              "y": 0.54,
+              "size": 80,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 25,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000001",
+              "color": "#202019",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000001",
+                "serif",
+                "script",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "Unique Mirror",
+          "default_house": "",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "E",
+        "label": "E",
+        "color": "#cda956",
+        "extra": 0,
+        "template": {
+          "layout_version": 2,
+          "image": "/assets/regal-initial-e.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 1,
+          "allowed_fonts": [
+            "font_7e6a1000000000000001",
+            "serif",
+            "script",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000001",
+          "name_size": 80,
+          "text_color": "#202019",
+          "letter_finish": "flat",
+          "text_layers": [
+            {
+              "key": "family",
+              "role": "name",
+              "label": "Name on ribbon",
+              "bounds": {
+                "x": 0.085,
+                "y": 0.47,
+                "width": 0.83,
+                "height": 0.14
+              },
+              "x": 0.5,
+              "y": 0.54,
+              "size": 80,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 25,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000001",
+              "color": "#202019",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000001",
+                "serif",
+                "script",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "Unique Mirror",
+          "default_house": "",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "F",
+        "label": "F",
+        "color": "#cda956",
+        "extra": 0,
+        "template": {
+          "layout_version": 2,
+          "image": "/assets/regal-initial-f.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 1,
+          "allowed_fonts": [
+            "font_7e6a1000000000000001",
+            "serif",
+            "script",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000001",
+          "name_size": 80,
+          "text_color": "#202019",
+          "letter_finish": "flat",
+          "text_layers": [
+            {
+              "key": "family",
+              "role": "name",
+              "label": "Name on ribbon",
+              "bounds": {
+                "x": 0.085,
+                "y": 0.47,
+                "width": 0.83,
+                "height": 0.14
+              },
+              "x": 0.5,
+              "y": 0.54,
+              "size": 80,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 25,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000001",
+              "color": "#202019",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000001",
+                "serif",
+                "script",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "Unique Mirror",
+          "default_house": "",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "G",
+        "label": "G",
+        "color": "#cda956",
+        "extra": 0,
+        "template": {
+          "layout_version": 2,
+          "image": "/assets/regal-initial-g.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 1,
+          "allowed_fonts": [
+            "font_7e6a1000000000000001",
+            "serif",
+            "script",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000001",
+          "name_size": 80,
+          "text_color": "#202019",
+          "letter_finish": "flat",
+          "text_layers": [
+            {
+              "key": "family",
+              "role": "name",
+              "label": "Name on ribbon",
+              "bounds": {
+                "x": 0.085,
+                "y": 0.47,
+                "width": 0.83,
+                "height": 0.14
+              },
+              "x": 0.5,
+              "y": 0.54,
+              "size": 80,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 25,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000001",
+              "color": "#202019",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000001",
+                "serif",
+                "script",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "Unique Mirror",
+          "default_house": "",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "H",
+        "label": "H",
+        "color": "#cda956",
+        "extra": 0,
+        "template": {
+          "layout_version": 2,
+          "image": "/assets/regal-initial-h.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 1,
+          "allowed_fonts": [
+            "font_7e6a1000000000000001",
+            "serif",
+            "script",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000001",
+          "name_size": 80,
+          "text_color": "#202019",
+          "letter_finish": "flat",
+          "text_layers": [
+            {
+              "key": "family",
+              "role": "name",
+              "label": "Name on ribbon",
+              "bounds": {
+                "x": 0.085,
+                "y": 0.47,
+                "width": 0.83,
+                "height": 0.14
+              },
+              "x": 0.5,
+              "y": 0.54,
+              "size": 80,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 25,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000001",
+              "color": "#202019",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000001",
+                "serif",
+                "script",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "Unique Mirror",
+          "default_house": "",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "I",
+        "label": "I",
+        "color": "#cda956",
+        "extra": 0,
+        "template": {
+          "layout_version": 2,
+          "image": "/assets/regal-initial-i.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 1,
+          "allowed_fonts": [
+            "font_7e6a1000000000000001",
+            "serif",
+            "script",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000001",
+          "name_size": 80,
+          "text_color": "#202019",
+          "letter_finish": "flat",
+          "text_layers": [
+            {
+              "key": "family",
+              "role": "name",
+              "label": "Name on ribbon",
+              "bounds": {
+                "x": 0.085,
+                "y": 0.47,
+                "width": 0.83,
+                "height": 0.14
+              },
+              "x": 0.5,
+              "y": 0.54,
+              "size": 80,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 25,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000001",
+              "color": "#202019",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000001",
+                "serif",
+                "script",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "Unique Mirror",
+          "default_house": "",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "J",
+        "label": "J",
+        "color": "#cda956",
+        "extra": 0,
+        "template": {
+          "layout_version": 2,
+          "image": "/assets/regal-initial-j.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 1,
+          "allowed_fonts": [
+            "font_7e6a1000000000000001",
+            "serif",
+            "script",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000001",
+          "name_size": 80,
+          "text_color": "#202019",
+          "letter_finish": "flat",
+          "text_layers": [
+            {
+              "key": "family",
+              "role": "name",
+              "label": "Name on ribbon",
+              "bounds": {
+                "x": 0.085,
+                "y": 0.47,
+                "width": 0.83,
+                "height": 0.14
+              },
+              "x": 0.5,
+              "y": 0.54,
+              "size": 80,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 25,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000001",
+              "color": "#202019",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000001",
+                "serif",
+                "script",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "Unique Mirror",
+          "default_house": "",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "K",
+        "label": "K",
+        "color": "#cda956",
+        "extra": 0,
+        "template": {
+          "layout_version": 2,
+          "image": "/assets/regal-initial-k.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 1,
+          "allowed_fonts": [
+            "font_7e6a1000000000000001",
+            "serif",
+            "script",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000001",
+          "name_size": 80,
+          "text_color": "#202019",
+          "letter_finish": "flat",
+          "text_layers": [
+            {
+              "key": "family",
+              "role": "name",
+              "label": "Name on ribbon",
+              "bounds": {
+                "x": 0.085,
+                "y": 0.47,
+                "width": 0.83,
+                "height": 0.14
+              },
+              "x": 0.5,
+              "y": 0.54,
+              "size": 80,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 25,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000001",
+              "color": "#202019",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000001",
+                "serif",
+                "script",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "Unique Mirror",
+          "default_house": "",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "L",
+        "label": "L",
+        "color": "#cda956",
+        "extra": 0,
+        "template": {
+          "layout_version": 2,
+          "image": "/assets/regal-initial-l.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 1,
+          "allowed_fonts": [
+            "font_7e6a1000000000000001",
+            "serif",
+            "script",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000001",
+          "name_size": 80,
+          "text_color": "#202019",
+          "letter_finish": "flat",
+          "text_layers": [
+            {
+              "key": "family",
+              "role": "name",
+              "label": "Name on ribbon",
+              "bounds": {
+                "x": 0.085,
+                "y": 0.47,
+                "width": 0.83,
+                "height": 0.14
+              },
+              "x": 0.5,
+              "y": 0.54,
+              "size": 80,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 25,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000001",
+              "color": "#202019",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000001",
+                "serif",
+                "script",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "Unique Mirror",
+          "default_house": "",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "M",
+        "label": "M",
+        "color": "#cda956",
+        "extra": 0,
+        "template": {
+          "layout_version": 2,
+          "image": "/assets/regal-initial-m.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 1,
+          "allowed_fonts": [
+            "font_7e6a1000000000000001",
+            "serif",
+            "script",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000001",
+          "name_size": 80,
+          "text_color": "#202019",
+          "letter_finish": "flat",
+          "text_layers": [
+            {
+              "key": "family",
+              "role": "name",
+              "label": "Name on ribbon",
+              "bounds": {
+                "x": 0.085,
+                "y": 0.47,
+                "width": 0.83,
+                "height": 0.14
+              },
+              "x": 0.5,
+              "y": 0.54,
+              "size": 80,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 25,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000001",
+              "color": "#202019",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000001",
+                "serif",
+                "script",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "Unique Mirror",
+          "default_house": "",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "N",
+        "label": "N",
+        "color": "#cda956",
+        "extra": 0,
+        "template": {
+          "layout_version": 2,
+          "image": "/assets/regal-initial-n.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 1,
+          "allowed_fonts": [
+            "font_7e6a1000000000000001",
+            "serif",
+            "script",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000001",
+          "name_size": 80,
+          "text_color": "#202019",
+          "letter_finish": "flat",
+          "text_layers": [
+            {
+              "key": "family",
+              "role": "name",
+              "label": "Name on ribbon",
+              "bounds": {
+                "x": 0.085,
+                "y": 0.47,
+                "width": 0.83,
+                "height": 0.14
+              },
+              "x": 0.5,
+              "y": 0.54,
+              "size": 80,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 25,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000001",
+              "color": "#202019",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000001",
+                "serif",
+                "script",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "Unique Mirror",
+          "default_house": "",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "O",
+        "label": "O",
+        "color": "#cda956",
+        "extra": 0,
+        "template": {
+          "layout_version": 2,
+          "image": "/assets/regal-initial-o.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 1,
+          "allowed_fonts": [
+            "font_7e6a1000000000000001",
+            "serif",
+            "script",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000001",
+          "name_size": 80,
+          "text_color": "#202019",
+          "letter_finish": "flat",
+          "text_layers": [
+            {
+              "key": "family",
+              "role": "name",
+              "label": "Name on ribbon",
+              "bounds": {
+                "x": 0.085,
+                "y": 0.47,
+                "width": 0.83,
+                "height": 0.14
+              },
+              "x": 0.5,
+              "y": 0.54,
+              "size": 80,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 25,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000001",
+              "color": "#202019",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000001",
+                "serif",
+                "script",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "Unique Mirror",
+          "default_house": "",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "P",
+        "label": "P",
+        "color": "#cda956",
+        "extra": 0,
+        "template": {
+          "layout_version": 2,
+          "image": "/assets/regal-initial-p.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 1,
+          "allowed_fonts": [
+            "font_7e6a1000000000000001",
+            "serif",
+            "script",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000001",
+          "name_size": 80,
+          "text_color": "#202019",
+          "letter_finish": "flat",
+          "text_layers": [
+            {
+              "key": "family",
+              "role": "name",
+              "label": "Name on ribbon",
+              "bounds": {
+                "x": 0.085,
+                "y": 0.47,
+                "width": 0.83,
+                "height": 0.14
+              },
+              "x": 0.5,
+              "y": 0.54,
+              "size": 80,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 25,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000001",
+              "color": "#202019",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000001",
+                "serif",
+                "script",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "Unique Mirror",
+          "default_house": "",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "Q",
+        "label": "Q",
+        "color": "#cda956",
+        "extra": 0,
+        "template": {
+          "layout_version": 2,
+          "image": "/assets/regal-initial-q.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 1,
+          "allowed_fonts": [
+            "font_7e6a1000000000000001",
+            "serif",
+            "script",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000001",
+          "name_size": 80,
+          "text_color": "#202019",
+          "letter_finish": "flat",
+          "text_layers": [
+            {
+              "key": "family",
+              "role": "name",
+              "label": "Name on ribbon",
+              "bounds": {
+                "x": 0.085,
+                "y": 0.47,
+                "width": 0.83,
+                "height": 0.14
+              },
+              "x": 0.5,
+              "y": 0.54,
+              "size": 80,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 25,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000001",
+              "color": "#202019",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000001",
+                "serif",
+                "script",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "Unique Mirror",
+          "default_house": "",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "R",
+        "label": "R",
+        "color": "#cda956",
+        "extra": 0,
+        "template": {
+          "layout_version": 2,
+          "image": "/assets/regal-initial-r.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 1,
+          "allowed_fonts": [
+            "font_7e6a1000000000000001",
+            "serif",
+            "script",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000001",
+          "name_size": 80,
+          "text_color": "#202019",
+          "letter_finish": "flat",
+          "text_layers": [
+            {
+              "key": "family",
+              "role": "name",
+              "label": "Name on ribbon",
+              "bounds": {
+                "x": 0.085,
+                "y": 0.47,
+                "width": 0.83,
+                "height": 0.14
+              },
+              "x": 0.5,
+              "y": 0.54,
+              "size": 80,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 25,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000001",
+              "color": "#202019",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000001",
+                "serif",
+                "script",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "Unique Mirror",
+          "default_house": "",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "S",
+        "label": "S",
+        "color": "#cda956",
+        "extra": 0,
+        "template": {
+          "layout_version": 2,
+          "image": "/assets/regal-initial-s.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 1,
+          "allowed_fonts": [
+            "font_7e6a1000000000000001",
+            "serif",
+            "script",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000001",
+          "name_size": 80,
+          "text_color": "#202019",
+          "letter_finish": "flat",
+          "text_layers": [
+            {
+              "key": "family",
+              "role": "name",
+              "label": "Name on ribbon",
+              "bounds": {
+                "x": 0.085,
+                "y": 0.47,
+                "width": 0.83,
+                "height": 0.14
+              },
+              "x": 0.5,
+              "y": 0.54,
+              "size": 80,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 25,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000001",
+              "color": "#202019",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000001",
+                "serif",
+                "script",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "Unique Mirror",
+          "default_house": "",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "T",
+        "label": "T",
+        "color": "#cda956",
+        "extra": 0,
+        "template": {
+          "layout_version": 2,
+          "image": "/assets/regal-initial-t.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 1,
+          "allowed_fonts": [
+            "font_7e6a1000000000000001",
+            "serif",
+            "script",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000001",
+          "name_size": 80,
+          "text_color": "#202019",
+          "letter_finish": "flat",
+          "text_layers": [
+            {
+              "key": "family",
+              "role": "name",
+              "label": "Name on ribbon",
+              "bounds": {
+                "x": 0.085,
+                "y": 0.47,
+                "width": 0.83,
+                "height": 0.14
+              },
+              "x": 0.5,
+              "y": 0.54,
+              "size": 80,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 25,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000001",
+              "color": "#202019",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000001",
+                "serif",
+                "script",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "Unique Mirror",
+          "default_house": "",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "U",
+        "label": "U",
+        "color": "#cda956",
+        "extra": 0,
+        "template": {
+          "layout_version": 2,
+          "image": "/assets/regal-initial-u.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 1,
+          "allowed_fonts": [
+            "font_7e6a1000000000000001",
+            "serif",
+            "script",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000001",
+          "name_size": 80,
+          "text_color": "#202019",
+          "letter_finish": "flat",
+          "text_layers": [
+            {
+              "key": "family",
+              "role": "name",
+              "label": "Name on ribbon",
+              "bounds": {
+                "x": 0.085,
+                "y": 0.47,
+                "width": 0.83,
+                "height": 0.14
+              },
+              "x": 0.5,
+              "y": 0.54,
+              "size": 80,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 25,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000001",
+              "color": "#202019",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000001",
+                "serif",
+                "script",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "Unique Mirror",
+          "default_house": "",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "V",
+        "label": "V",
+        "color": "#cda956",
+        "extra": 0,
+        "template": {
+          "layout_version": 2,
+          "image": "/assets/regal-initial-v.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 1,
+          "allowed_fonts": [
+            "font_7e6a1000000000000001",
+            "serif",
+            "script",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000001",
+          "name_size": 80,
+          "text_color": "#202019",
+          "letter_finish": "flat",
+          "text_layers": [
+            {
+              "key": "family",
+              "role": "name",
+              "label": "Name on ribbon",
+              "bounds": {
+                "x": 0.085,
+                "y": 0.47,
+                "width": 0.83,
+                "height": 0.14
+              },
+              "x": 0.5,
+              "y": 0.54,
+              "size": 80,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 25,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000001",
+              "color": "#202019",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000001",
+                "serif",
+                "script",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "Unique Mirror",
+          "default_house": "",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "W",
+        "label": "W",
+        "color": "#cda956",
+        "extra": 0,
+        "template": {
+          "layout_version": 2,
+          "image": "/assets/regal-initial-w.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 1,
+          "allowed_fonts": [
+            "font_7e6a1000000000000001",
+            "serif",
+            "script",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000001",
+          "name_size": 80,
+          "text_color": "#202019",
+          "letter_finish": "flat",
+          "text_layers": [
+            {
+              "key": "family",
+              "role": "name",
+              "label": "Name on ribbon",
+              "bounds": {
+                "x": 0.085,
+                "y": 0.47,
+                "width": 0.83,
+                "height": 0.14
+              },
+              "x": 0.5,
+              "y": 0.54,
+              "size": 80,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 25,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000001",
+              "color": "#202019",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000001",
+                "serif",
+                "script",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "Unique Mirror",
+          "default_house": "",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "X",
+        "label": "X",
+        "color": "#cda956",
+        "extra": 0,
+        "template": {
+          "layout_version": 2,
+          "image": "/assets/regal-initial-x.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 1,
+          "allowed_fonts": [
+            "font_7e6a1000000000000001",
+            "serif",
+            "script",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000001",
+          "name_size": 80,
+          "text_color": "#202019",
+          "letter_finish": "flat",
+          "text_layers": [
+            {
+              "key": "family",
+              "role": "name",
+              "label": "Name on ribbon",
+              "bounds": {
+                "x": 0.085,
+                "y": 0.47,
+                "width": 0.83,
+                "height": 0.14
+              },
+              "x": 0.5,
+              "y": 0.54,
+              "size": 80,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 25,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000001",
+              "color": "#202019",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000001",
+                "serif",
+                "script",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "Unique Mirror",
+          "default_house": "",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "Y",
+        "label": "Y",
+        "color": "#cda956",
+        "extra": 0,
+        "template": {
+          "layout_version": 2,
+          "image": "/assets/regal-initial-y.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 1,
+          "allowed_fonts": [
+            "font_7e6a1000000000000001",
+            "serif",
+            "script",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000001",
+          "name_size": 80,
+          "text_color": "#202019",
+          "letter_finish": "flat",
+          "text_layers": [
+            {
+              "key": "family",
+              "role": "name",
+              "label": "Name on ribbon",
+              "bounds": {
+                "x": 0.085,
+                "y": 0.47,
+                "width": 0.83,
+                "height": 0.14
+              },
+              "x": 0.5,
+              "y": 0.54,
+              "size": 80,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 25,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000001",
+              "color": "#202019",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000001",
+                "serif",
+                "script",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "Unique Mirror",
+          "default_house": "",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "Z",
+        "label": "Z",
+        "color": "#cda956",
+        "extra": 0,
+        "template": {
+          "layout_version": 2,
+          "image": "/assets/regal-initial-z.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 1,
+          "allowed_fonts": [
+            "font_7e6a1000000000000001",
+            "serif",
+            "script",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000001",
+          "name_size": 80,
+          "text_color": "#202019",
+          "letter_finish": "flat",
+          "text_layers": [
+            {
+              "key": "family",
+              "role": "name",
+              "label": "Name on ribbon",
+              "bounds": {
+                "x": 0.085,
+                "y": 0.47,
+                "width": 0.83,
+                "height": 0.14
+              },
+              "x": 0.5,
+              "y": 0.54,
+              "size": 80,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 25,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000001",
+              "color": "#202019",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000001",
+                "serif",
+                "script",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "Unique Mirror",
+          "default_house": "",
+          "empty_behavior": "fixed"
+        }
+      }
+    ],
+    "template": {
+      "layout_version": 2,
+      "image": "/assets/regal-initial-u.webp",
+      "blank_confirmed": true,
+      "aspect_ratio": 1,
+      "allowed_fonts": [
+        "font_7e6a1000000000000001",
+        "serif",
+        "script",
+        "sans"
+      ],
+      "font": "font_7e6a1000000000000001",
+      "name_size": 80,
+      "text_color": "#202019",
+      "letter_finish": "flat",
+      "text_layers": [
+        {
+          "key": "family",
+          "role": "name",
+          "label": "Name on ribbon",
+          "bounds": {
+            "x": 0.085,
+            "y": 0.47,
+            "width": 0.83,
+            "height": 0.14
+          },
+          "x": 0.5,
+          "y": 0.54,
+          "size": 80,
+          "min_size": 16,
+          "max_size": 200,
+          "max_chars": 25,
+          "max_lines": 1,
+          "font": "font_7e6a1000000000000001",
+          "color": "#202019",
+          "default": "",
+          "required": true,
+          "permissions": {
+            "font": true,
+            "color": true,
+            "size": true,
+            "position": false,
+            "spacing": false
+          },
+          "allowed_fonts": [
+            "font_7e6a1000000000000001",
+            "serif",
+            "script",
+            "sans"
+          ],
+          "align": "center",
+          "letter_spacing": 0,
+          "line_spacing": 1.2
+        }
+      ],
+      "default_name": "Unique Mirror",
+      "default_house": "",
+      "empty_behavior": "fixed"
+    },
+    "image": "/assets/brass-regal-poster.webp"
+  },
+  {
+    "id": "UM-BRASS-FRENCH",
+    "name": "French Decorative Brass Numbers",
+    "price": 399,
+    "stock": 25,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "temporary_price": true,
+    "category": "Brass & Monograms",
+    "source": "user-linked-reference-reconstruction",
+    "colors": [
+      "Gold"
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "Brass gold",
+        "extra": 0
+      }
+    ],
+    "finder_colours": [
+      "Gold"
+    ],
+    "finder_styles": [
+      "Classic",
+      "Elegant",
+      "Decorative"
+    ],
+    "finder_keywords": [
+      "brass",
+      "gold",
+      "french",
+      "door numbers",
+      "house number"
+    ],
+    "low_stock_threshold": 3,
+    "care": "Clean with a soft dry cloth. Avoid harsh cleaning products.",
+    "installation": "Confirm final artwork, dimensions and mounting method with our team before manufacture.",
+    "presentation_wall": {
+      "image": "/assets/wall-entrance-04.webp",
+      "x": 0.5,
+      "y": 0.46,
+      "scale": 0.65
+    },
+    "character_product": {
+      "max": 5,
+      "pattern": "digits"
+    },
+    "description": "Decorative brass numerals. Choose 50 mm or 70 mm height and the number of characters, then enter your house number. The displayed price covers the selected characters.",
+    "sizes": [
+      {
+        "label": "Height from selected option",
+        "extra": 0
+      }
+    ],
+    "template": {
+      "display_mode": "number_only",
+      "layout_version": 2,
+      "image": "/assets/brass-french-blank.webp",
+      "blank_confirmed": true,
+      "aspect_ratio": 0.3333333333333333,
+      "allowed_fonts": [
+        "font_7e6a1000000000000003",
+        "serif",
+        "sans"
+      ],
+      "font": "font_7e6a1000000000000003",
+      "number_font": "font_7e6a1000000000000003",
+      "number_size": 160,
+      "number_color": "#cda956",
+      "text_color": "#cda956",
+      "letter_finish": "metallic",
+      "text_layers": [
+        {
+          "key": "room",
+          "role": "house",
+          "label": "House number",
+          "bounds": {
+            "x": 0.04,
+            "y": 0.08,
+            "width": 0.92,
+            "height": 0.84
+          },
+          "x": 0.5,
+          "y": 0.5,
+          "size": 160,
+          "min_size": 16,
+          "max_size": 200,
+          "max_chars": 5,
+          "max_lines": 1,
+          "font": "font_7e6a1000000000000003",
+          "color": "#cda956",
+          "default": "",
+          "required": true,
+          "permissions": {
+            "font": true,
+            "color": true,
+            "size": true,
+            "position": false,
+            "spacing": false
+          },
+          "allowed_fonts": [
+            "font_7e6a1000000000000003",
+            "serif",
+            "sans"
+          ],
+          "align": "center",
+          "letter_spacing": 0,
+          "line_spacing": 1.2
+        }
+      ],
+      "default_name": "",
+      "default_house": "00",
+      "empty_behavior": "fixed"
+    },
+    "image_variants": [
+      {
+        "id": "50mm-1",
+        "label": "50mm · 1 character",
+        "color": "#cda956",
+        "extra": 0,
+        "character_count": 1,
+        "character_height": 50,
+        "template": {
+          "display_mode": "number_only",
+          "layout_version": 2,
+          "image": "/assets/brass-french-blank.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 0.3333333333333333,
+          "allowed_fonts": [
+            "font_7e6a1000000000000003",
+            "serif",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000003",
+          "number_font": "font_7e6a1000000000000003",
+          "number_size": 160,
+          "number_color": "#cda956",
+          "text_color": "#cda956",
+          "letter_finish": "metallic",
+          "text_layers": [
+            {
+              "key": "room",
+              "role": "house",
+              "label": "House number",
+              "bounds": {
+                "x": 0.04,
+                "y": 0.08,
+                "width": 0.92,
+                "height": 0.84
+              },
+              "x": 0.5,
+              "y": 0.5,
+              "size": 160,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 5,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000003",
+              "color": "#cda956",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000003",
+                "serif",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "",
+          "default_house": "00",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "50mm-2",
+        "label": "50mm · 2 characters",
+        "color": "#cda956",
+        "extra": 399,
+        "character_count": 2,
+        "character_height": 50,
+        "template": {
+          "display_mode": "number_only",
+          "layout_version": 2,
+          "image": "/assets/brass-french-blank.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 0.3333333333333333,
+          "allowed_fonts": [
+            "font_7e6a1000000000000003",
+            "serif",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000003",
+          "number_font": "font_7e6a1000000000000003",
+          "number_size": 160,
+          "number_color": "#cda956",
+          "text_color": "#cda956",
+          "letter_finish": "metallic",
+          "text_layers": [
+            {
+              "key": "room",
+              "role": "house",
+              "label": "House number",
+              "bounds": {
+                "x": 0.04,
+                "y": 0.08,
+                "width": 0.92,
+                "height": 0.84
+              },
+              "x": 0.5,
+              "y": 0.5,
+              "size": 160,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 5,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000003",
+              "color": "#cda956",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000003",
+                "serif",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "",
+          "default_house": "00",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "50mm-3",
+        "label": "50mm · 3 characters",
+        "color": "#cda956",
+        "extra": 798,
+        "character_count": 3,
+        "character_height": 50,
+        "template": {
+          "display_mode": "number_only",
+          "layout_version": 2,
+          "image": "/assets/brass-french-blank.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 0.3333333333333333,
+          "allowed_fonts": [
+            "font_7e6a1000000000000003",
+            "serif",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000003",
+          "number_font": "font_7e6a1000000000000003",
+          "number_size": 160,
+          "number_color": "#cda956",
+          "text_color": "#cda956",
+          "letter_finish": "metallic",
+          "text_layers": [
+            {
+              "key": "room",
+              "role": "house",
+              "label": "House number",
+              "bounds": {
+                "x": 0.04,
+                "y": 0.08,
+                "width": 0.92,
+                "height": 0.84
+              },
+              "x": 0.5,
+              "y": 0.5,
+              "size": 160,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 5,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000003",
+              "color": "#cda956",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000003",
+                "serif",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "",
+          "default_house": "00",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "50mm-4",
+        "label": "50mm · 4 characters",
+        "color": "#cda956",
+        "extra": 1197,
+        "character_count": 4,
+        "character_height": 50,
+        "template": {
+          "display_mode": "number_only",
+          "layout_version": 2,
+          "image": "/assets/brass-french-blank.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 0.3333333333333333,
+          "allowed_fonts": [
+            "font_7e6a1000000000000003",
+            "serif",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000003",
+          "number_font": "font_7e6a1000000000000003",
+          "number_size": 160,
+          "number_color": "#cda956",
+          "text_color": "#cda956",
+          "letter_finish": "metallic",
+          "text_layers": [
+            {
+              "key": "room",
+              "role": "house",
+              "label": "House number",
+              "bounds": {
+                "x": 0.04,
+                "y": 0.08,
+                "width": 0.92,
+                "height": 0.84
+              },
+              "x": 0.5,
+              "y": 0.5,
+              "size": 160,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 5,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000003",
+              "color": "#cda956",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000003",
+                "serif",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "",
+          "default_house": "00",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "50mm-5",
+        "label": "50mm · 5 characters",
+        "color": "#cda956",
+        "extra": 1596,
+        "character_count": 5,
+        "character_height": 50,
+        "template": {
+          "display_mode": "number_only",
+          "layout_version": 2,
+          "image": "/assets/brass-french-blank.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 0.3333333333333333,
+          "allowed_fonts": [
+            "font_7e6a1000000000000003",
+            "serif",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000003",
+          "number_font": "font_7e6a1000000000000003",
+          "number_size": 160,
+          "number_color": "#cda956",
+          "text_color": "#cda956",
+          "letter_finish": "metallic",
+          "text_layers": [
+            {
+              "key": "room",
+              "role": "house",
+              "label": "House number",
+              "bounds": {
+                "x": 0.04,
+                "y": 0.08,
+                "width": 0.92,
+                "height": 0.84
+              },
+              "x": 0.5,
+              "y": 0.5,
+              "size": 160,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 5,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000003",
+              "color": "#cda956",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000003",
+                "serif",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "",
+          "default_house": "00",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "70mm-1",
+        "label": "70mm · 1 character",
+        "color": "#cda956",
+        "extra": 100,
+        "character_count": 1,
+        "character_height": 70,
+        "template": {
+          "display_mode": "number_only",
+          "layout_version": 2,
+          "image": "/assets/brass-french-blank.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 0.3333333333333333,
+          "allowed_fonts": [
+            "font_7e6a1000000000000003",
+            "serif",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000003",
+          "number_font": "font_7e6a1000000000000003",
+          "number_size": 160,
+          "number_color": "#cda956",
+          "text_color": "#cda956",
+          "letter_finish": "metallic",
+          "text_layers": [
+            {
+              "key": "room",
+              "role": "house",
+              "label": "House number",
+              "bounds": {
+                "x": 0.04,
+                "y": 0.08,
+                "width": 0.92,
+                "height": 0.84
+              },
+              "x": 0.5,
+              "y": 0.5,
+              "size": 160,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 5,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000003",
+              "color": "#cda956",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000003",
+                "serif",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "",
+          "default_house": "00",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "70mm-2",
+        "label": "70mm · 2 characters",
+        "color": "#cda956",
+        "extra": 599,
+        "character_count": 2,
+        "character_height": 70,
+        "template": {
+          "display_mode": "number_only",
+          "layout_version": 2,
+          "image": "/assets/brass-french-blank.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 0.3333333333333333,
+          "allowed_fonts": [
+            "font_7e6a1000000000000003",
+            "serif",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000003",
+          "number_font": "font_7e6a1000000000000003",
+          "number_size": 160,
+          "number_color": "#cda956",
+          "text_color": "#cda956",
+          "letter_finish": "metallic",
+          "text_layers": [
+            {
+              "key": "room",
+              "role": "house",
+              "label": "House number",
+              "bounds": {
+                "x": 0.04,
+                "y": 0.08,
+                "width": 0.92,
+                "height": 0.84
+              },
+              "x": 0.5,
+              "y": 0.5,
+              "size": 160,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 5,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000003",
+              "color": "#cda956",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000003",
+                "serif",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "",
+          "default_house": "00",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "70mm-3",
+        "label": "70mm · 3 characters",
+        "color": "#cda956",
+        "extra": 1098,
+        "character_count": 3,
+        "character_height": 70,
+        "template": {
+          "display_mode": "number_only",
+          "layout_version": 2,
+          "image": "/assets/brass-french-blank.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 0.3333333333333333,
+          "allowed_fonts": [
+            "font_7e6a1000000000000003",
+            "serif",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000003",
+          "number_font": "font_7e6a1000000000000003",
+          "number_size": 160,
+          "number_color": "#cda956",
+          "text_color": "#cda956",
+          "letter_finish": "metallic",
+          "text_layers": [
+            {
+              "key": "room",
+              "role": "house",
+              "label": "House number",
+              "bounds": {
+                "x": 0.04,
+                "y": 0.08,
+                "width": 0.92,
+                "height": 0.84
+              },
+              "x": 0.5,
+              "y": 0.5,
+              "size": 160,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 5,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000003",
+              "color": "#cda956",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000003",
+                "serif",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "",
+          "default_house": "00",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "70mm-4",
+        "label": "70mm · 4 characters",
+        "color": "#cda956",
+        "extra": 1597,
+        "character_count": 4,
+        "character_height": 70,
+        "template": {
+          "display_mode": "number_only",
+          "layout_version": 2,
+          "image": "/assets/brass-french-blank.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 0.3333333333333333,
+          "allowed_fonts": [
+            "font_7e6a1000000000000003",
+            "serif",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000003",
+          "number_font": "font_7e6a1000000000000003",
+          "number_size": 160,
+          "number_color": "#cda956",
+          "text_color": "#cda956",
+          "letter_finish": "metallic",
+          "text_layers": [
+            {
+              "key": "room",
+              "role": "house",
+              "label": "House number",
+              "bounds": {
+                "x": 0.04,
+                "y": 0.08,
+                "width": 0.92,
+                "height": 0.84
+              },
+              "x": 0.5,
+              "y": 0.5,
+              "size": 160,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 5,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000003",
+              "color": "#cda956",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000003",
+                "serif",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "",
+          "default_house": "00",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "70mm-5",
+        "label": "70mm · 5 characters",
+        "color": "#cda956",
+        "extra": 2096,
+        "character_count": 5,
+        "character_height": 70,
+        "template": {
+          "display_mode": "number_only",
+          "layout_version": 2,
+          "image": "/assets/brass-french-blank.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 0.3333333333333333,
+          "allowed_fonts": [
+            "font_7e6a1000000000000003",
+            "serif",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000003",
+          "number_font": "font_7e6a1000000000000003",
+          "number_size": 160,
+          "number_color": "#cda956",
+          "text_color": "#cda956",
+          "letter_finish": "metallic",
+          "text_layers": [
+            {
+              "key": "room",
+              "role": "house",
+              "label": "House number",
+              "bounds": {
+                "x": 0.04,
+                "y": 0.08,
+                "width": 0.92,
+                "height": 0.84
+              },
+              "x": 0.5,
+              "y": 0.5,
+              "size": 160,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 5,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000003",
+              "color": "#cda956",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000003",
+                "serif",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "",
+          "default_house": "00",
+          "empty_behavior": "fixed"
+        }
+      }
+    ],
+    "image": "/assets/brass-french-poster.webp"
+  },
+  {
+    "id": "UM-BRASS-KOMODA",
+    "name": "Komoda Brass Numbers & Letters",
+    "price": 299,
+    "stock": 25,
+    "active": 1,
+    "publication": "published",
+    "quote_only": false,
+    "temporary_price": true,
+    "category": "Brass & Monograms",
+    "source": "user-linked-reference-reconstruction",
+    "colors": [
+      "Gold"
+    ],
+    "materials": [
+      {
+        "label": "Metal",
+        "extra": 0
+      }
+    ],
+    "discovery_materials": [
+      "Metal"
+    ],
+    "finishes": [
+      {
+        "label": "Brass gold",
+        "extra": 0
+      }
+    ],
+    "finder_colours": [
+      "Gold"
+    ],
+    "finder_styles": [
+      "Classic",
+      "Elegant",
+      "Modern"
+    ],
+    "finder_keywords": [
+      "brass",
+      "gold",
+      "komoda",
+      "door numbers",
+      "house number"
+    ],
+    "low_stock_threshold": 3,
+    "care": "Clean with a soft dry cloth. Avoid harsh cleaning products.",
+    "installation": "Confirm final artwork, dimensions and mounting method with our team before manufacture.",
+    "presentation_wall": {
+      "image": "/assets/wall-entrance-01.webp",
+      "x": 0.5,
+      "y": 0.46,
+      "scale": 0.65
+    },
+    "character_product": {
+      "max": 10,
+      "pattern": "alphanumeric"
+    },
+    "description": "Tall modern brass letters and numbers. Choose 1–10 characters, then enter your house number or short text. The displayed price covers the selected characters.",
+    "sizes": [
+      {
+        "label": "Standard character height",
+        "extra": 0
+      }
+    ],
+    "template": {
+      "display_mode": "number_only",
+      "layout_version": 2,
+      "image": "/assets/brass-komoda-blank.webp",
+      "blank_confirmed": true,
+      "aspect_ratio": 0.3333333333333333,
+      "allowed_fonts": [
+        "font_7e6a1000000000000002",
+        "serif",
+        "sans"
+      ],
+      "font": "font_7e6a1000000000000002",
+      "number_font": "font_7e6a1000000000000002",
+      "number_size": 160,
+      "number_color": "#cda956",
+      "text_color": "#cda956",
+      "letter_finish": "metallic",
+      "text_layers": [
+        {
+          "key": "room",
+          "role": "house",
+          "label": "Numbers / letters",
+          "bounds": {
+            "x": 0.04,
+            "y": 0.08,
+            "width": 0.92,
+            "height": 0.84
+          },
+          "x": 0.5,
+          "y": 0.5,
+          "size": 160,
+          "min_size": 16,
+          "max_size": 200,
+          "max_chars": 10,
+          "max_lines": 1,
+          "font": "font_7e6a1000000000000002",
+          "color": "#cda956",
+          "default": "",
+          "required": true,
+          "permissions": {
+            "font": true,
+            "color": true,
+            "size": true,
+            "position": false,
+            "spacing": false
+          },
+          "allowed_fonts": [
+            "font_7e6a1000000000000002",
+            "serif",
+            "sans"
+          ],
+          "align": "center",
+          "letter_spacing": 0,
+          "line_spacing": 1.2
+        }
+      ],
+      "default_name": "",
+      "default_house": "00",
+      "empty_behavior": "fixed"
+    },
+    "image_variants": [
+      {
+        "id": "1",
+        "label": "1 character",
+        "color": "#cda956",
+        "extra": 0,
+        "character_count": 1,
+        "character_height": 0,
+        "template": {
+          "display_mode": "number_only",
+          "layout_version": 2,
+          "image": "/assets/brass-komoda-blank.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 0.3333333333333333,
+          "allowed_fonts": [
+            "font_7e6a1000000000000002",
+            "serif",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000002",
+          "number_font": "font_7e6a1000000000000002",
+          "number_size": 160,
+          "number_color": "#cda956",
+          "text_color": "#cda956",
+          "letter_finish": "metallic",
+          "text_layers": [
+            {
+              "key": "room",
+              "role": "house",
+              "label": "Numbers / letters",
+              "bounds": {
+                "x": 0.04,
+                "y": 0.08,
+                "width": 0.92,
+                "height": 0.84
+              },
+              "x": 0.5,
+              "y": 0.5,
+              "size": 160,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 10,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000002",
+              "color": "#cda956",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000002",
+                "serif",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "",
+          "default_house": "00",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "2",
+        "label": "2 characters",
+        "color": "#cda956",
+        "extra": 299,
+        "character_count": 2,
+        "character_height": 0,
+        "template": {
+          "display_mode": "number_only",
+          "layout_version": 2,
+          "image": "/assets/brass-komoda-blank.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 0.3333333333333333,
+          "allowed_fonts": [
+            "font_7e6a1000000000000002",
+            "serif",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000002",
+          "number_font": "font_7e6a1000000000000002",
+          "number_size": 160,
+          "number_color": "#cda956",
+          "text_color": "#cda956",
+          "letter_finish": "metallic",
+          "text_layers": [
+            {
+              "key": "room",
+              "role": "house",
+              "label": "Numbers / letters",
+              "bounds": {
+                "x": 0.04,
+                "y": 0.08,
+                "width": 0.92,
+                "height": 0.84
+              },
+              "x": 0.5,
+              "y": 0.5,
+              "size": 160,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 10,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000002",
+              "color": "#cda956",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000002",
+                "serif",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "",
+          "default_house": "00",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "3",
+        "label": "3 characters",
+        "color": "#cda956",
+        "extra": 598,
+        "character_count": 3,
+        "character_height": 0,
+        "template": {
+          "display_mode": "number_only",
+          "layout_version": 2,
+          "image": "/assets/brass-komoda-blank.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 0.3333333333333333,
+          "allowed_fonts": [
+            "font_7e6a1000000000000002",
+            "serif",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000002",
+          "number_font": "font_7e6a1000000000000002",
+          "number_size": 160,
+          "number_color": "#cda956",
+          "text_color": "#cda956",
+          "letter_finish": "metallic",
+          "text_layers": [
+            {
+              "key": "room",
+              "role": "house",
+              "label": "Numbers / letters",
+              "bounds": {
+                "x": 0.04,
+                "y": 0.08,
+                "width": 0.92,
+                "height": 0.84
+              },
+              "x": 0.5,
+              "y": 0.5,
+              "size": 160,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 10,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000002",
+              "color": "#cda956",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000002",
+                "serif",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "",
+          "default_house": "00",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "4",
+        "label": "4 characters",
+        "color": "#cda956",
+        "extra": 897,
+        "character_count": 4,
+        "character_height": 0,
+        "template": {
+          "display_mode": "number_only",
+          "layout_version": 2,
+          "image": "/assets/brass-komoda-blank.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 0.3333333333333333,
+          "allowed_fonts": [
+            "font_7e6a1000000000000002",
+            "serif",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000002",
+          "number_font": "font_7e6a1000000000000002",
+          "number_size": 160,
+          "number_color": "#cda956",
+          "text_color": "#cda956",
+          "letter_finish": "metallic",
+          "text_layers": [
+            {
+              "key": "room",
+              "role": "house",
+              "label": "Numbers / letters",
+              "bounds": {
+                "x": 0.04,
+                "y": 0.08,
+                "width": 0.92,
+                "height": 0.84
+              },
+              "x": 0.5,
+              "y": 0.5,
+              "size": 160,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 10,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000002",
+              "color": "#cda956",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000002",
+                "serif",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "",
+          "default_house": "00",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "5",
+        "label": "5 characters",
+        "color": "#cda956",
+        "extra": 1196,
+        "character_count": 5,
+        "character_height": 0,
+        "template": {
+          "display_mode": "number_only",
+          "layout_version": 2,
+          "image": "/assets/brass-komoda-blank.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 0.3333333333333333,
+          "allowed_fonts": [
+            "font_7e6a1000000000000002",
+            "serif",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000002",
+          "number_font": "font_7e6a1000000000000002",
+          "number_size": 160,
+          "number_color": "#cda956",
+          "text_color": "#cda956",
+          "letter_finish": "metallic",
+          "text_layers": [
+            {
+              "key": "room",
+              "role": "house",
+              "label": "Numbers / letters",
+              "bounds": {
+                "x": 0.04,
+                "y": 0.08,
+                "width": 0.92,
+                "height": 0.84
+              },
+              "x": 0.5,
+              "y": 0.5,
+              "size": 160,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 10,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000002",
+              "color": "#cda956",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000002",
+                "serif",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "",
+          "default_house": "00",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "6",
+        "label": "6 characters",
+        "color": "#cda956",
+        "extra": 1495,
+        "character_count": 6,
+        "character_height": 0,
+        "template": {
+          "display_mode": "number_only",
+          "layout_version": 2,
+          "image": "/assets/brass-komoda-blank.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 0.3333333333333333,
+          "allowed_fonts": [
+            "font_7e6a1000000000000002",
+            "serif",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000002",
+          "number_font": "font_7e6a1000000000000002",
+          "number_size": 160,
+          "number_color": "#cda956",
+          "text_color": "#cda956",
+          "letter_finish": "metallic",
+          "text_layers": [
+            {
+              "key": "room",
+              "role": "house",
+              "label": "Numbers / letters",
+              "bounds": {
+                "x": 0.04,
+                "y": 0.08,
+                "width": 0.92,
+                "height": 0.84
+              },
+              "x": 0.5,
+              "y": 0.5,
+              "size": 160,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 10,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000002",
+              "color": "#cda956",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000002",
+                "serif",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "",
+          "default_house": "00",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "7",
+        "label": "7 characters",
+        "color": "#cda956",
+        "extra": 1794,
+        "character_count": 7,
+        "character_height": 0,
+        "template": {
+          "display_mode": "number_only",
+          "layout_version": 2,
+          "image": "/assets/brass-komoda-blank.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 0.3333333333333333,
+          "allowed_fonts": [
+            "font_7e6a1000000000000002",
+            "serif",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000002",
+          "number_font": "font_7e6a1000000000000002",
+          "number_size": 160,
+          "number_color": "#cda956",
+          "text_color": "#cda956",
+          "letter_finish": "metallic",
+          "text_layers": [
+            {
+              "key": "room",
+              "role": "house",
+              "label": "Numbers / letters",
+              "bounds": {
+                "x": 0.04,
+                "y": 0.08,
+                "width": 0.92,
+                "height": 0.84
+              },
+              "x": 0.5,
+              "y": 0.5,
+              "size": 160,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 10,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000002",
+              "color": "#cda956",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000002",
+                "serif",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "",
+          "default_house": "00",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "8",
+        "label": "8 characters",
+        "color": "#cda956",
+        "extra": 2093,
+        "character_count": 8,
+        "character_height": 0,
+        "template": {
+          "display_mode": "number_only",
+          "layout_version": 2,
+          "image": "/assets/brass-komoda-blank.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 0.3333333333333333,
+          "allowed_fonts": [
+            "font_7e6a1000000000000002",
+            "serif",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000002",
+          "number_font": "font_7e6a1000000000000002",
+          "number_size": 160,
+          "number_color": "#cda956",
+          "text_color": "#cda956",
+          "letter_finish": "metallic",
+          "text_layers": [
+            {
+              "key": "room",
+              "role": "house",
+              "label": "Numbers / letters",
+              "bounds": {
+                "x": 0.04,
+                "y": 0.08,
+                "width": 0.92,
+                "height": 0.84
+              },
+              "x": 0.5,
+              "y": 0.5,
+              "size": 160,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 10,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000002",
+              "color": "#cda956",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000002",
+                "serif",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "",
+          "default_house": "00",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "9",
+        "label": "9 characters",
+        "color": "#cda956",
+        "extra": 2392,
+        "character_count": 9,
+        "character_height": 0,
+        "template": {
+          "display_mode": "number_only",
+          "layout_version": 2,
+          "image": "/assets/brass-komoda-blank.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 0.3333333333333333,
+          "allowed_fonts": [
+            "font_7e6a1000000000000002",
+            "serif",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000002",
+          "number_font": "font_7e6a1000000000000002",
+          "number_size": 160,
+          "number_color": "#cda956",
+          "text_color": "#cda956",
+          "letter_finish": "metallic",
+          "text_layers": [
+            {
+              "key": "room",
+              "role": "house",
+              "label": "Numbers / letters",
+              "bounds": {
+                "x": 0.04,
+                "y": 0.08,
+                "width": 0.92,
+                "height": 0.84
+              },
+              "x": 0.5,
+              "y": 0.5,
+              "size": 160,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 10,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000002",
+              "color": "#cda956",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000002",
+                "serif",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "",
+          "default_house": "00",
+          "empty_behavior": "fixed"
+        }
+      },
+      {
+        "id": "10",
+        "label": "10 characters",
+        "color": "#cda956",
+        "extra": 2691,
+        "character_count": 10,
+        "character_height": 0,
+        "template": {
+          "display_mode": "number_only",
+          "layout_version": 2,
+          "image": "/assets/brass-komoda-blank.webp",
+          "blank_confirmed": true,
+          "aspect_ratio": 0.3333333333333333,
+          "allowed_fonts": [
+            "font_7e6a1000000000000002",
+            "serif",
+            "sans"
+          ],
+          "font": "font_7e6a1000000000000002",
+          "number_font": "font_7e6a1000000000000002",
+          "number_size": 160,
+          "number_color": "#cda956",
+          "text_color": "#cda956",
+          "letter_finish": "metallic",
+          "text_layers": [
+            {
+              "key": "room",
+              "role": "house",
+              "label": "Numbers / letters",
+              "bounds": {
+                "x": 0.04,
+                "y": 0.08,
+                "width": 0.92,
+                "height": 0.84
+              },
+              "x": 0.5,
+              "y": 0.5,
+              "size": 160,
+              "min_size": 16,
+              "max_size": 200,
+              "max_chars": 10,
+              "max_lines": 1,
+              "font": "font_7e6a1000000000000002",
+              "color": "#cda956",
+              "default": "",
+              "required": true,
+              "permissions": {
+                "font": true,
+                "color": true,
+                "size": true,
+                "position": false,
+                "spacing": false
+              },
+              "allowed_fonts": [
+                "font_7e6a1000000000000002",
+                "serif",
+                "sans"
+              ],
+              "align": "center",
+              "letter_spacing": 0,
+              "line_spacing": 1.2
+            }
+          ],
+          "default_name": "",
+          "default_house": "00",
+          "empty_behavior": "fixed"
+        }
+      }
+    ],
+    "image": "/assets/brass-komoda-poster.webp"
+  }
+]

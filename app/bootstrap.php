@@ -107,6 +107,13 @@ function db(): PDO {
   $db->prepare('INSERT INTO preferences VALUES(1,?) ON CONFLICT(id) DO UPDATE SET data=excluded.data')->execute([json_encode($prefs)]);$db->prepare('INSERT INTO app_releases VALUES(?)')->execute(['signature-cutout-steel-v1']);$db->commit();
  }
 
+ if(!$db->query("SELECT id FROM app_releases WHERE id='decorative-brass-collection-v1'")->fetchColumn()){
+  $db->beginTransaction();$prefs=json_decode($db->query('SELECT data FROM preferences WHERE id=1')->fetchColumn()?:'{}',true);
+  foreach(json_decode(file_get_contents(__DIR__.'/brass-fonts.json'),true) as $font)$db->prepare('INSERT INTO font_library VALUES(?,?,1) ON CONFLICT(id) DO NOTHING')->execute([$font['id'],json_encode($font)]);
+  foreach(json_decode(file_get_contents(__DIR__.'/brass-collection.json'),true) as $design){$db->prepare('INSERT INTO products VALUES(?,?,1) ON CONFLICT(id) DO NOTHING')->execute([$design['id'],json_encode($design)]);if(!isset($prefs['product_walls'][$design['id']]))$prefs['product_walls'][$design['id']]=$design['presentation_wall'];}
+  $db->prepare('INSERT INTO preferences VALUES(1,?) ON CONFLICT(id) DO UPDATE SET data=excluded.data')->execute([json_encode($prefs)]);$db->prepare('INSERT INTO app_releases VALUES(?)')->execute(['decorative-brass-collection-v1']);$db->commit();
+ }
+
  return $db;
 }
 function settings(): array { $s=json_decode(db()->query('SELECT data FROM settings WHERE id=1')->fetchColumn(),true);$q=db()->query('SELECT data FROM preferences WHERE id=1')->fetchColumn();return array_replace($s,['featured'=>[], 'addons'=>[], 'blocked_pins'=>[], 'delivery_days'=>'3–7 business days after dispatch', 'state_delivery'=>[], 'chat_finder_enabled'=>true, 'homepage_sections'=>null, 'product_walls'=>[]],json_decode($q?:'{}',true)); }
