@@ -2,11 +2,11 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {DatabaseSync} from 'node:sqlite';
 import worker from '../dist/server/index.js';
-const sql=new DatabaseSync(':memory:');
+const sql=new DatabaseSync(':memory:');let sqlCalls=0;
 class Statement{
  constructor(query){this.query=query;this.values=[];}
  bind(...values){const s=new Statement(this.query);s.values=values.map(v=>Array.isArray(v)?new Uint8Array(v):v);return s;}
- async all(){const s=sql.prepare(this.query),results=s.all(...this.values),meta=sql.prepare('SELECT last_insert_rowid() AS last_row_id, changes() AS changes').get();return {success:true,results,meta};}
+ async all(){sqlCalls++;const s=sql.prepare(this.query),results=s.all(...this.values),meta=sql.prepare('SELECT last_insert_rowid() AS last_row_id, changes() AS changes').get();return {success:true,results,meta};}
  async first(column){const rows=(await this.all()).results;return rows.length?(column?rows[0][column]:rows[0]):null;}
  async raw(){const r=await this.all();return r.results.map(row=>Object.values(row));}
  async run(){return this.all();}
@@ -18,7 +18,7 @@ async function request(action,data,expected=200){const req=new Request('https://
 const state=await request('bootstrap');csrf=state.csrf;assert.equal(state.products.length,64);assert.ok(state.products.every(p=>/^\/assets\/wall-entrance-(0[1-9]|10)\.webp$/.test(state.settings.product_walls[p.id].image)));assert.ok(new Set(Object.values(state.settings.product_walls).map(w=>w.image)).size>=8);assert.ok(state.products.every(p=>p.price>0&&!p.quote_only));// Upgrade an existing saved dark wall without losing the administrator's section configuration.
 const oldPrefs=JSON.parse(sql.prepare('SELECT data FROM preferences WHERE id=1').get().data);oldPrefs.product_walls[state.products[0].id]={image:'/assets/wall-dark.webp',x:.4,y:.6,scale:.7};oldPrefs.homepage_sections=[{id:'styles',title:'My styles',enabled:true,products:[]},{id:'bestsellers',title:'My featured',enabled:true,products:[]},{id:'catalogue',title:'My collection',enabled:true,products:[]}];sql.prepare('DELETE FROM app_releases WHERE id=?').run('catalogue-before-featured-v1');sql.prepare('UPDATE preferences SET data=? WHERE id=1').run(JSON.stringify(oldPrefs));sql.prepare('DELETE FROM app_releases WHERE id=?').run('bright-product-walls-v2');const upgraded=await request('bootstrap');assert.match(upgraded.settings.product_walls[state.products[0].id].image,/wall-entrance-/);assert.equal(upgraded.settings.product_walls[state.products[0].id].x,.4);assert.equal(upgraded.settings.homepage_sections[0].title,'My collection');
 
-const initialReels=await request('reels');assert.equal(initialReels.items.length,64);assert.equal(initialReels.music.length,5);assert.equal(initialReels.sound_default,true);assert.equal(new Set(initialReels.items.map(r=>r.music_id)).size,5);await request('admin-studio-data',null,403);await request('admin-work-history',null,403);
+const beforeReelSql=sqlCalls,manifestStarted=performance.now();const initialReels=await request('reels');assert.equal(sqlCalls-beforeReelSql,2,'manifest uses two bulk queries for 64 products');console.log('Fast reel manifest:',Math.round(performance.now()-manifestStarted),'ms in local managed-storage adapter');assert.equal(initialReels.items.length,64);assert.equal(initialReels.music.length,5);assert.equal(initialReels.sound_default,true);assert.equal(new Set(initialReels.items.map(r=>r.music_id)).size,5);await request('admin-studio-data',null,403);await request('admin-work-history',null,403);
 const cutout=state.products.find(p=>p.id==='UM-METAL-KHURANA');assert.equal(cutout.price,3099);assert.equal(cutout.template.text_layers.length,2);assert.equal(cutout.image_variants.length,2);const cutoutQuote=await request('quote',{items:[{id:cutout.id,quantity:1,options:{text:'Khurana',house:'38A',size:cutout.sizes[0].label,material:'Metal',finish:'Powder coated',color:'Gold',variant_id:'gold'}}]});assert.equal(cutoutQuote.items[0].unit_price,3599);
 
 const brassProducts=state.products.filter(p=>p.id.startsWith('UM-BRASS-'));assert.equal(brassProducts.length,3);assert.equal(brassProducts.find(p=>p.id==='UM-BRASS-REGAL').image_variants.length,26);
